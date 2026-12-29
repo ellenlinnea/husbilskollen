@@ -1,0 +1,442 @@
+{
+  "0980": {
+    "status": "strict_ban",
+    "summary": {
+      "sv": "Region Gotland förbjuder camping på offentlig plats, i stora delar av Visby och vid badplatser. Att bara sova inne i en lagligt parkerad husbil utan saker utanför går ofta bra där skyltningen tillåter det.",
+      "en": "Region Gotland bans camping in public areas, across much of Visby, and at beaches. Simply sleeping inside a legally parked motorhome with nothing outside is often allowed where signs permit."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats (ryms i rutan)",
+          "en": "Yes, in regular bays (fits inside bay)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på plats: okej på vanlig P-plats utan saker ute, inte på badplatser eller där skylt förbjuder",
+          "en": "Depends: OK in regular bays with nothing outside, not at beaches or where signs forbid it"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats, i Visby och vid badplatser (§ 15)",
+          "en": "No, banned in public areas, Visby, and beaches (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Region Gotlands allmänna lokala ordningsföreskrifter (15 § och 3 §): Camping i tält, husvagn, husbil, bil eller övernattning utomhus får inte ske på offentlig plats, i utpekade delar av Visby eller vid kommunens badplatser utan särskilt tillstånd eller anvisad plats.",
+      "en": "Region Gotland local ordinances (§ 15 and § 3): Camping in tents, caravans, motorhomes, or cars, or sleeping outdoors, is prohibited in public areas, designated parts of Visby, and municipal beaches unless designated or permitted."
+    },
+    "parkingOvernight": {
+      "sv": "Region Gotland skiljer på parkering och camping. Du får normalt parkera lagligt på en vanlig P-plats och bara sova inne i husbilen utan saker utanför, så länge fordonet ryms i rutan och inga lokala skyltar (t.ex. tilläggstavlan 'Personbil klass I' eller nattförbud) hindrar det. På badplatser och i naturreservat gäller däremot särskilda förbud, så kolla alltid skyltningen på plats.",
+      "en": "Region Gotland distinguishes between parking and camping. You may normally park legally in a regular space and simply sleep inside the motorhome with nothing outside, as long as the vehicle fits within the bay and no local signs (such as 'Personbil klass I' or overnight bans) prohibit it. Beaches and nature reserves have stricter rules, so always check posted signs."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är förbjuden på gator, torg, parker, i centrala Visby och vid badplatser. Stolar, bord, markis, grill, stödben och nivåklossar räknas som camping. Terrängkörningslagen förbjuder också körning och parkering på stränder, raukområden och naturmark. Använd campingplatser eller anvisade ställplatser.",
+      "en": "Camping is prohibited on streets, squares, parks, in central Visby, and at beaches. Chairs, tables, awnings, grills, stabilizer jacks, and leveling blocks count as camping. Off-road driving laws also ban driving or parking on beaches, sea stack areas, and natural ground. Use campsites or designated motorhome pitches."
+    },
+    "zones": [
+      {
+        "id": "gotland-visby",
+        "name": {
+          "sv": "Visby och offentliga platser",
+          "en": "Visby & public areas"
+        },
+        "description": {
+          "sv": "Campingförbud på gator, torg, parker och inom utpekade delar av Visby. Region Gotland har avgiftsbelagda ställplatser bland annat vid Norra vågbrytaren (kan stängas under Almedalsveckan), Östra Byrummet och Östra Polhemslunden, samt i Slite och Fårösund.",
+          "en": "Camping is banned on streets, squares, parks, and designated areas of Visby. Region Gotland offers paid motorhome pitches at Norra vågbrytaren (may close during Almedalen Week), Östra Byrummet, and Östra Polhemslunden, as well as in Slite and Fårösund."
+        },
+        "status": "strict_ban",
+        "lat": 57.6348,
+        "lng": 18.2948
+      },
+      {
+        "id": "gotland-faro-strander",
+        "name": {
+          "sv": "Fårö, badplatser och naturreservat",
+          "en": "Fårö, beaches & nature reserves"
+        },
+        "description": {
+          "sv": "Badplatser omfattas av campingförbudet i 15 §. Terrängkörningslagen förbjuder körning och parkering på stränder och naturmark, och många naturreservat samt kustparkeringar har egna förbud för husbilar och övernattning.",
+          "en": "Beaches are covered by the § 15 camping ban. Off-road driving laws forbid driving or parking on beaches and natural ground, and many nature reserves and coastal car parks have separate bans on motorhomes and overnight stays."
+        },
+        "status": "strict_ban",
+        "lat": 57.9319,
+        "lng": 19.1462
+      }
+    ],
+    "sourceUrl": "https://www.gotland.se",
+    "sourceLabel": {
+      "sv": "Region Gotland, Allmänna lokala ordningsföreskrifter (§ 15)",
+      "en": "Region Gotland, Local ordinances (§ 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "1060": {
+    "status": "standard",
+    "summary": {
+      "sv": "Olofström saknar ett särskilt kommunalt campingförbud i ordningsföreskrifterna. Nationella parkeringsregler gäller och det går bra att sova inne i en lagligt parkerad husbil utan saker utanför.",
+      "en": "Olofström has no extra municipal camping ban in its local ordinances. National parking rules apply, and sleeping inside a legally parked motorhome with nothing outside is allowed."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats (P-skiva på vissa platser i centrum)",
+          "en": "Yes, in regular bays (parking disc in parts of the town centre)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i lagligt parkerad husbil utan saker utanför",
+          "en": "Yes, simply sleeping inside a legally parked motorhome with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Nej på vanliga P-platser och badplatser, hänvisas till camping eller ställplats",
+          "en": "No in regular car parks and beaches; use campsites or designated pitches"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Olofströms kommun har ingen särskild campingparagraf i sina allmänna lokala ordningsföreskrifter. I stället gäller trafikförordningens 24-timmarsregel, lokal skyltning, terrängkörningslagen samt föreskrifter i naturreservat.",
+      "en": "Olofström Municipality has no specific camping clause in its local ordinances. Instead, the national 24-hour parking rule, posted signs, off-road driving laws, and nature reserve regulations apply."
+    },
+    "parkingOvernight": {
+      "sv": "Du får parkera på vanliga allmänna parkeringsplatser i upp till 24 timmar på vardagar (längre över helgen om inte skyltning eller P-skiva säger annat) och sova inne i husbilen, så länge den ryms i rutan och inga saker ställs ut utanför. Kommunen erbjuder även avgiftsfria husbilsplatser vid Strandplan (Halen) och vid Södersjön i Kyrkhult.",
+      "en": "You may park in regular public spaces for up to 24 hours on weekdays (longer on weekends unless signs or parking disc rules state otherwise) and sleep inside the motorhome, provided it fits within the bay and nothing is placed outside. The municipality also offers free motorhome spaces at Strandplan (Lake Halen) and Södersjön in Kyrkhult."
+    },
+    "campingPublicSpace": {
+      "sv": "Även utan ett särskilt kommunalt campingförbud ger vanlig parkering inte rätt att ställa ut stolar, bord, markis, grill eller stödben på gator, torg, vanliga P-platser eller vid badplatser. Terrängkörningslagen förbjuder dessutom att köra ut eller parkera i skog, på gräsmattor eller stränder. För camping hänvisas till campingplatser eller anvisade platser.",
+      "en": "Even without a specific municipal camping ban, regular parking does not allow setting out chairs, tables, awnings, grills, or stabilizer jacks on streets, squares, regular car parks, or beaches. Off-road driving laws also forbid driving or parking in forests, on lawns, or on beaches. Use campsites or designated areas for camping."
+    },
+    "zones": [
+      {
+        "id": "olofstrom-halen-kyrkhult",
+        "name": {
+          "sv": "Halen (Strandplan) och Södersjön i Kyrkhult",
+          "en": "Lake Halen (Strandplan) & Södersjön in Kyrkhult"
+        },
+        "description": {
+          "sv": "Avgiftsfria kommunala platser för husbil finns vid Strandplan (nära Halens naturreservat) och vid Södersjön i Kyrkhult (Tulseboda Brunnspark, max 1 dygn). Ställ aldrig husbilen på badstränder eller i naturmark utanför anvisade P-ytor.",
+          "en": "Free municipal motorhome spaces are available at Strandplan (near Halen Nature Reserve) and Södersjön in Kyrkhult (Tulseboda Brunnspark, max 24 hours). Never park on beaches or natural ground outside designated parking areas."
+        },
+        "status": "standard",
+        "lat": 56.265,
+        "lng": 14.505
+      }
+    ],
+    "sourceUrl": "https://www.olofstrom.se",
+    "sourceLabel": {
+      "sv": "Olofströms kommun, Parkering och lokala ordningsföreskrifter",
+      "en": "Olofström Municipality, Parking & local ordinances"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "1080": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Karlskrona har inget generellt campingförbud i ordningsföreskrifterna utom vid Garpahamnen under Hasslöfestivalen, men har nattförbud (00–06) för husbil på flera centrala kajer och kustparkeringar.",
+      "en": "Karlskrona has no general camping ban in its ordinances except around Garpahamnen during Hasslöfestivalen, but enforces overnight bans (00:00–06:00) for motorhomes at several central quays and coastal car parks."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats (ej boendeparkering på Trossö m.fl.)",
+          "en": "Yes, in regular bays (resident permits exclude motorhomes)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på plats: nattförbud kl. 00–06 för husbil vid flera kajer och hamnar",
+          "en": "Depends: overnight ban 00:00–06:00 for motorhomes at several quays and harbours"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Förbjudet vid Garpahamnen under Hasslöfestivalen (§ 15), annars ej utemöbler på vanlig P-plats",
+          "en": "Banned at Garpahamnen during Hasslöfestivalen (§ 15); otherwise no camping gear in regular bays"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Karlskrona kommuns allmänna lokala ordningsföreskrifter (15 §): Camping får inte ske i området runt Garpahamnen under perioden för Hasslöfestivalen, utom för husbilar på uppmärkta ställplatser. Dessutom gäller lokala trafikföreskrifter med nattförbud (kl. 00–06) för personbil klass II på flera hamn- och kustparkeringar.",
+      "en": "Karlskrona Municipality local ordinances (§ 15): Camping is prohibited around Garpahamnen during Hasslöfestivalen, except for motorhomes in marked pitches. Local traffic regulations also ban parking for motorhomes (personbil klass II) from 00:00 to 06:00 at several harbour and coastal car parks."
+    },
+    "parkingOvernight": {
+      "sv": "På vanliga P-platser utan förbudsskyltar får du parkera enligt 24-timmarsregeln och bara sova inne i husbilen utan saker utanför. Kommunen har dock lokala trafikföreskrifter med parkeringsförbud kl. 00–06 för husbil (personbil klass II) på flera populära platser, bland annat vid Handelshamnen, Kungsbron, Dragsövägen, Lerkajen och Orredalsvägen i Nättraby. Boendeparkering på Trossö, Björkholmen och Pantarholmen gäller inte husbilar.",
+      "en": "In regular car parks without ban signs, you may park under the 24-hour rule and simply sleep inside the motorhome with nothing outside. However, local traffic rules forbid motorhome parking (personbil klass II) between 00:00 and 06:00 at several popular spots, including Handelshamnen, Kungsbron, Dragsövägen, Lerkajen, and Orredalsvägen in Nättraby. Resident parking permits on Trossö, Björkholmen, and Pantarholmen do not cover motorhomes."
+    },
+    "campingPublicSpace": {
+      "sv": "Det enda uttryckliga campingförbudet i de lokala ordningsföreskrifterna gäller området runt Garpahamnen under Hasslöfestivalen (§ 15). Trots det får du inte ställa ut stolar, bord, markis, grill eller stödben på vanliga gator och P-platser. För camping och övernattning vid vattnet hänvisas till ställplatserna vid Karlskrona stadsmarina eller campingplatser som Dragsö, Skönstavik, Trummenäs och Kristianopel.",
+      "en": "The only explicit camping ban in the local ordinances applies around Garpahamnen during Hasslöfestivalen (§ 15). Even so, you may not set out chairs, tables, awnings, grills, or stabilizer jacks on regular streets and car parks. For waterfront stays and camping, use the pitches at Karlskrona Stadsmarina or campsites such as Dragsö, Skönstavik, Trummenäs, and Kristianopel."
+    },
+    "zones": [
+      {
+        "id": "karlskrona-trosso-kajer",
+        "name": {
+          "sv": "Trossö, Handelshamnen, Kungsbron, Lerkajen & Dragsövägen",
+          "en": "Trossö, Handelshamnen, Kungsbron, Lerkajen & Dragsövägen"
+        },
+        "description": {
+          "sv": "Lokala trafikföreskrifter med nattförbud (kl. 00–06) för husbil på flera kajer och kustnära parkeringar (även Orredalsvägen i Nättraby). Ställplatser för husbil finns i Karlskrona stadsmarina vid Handelshamnen (ofta förbokning under högsäsong).",
+          "en": "Local traffic rules prohibit motorhome parking overnight (00:00–06:00) at several quays and coastal car parks (also Orredalsvägen in Nättraby). Designated motorhome pitches are available at Karlskrona Stadsmarina in Handelshamnen (advance booking often needed in peak season)."
+        },
+        "status": "restricted_zones",
+        "lat": 56.1612,
+        "lng": 15.5869
+      },
+      {
+        "id": "karlskrona-garpahamnen",
+        "name": {
+          "sv": "Garpahamnen, Hasslö (under Hasslöfestivalen)",
+          "en": "Garpahamnen, Hasslö (during Hasslöfestivalen)"
+        },
+        "description": {
+          "sv": "Enligt lokala ordningsföreskrifterna (15 §) är camping förbjuden runt Garpahamnen under Hasslöfestivalen, med undantag för husbilar på särskilt uppmärkta ställplatser.",
+          "en": "Under the local ordinances (§ 15), camping is prohibited around Garpahamnen during Hasslöfestivalen, except for motorhomes in specially marked pitches."
+        },
+        "status": "strict_ban",
+        "lat": 56.1102,
+        "lng": 15.4694
+      }
+    ],
+    "sourceUrl": "https://www.karlskrona.se",
+    "sourceLabel": {
+      "sv": "Karlskrona kommun, Allmänna lokala ordningsföreskrifter (§ 15) & trafikföreskrifter",
+      "en": "Karlskrona Municipality, Local ordinances (§ 15) & traffic regulations"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "1081": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Ronneby förbjuder camping i kommunens parkområden (§ 12). På vanliga gator och P-platser får du parkera enligt skyltning och bara sova inne i husbilen utan saker utanför.",
+      "en": "Ronneby bans camping in municipal park areas (§ 12). On regular streets and car parks, you may park according to signs and simply sleep inside the motorhome with nothing outside."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats (ofta P-skiva i centrum)",
+          "en": "Yes, in regular bays (parking disc often required in town)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja på vanlig P-plats utan saker utanför, ej i parkområden",
+          "en": "Yes in regular bays with nothing outside, not in park areas"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Nej i kommunens parkområden (§ 12) och ej på vanliga P-platser",
+          "en": "No in municipal parks (§ 12) or regular car parks"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Ronneby kommuns allmänna lokala ordningsföreskrifter (12 §): Camping får inte ske inom kommunens parkområde om inte teknik-, fritid- och kulturnämnden medger undantag från denna bestämmelse eller beslutar annat.",
+      "en": "Ronneby Municipality local ordinances (§ 12): Camping is prohibited within municipal park areas unless an exception is granted by the municipal committee."
+    },
+    "parkingOvernight": {
+      "sv": "Det finns inget generellt förbud mot att bara sova inne i en lagligt parkerad husbil på vanliga P-platser eller gator i Ronneby. Följ 24-timmarsregeln på vardagar och lokal skyltning (P-skiva gäller på många centrala platser, och tilläggstavlan 'Personbil klass I' stänger ute husbilar där den sitter). Ställ inte ut något utanför bilen och stå inte inom kommunens parkområden.",
+      "en": "There is no general ban on simply sleeping inside a legally parked motorhome on regular streets or car parks in Ronneby. Follow the 24-hour weekday rule and local signs (parking discs apply in much of the centre, and 'Personbil klass I' signs exclude motorhomes). Keep everything inside the vehicle and stay out of municipal park areas."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är uttryckligen förbjuden inom kommunens parkområden (12 §) utan särskilt undantag, och även vid Ronneby brunnsområde, Karön och allmänna friluftsbad gäller skärpta ordningsregler. Stolar, bord, markis, grill och stödben hör inte hemma på vanliga P-platser utan hänvisas till ställplatser (t.ex. Ronneby Marina, Aspan och Saxemara) eller campingplatser som Ronneby Havscamping.",
+      "en": "Camping is explicitly banned in municipal park areas (§ 12) without special permission, and stricter public-order rules also apply around Ronneby Brunn, Karön, and public bathing areas. Chairs, tables, awnings, grills, and stabilizer jacks do not belong in regular car parks; use motorhome pitches (e.g. Ronneby Marina, Aspan, Saxemara) or campsites such as Ronneby Havscamping."
+    },
+    "zones": [
+      {
+        "id": "ronneby-parkomraden-brunn",
+        "name": {
+          "sv": "Kommunens parkområden, Ronneby Brunnspark och Karön",
+          "en": "Municipal parks, Ronneby Brunnspark & Karön"
+        },
+        "description": {
+          "sv": "Camping är förbjuden i alla kommunala parkområden enligt lokala ordningsföreskrifterna (12 §). Ronneby brunnsområde, Karön och allmänna friluftsbad omfattas också av kommunens ordningsregler.",
+          "en": "Camping is prohibited in all municipal park areas under the local ordinances (§ 12). Ronneby Brunnspark, Karön, and public beaches are also covered by municipal order rules."
+        },
+        "status": "strict_ban",
+        "lat": 56.1972,
+        "lng": 15.2764
+      }
+    ],
+    "sourceUrl": "https://www.ronneby.se",
+    "sourceLabel": {
+      "sv": "Ronneby kommun, Allmänna lokala ordningsföreskrifter (§ 12)",
+      "en": "Ronneby Municipality, Local ordinances (§ 12)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "1082": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Karlshamn förbjuder camping på offentlig plats utanför märkta ställplatser (§ 12). Att bara parkera och sova inne i husbilen utan saker utanför går bra där skyltning tillåter, inklusive på särskilda 24-timmars husbilsparkeringar i centrum.",
+      "en": "Karlshamn bans camping in public areas outside marked motorhome pitches (§ 12). Simply parking and sleeping inside the motorhome with nothing outside is allowed where signs permit, including designated 24-hour central motorhome bays."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "conditional",
+        "label": {
+          "sv": "Ja på vanlig P-plats och 24h-husbilsplatser, men förbud dagtid vid bl.a. Skeppsbron och BTH",
+          "en": "Yes in regular and 24h motorhome bays, but daytime bans apply at Skeppsbron and BTH"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Okej på vanliga P-platser och 24h-husbilsplatser utan saker utanför",
+          "en": "OK in regular and 24h motorhome bays with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats utanför märkt ställplats (§ 12)",
+          "en": "No, banned in public areas outside marked pitches (§ 12)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Karlshamns kommuns lokala ordningsföreskrifter (12 §): Camping från tält, husvagn, husbil eller liknande får inte ske på offentlig plats om inte särskilda ställplatser finns uppmärkta eller tillstånd inhämtats från kommunen (kommunstyrelsen).",
+      "en": "Karlshamn Municipality local ordinances (§ 12): Camping in tents, caravans, motorhomes, or similar is prohibited in public areas unless designated pitches are marked or municipal permission has been obtained."
+    },
+    "parkingOvernight": {
+      "sv": "Förbudet i 12 § gäller camping, inte ren parkering. I centrala Karlshamn finns särskilda 24-timmars parkeringsplatser för husbil vid Holländarplan/Rosenvägen och Körmölleplan/Bryggaregatan där du får parkera och bara sova inne i husbilen, men inga stolar, bord eller markiser får tas fram. På övriga P-platser gäller vanlig skyltning och 24-timmarsregeln, men husbilar får inte parkera vardagar kl. 08–18 vid bland annat Skeppsbron och parkeringen vid BTH.",
+      "en": "The § 12 ban covers camping, not regular parking. Central Karlshamn offers designated 24-hour motorhome parking bays at Holländarplan/Rosenvägen and Körmölleplan/Bryggaregatan where you may park and simply sleep inside the vehicle, with no chairs, tables, or awnings outside. Other car parks follow standard signs and the 24-hour rule, though motorhomes are banned weekdays 08:00–18:00 at Skeppsbron and the BTH car park."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping på offentlig plats (gator, torg, parker och vanliga parkeringar) är förbjuden enligt 12 § om inte platsen är särskilt märkt som ställplats. Du får alltså inte ställa ut stolar, bord, markis, grill eller stödben utanför bilen. För camping och service hänvisas till säsongsställplatserna i Väggahamnen och Svanevik samt campingarna i Kollevik och Långasjönäs.",
+      "en": "All camping in public areas (streets, squares, parks, and regular car parks) is prohibited under § 12 unless the area is marked as a motorhome pitch. Do not set out chairs, tables, awnings, grills, or stabilizer jacks. For camping and services, use the seasonal pitches at Väggahamnen and Svanevik or campsites at Kollevik and Långasjönäs."
+    },
+    "zones": [
+      {
+        "id": "karlshamn-centrum",
+        "name": {
+          "sv": "Karlshamns centrum",
+          "en": "Central Karlshamn"
+        },
+        "description": {
+          "sv": "Campingförbud på offentlig plats (§ 12). Särskilda 24-timmars husbilsparkeringar utan service finns vid Holländarplan/Rosenvägen och Körmölleplan/Bryggaregatan (inga saker utanför bilen). Parkeringsförbud för husbil vardagar kl. 08–18 vid bl.a. Skeppsbron och BTH.",
+          "en": "Camping banned in public areas (§ 12). Designated 24-hour motorhome parking without services is available at Holländarplan/Rosenvägen and Körmölleplan/Bryggaregatan (nothing outside the vehicle). Motorhomes may not park weekdays 08:00–18:00 at Skeppsbron and BTH."
+        },
+        "status": "restricted_zones",
+        "lat": 56.1703,
+        "lng": 14.8631
+      },
+      {
+        "id": "karlshamn-vagga-svanevik",
+        "name": {
+          "sv": "Väggahamnen, Svanevik och kustområdet",
+          "en": "Väggahamnen, Svanevik & coastal area"
+        },
+        "description": {
+          "sv": "Säsongsöppna ställplatser med service finns i Väggahamnen (maj–augusti) och Svanevik (juni–augusti), samt campingplatser i Kollevik och Långasjönäs. Utanför märkta platser råder campingförbud på offentlig plats och strikt terrängkörningsförbud i naturmark.",
+          "en": "Seasonal motorhome pitches with services are available at Väggahamnen (May–August) and Svanevik (June–August), plus campsites at Kollevik and Långasjönäs. Outside marked areas, public camping is banned and off-road driving laws apply."
+        },
+        "status": "restricted_zones",
+        "lat": 56.153,
+        "lng": 14.887
+      }
+    ],
+    "sourceUrl": "https://www.karlshamn.se",
+    "sourceLabel": {
+      "sv": "Karlshamns kommun, Lokala ordningsföreskrifter (§ 12) & husbilsparkering",
+      "en": "Karlshamn Municipality, Local ordinances (§ 12) & motorhome parking"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "1083": {
+    "status": "strict_ban",
+    "summary": {
+      "sv": "Sölvesborg tillåter bara camping på särskilt anordnade platser och förbjuder camping på alla offentliga platser, badplatser och badplatsparkeringar (§ 12.1).",
+      "en": "Sölvesborg only allows camping in specially designated areas and bans camping in all public spaces, beaches, and beach car parks (§ 12.1)."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats (P-skiva i centrum)",
+          "en": "Yes, in regular bays (parking disc in town centre)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på plats: ej på badplatsparkeringar, endast vanlig P-plats utan saker ute där skylt tillåter",
+          "en": "Depends: not at beach car parks; only regular bays with nothing outside where signs allow"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, endast tillåtet på särskilt anordnade camping- eller ställplatser (§ 12.1)",
+          "en": "No, only allowed at specially designated campsites or pitches (§ 12.1)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Sölvesborgs kommuns allmänna lokala ordningsföreskrifter (FFS 6.1, § 12.1 och § 1.4): Camping på offentliga platser, badplatser och badplatsernas parkeringar är endast tillåten på för ändamålet särskilt anordnade områden.",
+      "en": "Sölvesborg Municipality local ordinances (FFS 6.1, § 12.1 and § 1.4): Camping in public spaces, beaches, and beach car parks is only permitted in areas specially arranged for that purpose."
+    },
+    "parkingOvernight": {
+      "sv": "Förbudet i § 12.1 gäller camping, men kommunens badplatser och parkeringsplatser i direkt anslutning till badplatser omfattas särskilt av reglerna. På en vanlig kommunal P-plats där inga lokala förbudsskyltar finns får du som huvudregel parkera enligt skyltning (t.ex. 24-timmarsregeln eller P-skiva) och bara sova inne i husbilen utan något utanför. Vid kusten och badplatserna hänvisas övernattning till ställplatser och campingar.",
+      "en": "The § 12.1 rule bans camping, and municipal beaches along with their adjacent car parks are specifically included. In a regular municipal car park without local ban signs, you may generally park according to posted rules (such as the 24-hour rule or parking disc) and simply sleep inside the motorhome with nothing outside. Along the coast and beaches, overnight stays are directed to pitches and campsites."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är helt förbjuden på offentliga platser (gator, torg, parker) samt vid kommunens badplatser och deras parkeringsplatser om platsen inte är särskilt anordnad för camping. Du får inte ställa ut stolar, bord, markis, grill eller stödben utanför bilen. Använd ställplatser och campingar, exempelvis i Hällevik, Sandviken eller Tredenborg.",
+      "en": "Camping is strictly prohibited in public spaces (streets, squares, parks) as well as at municipal beaches and their car parks unless specially designated. Do not set out chairs, tables, awnings, grills, or stabilizer jacks. Use designated pitches and campsites, such as in Hällevik, Sandviken, or Tredenborg."
+    },
+    "zones": [
+      {
+        "id": "solvesborg-kust-badplatser",
+        "name": {
+          "sv": "Badplatser och kustorter (Sandviken, Hällevik, Tredenborg)",
+          "en": "Beaches & coastal villages (Sandviken, Hällevik, Tredenborg)"
+        },
+        "description": {
+          "sv": "Kommunens badplatser och parkeringsplatser vid badplatserna omfattas av campingförbudet i FFS 6.1 (§ 12.1 och § 1.4). Övernattning och camping hänvisas till ställplatser och campingar, till exempel vid Hälleviks hamn, Hälleviks Camping, Sandviken och Tredenborgs Camping.",
+          "en": "Municipal beaches and their adjacent car parks are covered by the camping ban in FFS 6.1 (§ 12.1 and § 1.4). Overnight stays and camping are directed to pitches and campsites such as Hällevik Harbour, Hällevik Camping, Sandviken, and Tredenborg Camping."
+        },
+        "status": "strict_ban",
+        "lat": 56.0135,
+        "lng": 14.696
+      },
+      {
+        "id": "solvesborg-centrum",
+        "name": {
+          "sv": "Sölvesborgs centrum och offentliga platser",
+          "en": "Central Sölvesborg & public areas"
+        },
+        "description": {
+          "sv": "Camping är förbjuden på alla offentliga platser utanför särskilt anordnade områden (§ 12.1). På centrala parkeringar gäller ofta P-skiva och lokal skyltning.",
+          "en": "Camping is banned in all public spaces outside specially designated areas (§ 12.1). Central car parks often require a parking disc and follow posted time limits."
+        },
+        "status": "strict_ban",
+        "lat": 56.0517,
+        "lng": 14.5797
+      }
+    ],
+    "sourceUrl": "https://www.solvesborg.se",
+    "sourceLabel": {
+      "sv": "Sölvesborgs kommun, Allmänna lokala ordningsföreskrifter (FFS 6.1, § 12.1)",
+      "en": "Sölvesborg Municipality, Local ordinances (FFS 6.1, § 12.1)"
+    },
+    "lastVerified": "2026-12-29"
+  }
+}

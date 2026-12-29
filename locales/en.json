@@ -1,0 +1,174 @@
+{
+  "app": {
+    "name": "Husbilskollen",
+    "tagline": "Municipal motorhome rules in Sweden"
+  },
+  "tabs": {
+    "map": "Map",
+    "municipalities": "Municipalities",
+    "rules": "Basic Rules"
+  },
+  "language": {
+    "switchLabel": "Switch language",
+    "sv": "SV",
+    "en": "EN"
+  },
+  "status": {
+    "standard": "Basic rules",
+    "restricted_zones": "Restricted zones",
+    "strict_ban": "Stricter ban",
+    "unverified": "Not reviewed"
+  },
+  "map": {
+    "title": "Map of Sweden",
+    "subtitle": "Tap any municipality on the map or use GPS.",
+    "locateButton": "Where am I now?",
+    "locating": "Finding location...",
+    "resetView": "All of Sweden",
+    "legendButton": "Legend",
+    "offlineReady": "Offline ready",
+    "cloudSynced": "Cloud synced",
+    "layerStellplatser": "Pitches ({{count}})",
+    "layerRestAreas": "Rest areas ({{count}})",
+    "dataReadyPill": "{{total}} municipalities • {{verified}} reviewed",
+    "tapHint": "Tap any municipality or zone, or toggle pitches and rest areas above.",
+    "openDetailsButton": "View full rules",
+    "openUnverifiedButton": "Open municipality",
+    "zoneSelectedPrefix": "Selected zone:",
+    "gpsPermissionDenied": "Location access was denied. Enable location permissions to use GPS.",
+    "gpsUnavailable": "Could not get your location right now. Try again or search in the Municipalities tab.",
+    "gpsOutsideSweden": "Your location appears to be outside Sweden—tap any municipality on the map instead.",
+    "gpsFound": "You are in {{name}} ({{county}}).",
+    "legendTitle": "Map color coding",
+    "legend": {
+      "standard": "No extra local bans beyond national basic rules",
+      "zones": "Specific restricted zones or exceptions within the municipality",
+      "strict": "Stricter local camping ban in public areas",
+      "unverified": "Not reviewed yet (national basic rules shown)",
+      "stellplats": "Motorhome pitch (from OpenStreetMap – info only)",
+      "rest_area": "Roadside rest area (up to 24h weekdays unless signed otherwise)"
+    },
+    "place": {
+      "stellplats": "Motorhome pitch",
+      "rest_area": "Rest area",
+      "inMunicipality": "Located in {{name}}",
+      "directionsButton": "Directions",
+      "websiteButton": "Website",
+      "municipalityRulesButton": "Rules in {{name}}",
+      "feeYes": "Paid",
+      "feeNo": "Free",
+      "capacity": "{{count}} spaces",
+      "noExtraInfo": "Map info from OpenStreetMap—always check signs on site.",
+      "facilities": {
+        "electricity": "Electricity",
+        "water": "Water",
+        "toilets": "Toilets",
+        "dump": "Dump station",
+        "waste": "Waste"
+      }
+    }
+  },
+  "municipalities": {
+    "title": "Sweden's 290 municipalities",
+    "subtitle": "Search by municipality or county to view local ordinances, zones, and official sources.",
+    "searchPlaceholder": "Search municipality or county (e.g. Gotland, Jämtland)...",
+    "stats": "Showing {{shown}} of {{total}} municipalities ({{verified}} reviewed)",
+    "filters": {
+      "all": "All ({{count}})",
+      "verified": "Reviewed ({{count}})",
+      "strict_ban": "Stricter ({{count}})",
+      "restricted_zones": "Zones ({{count}})",
+      "standard": "Basic rules ({{count}})"
+    },
+    "unverifiedPreview": "Not reviewed yet – tap for basic rules and a quick municipal lookup.",
+    "zonesCount_one": "{{count}} noted zone",
+    "zonesCount_other": "{{count}} noted zones",
+    "noResultsTitle": "No municipality found",
+    "noResultsBody": "Try another municipality or county name, or reset the active filter."
+  },
+  "detail": {
+    "back": "Back",
+    "notFoundTitle": "Municipality not found",
+    "notFoundBody": "Could not find a municipality with that code.",
+    "countyAndCode": "{{county}} • Code {{code}}",
+    "quickCheckTitle": "At a glance in {{name}}",
+    "verdictDayParking": "Daytime parking",
+    "verdictOvernight": "Sleeping in the motorhome",
+    "verdictCamping": "Camping (chairs, awning, grill)",
+    "ordinanceTitle": "What the local ordinance states",
+    "parkingTitle": "Parking & sleeping in your motorhome",
+    "campingTitle": "Camping in public areas",
+    "zonesTitle": "Notable zones & exceptions",
+    "noZonesNote": "No extra local restricted zones noted beyond Sweden's basic rules and posted road signs.",
+    "sourceTitle": "Official source & review",
+    "lastVerified": "Last verified: {{date}}",
+    "openSourceButton": "Open municipality website",
+    "disclaimer": "Remember: Road signs on site (local traffic regulations) always take priority.",
+    "unverifiedTitle": "Not reviewed yet",
+    "unverifiedBody": "We have not manually reviewed {{name}}'s local ordinances yet. Until then, Sweden's basic rules and posted road signs always apply—check the municipality's website if you plan to stay in town or near beaches.",
+    "searchOrdinancesButton": "Search {{name}} local ordinances",
+    "openBasicRulesButton": "Read Sweden's basic rules",
+    "reportCardTitle": "Have the rules changed?",
+    "reportCardBody": "Spotted new signs or updated local ordinances? Send us a quick tip so we can review and update the app.",
+    "reportButton": "Report a change or tip"
+  },
+  "report": {
+    "title": "Report a change",
+    "municipalityLabel": "Municipality",
+    "unknownMunicipality": "Unknown municipality",
+    "categoryLabel": "What is this about?",
+    "categories": {
+      "new_ban": "New ban / new road signs",
+      "lifted_ban": "Rules relaxed or lifted",
+      "new_zone": "New zone, beach or nature reserve",
+      "wrong_info": "Incorrect info in the app",
+      "other": "Other tip"
+    },
+    "descriptionLabel": "Briefly describe what changed",
+    "descriptionPlaceholder": "E.g. New signs at the guest harbor banning motorhome parking 00:00–06:00...",
+    "sourceUrlLabel": "Link to municipal page (optional)",
+    "validationTooShort": "Please write at least a few words so we know what to verify.",
+    "submitButton": "Send tip",
+    "thanksTitle": "Thank you for your tip!",
+    "sentCloudBody": "Your tip has been submitted and will be reviewed before the rules are updated.",
+    "queuedOfflineBody": "Your tip was saved locally on your device and will sync automatically once cloud storage and internet are connected.",
+    "doneButton": "Back to municipality"
+  },
+  "rules": {
+    "title": "Basic rules in Sweden",
+    "subtitle": "These national rules apply everywhere in Sweden unless road signs or local ordinances state otherwise.",
+    "disclaimer": "Remember: Road signs on site always take priority.",
+    "cards": {
+      "parkingVsCamping": {
+        "title": "Parking vs. camping",
+        "badge": "Key difference",
+        "body": "Parking legally and sleeping inside the motorhome normally counts as parking and is generally allowed. Setting out chairs, tables, a grill, awning, or leveling jacks counts as camping and is usually only allowed at campsites or dedicated pitches."
+      },
+      "twentyFourHours": {
+        "title": "The 24-hour rule",
+        "badge": "Weekdays",
+        "body": "On public roads and parking lots in built-up areas, you may park for up to 24 consecutive hours on weekdays. Saturdays, Sundays, and public holidays are normally excluded unless signs indicate a shorter limit."
+      },
+      "vehicleClass": {
+        "title": "Passenger car class II & weight",
+        "badge": "Parking bays",
+        "body": "Most motorhomes are classified as passenger car class II. You may use standard parking spaces if the vehicle fits within the bay and meets any posted weight, length, or height limits. Motorhomes over 3.5 tonnes may face local night restrictions."
+      },
+      "nature": {
+        "title": "Right of public access does not cover vehicles",
+        "badge": "Off-road driving ban",
+        "body": "Sweden's right of public access (Allemansrätten) does not apply to motorized vehicles. Driving or parking on beaches, forests, meadows, or grass is prohibited by law, even with landowner permission."
+      },
+      "localRules": {
+        "title": "Local municipal ordinances",
+        "badge": "Varies locally",
+        "body": "Municipalities can ban camping in public areas (across the whole municipality or in specific zones) via local ordinances, and set time or overnight limits on specific parking lots via local traffic regulations."
+      },
+      "restAreas": {
+        "title": "Rest areas & private roads",
+        "badge": "On the road",
+        "body": "At Swedish Transport Administration rest areas, you may normally rest up to 24 hours on weekdays unless signed otherwise. On private roads, the road owner sets the rules—never block traffic and ask permission near homes."
+      }
+    }
+  }
+}

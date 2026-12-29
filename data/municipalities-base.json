@@ -1,0 +1,2322 @@
+[
+  {
+    "code": "1440",
+    "name": "Ale",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.9667,
+    "lng": 12.23015
+  },
+  {
+    "code": "1489",
+    "name": "Alingsås",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.98679,
+    "lng": 12.53509
+  },
+  {
+    "code": "0764",
+    "name": "Alvesta",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.84952,
+    "lng": 14.49569
+  },
+  {
+    "code": "0604",
+    "name": "Aneby",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.86561,
+    "lng": 14.79578
+  },
+  {
+    "code": "1984",
+    "name": "Arboga",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.35484,
+    "lng": 15.78551
+  },
+  {
+    "code": "2506",
+    "name": "Arjeplog",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 66.36485,
+    "lng": 17.23931
+  },
+  {
+    "code": "2505",
+    "name": "Arvidsjaur",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 65.68405,
+    "lng": 19.25879
+  },
+  {
+    "code": "1784",
+    "name": "Arvika",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.68619,
+    "lng": 12.63023
+  },
+  {
+    "code": "1882",
+    "name": "Askersund",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 58.85317,
+    "lng": 14.95325
+  },
+  {
+    "code": "2084",
+    "name": "Avesta",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.21365,
+    "lng": 16.36511
+  },
+  {
+    "code": "1460",
+    "name": "Bengtsfors",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 59.03457,
+    "lng": 12.20302
+  },
+  {
+    "code": "2326",
+    "name": "Berg",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 62.769,
+    "lng": 13.78266
+  },
+  {
+    "code": "2403",
+    "name": "Bjurholm",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 63.94639,
+    "lng": 18.99147
+  },
+  {
+    "code": "1260",
+    "name": "Bjuv",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.05394,
+    "lng": 12.96641
+  },
+  {
+    "code": "2582",
+    "name": "Boden",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 66.06213,
+    "lng": 21.34159
+  },
+  {
+    "code": "1443",
+    "name": "Bollebygd",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.73823,
+    "lng": 12.61896
+  },
+  {
+    "code": "2183",
+    "name": "Bollnäs",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 61.31249,
+    "lng": 16.37811
+  },
+  {
+    "code": "0885",
+    "name": "Borgholm",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 56.99034,
+    "lng": 16.84636
+  },
+  {
+    "code": "2081",
+    "name": "Borlänge",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.4489,
+    "lng": 15.36068
+  },
+  {
+    "code": "1490",
+    "name": "Borås",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.7323,
+    "lng": 12.94084
+  },
+  {
+    "code": "0127",
+    "name": "Botkyrka",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.15891,
+    "lng": 17.81999
+  },
+  {
+    "code": "0560",
+    "name": "Boxholm",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.14222,
+    "lng": 15.12217
+  },
+  {
+    "code": "1272",
+    "name": "Bromölla",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.12437,
+    "lng": 14.49569
+  },
+  {
+    "code": "2305",
+    "name": "Bräcke",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 62.85699,
+    "lng": 15.59592
+  },
+  {
+    "code": "1231",
+    "name": "Burlöv",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.63333,
+    "lng": 13.09481
+  },
+  {
+    "code": "1278",
+    "name": "Båstad",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.40287,
+    "lng": 12.76673
+  },
+  {
+    "code": "1438",
+    "name": "Dals-Ed",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.96453,
+    "lng": 11.88579
+  },
+  {
+    "code": "0162",
+    "name": "Danderyd",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.40628,
+    "lng": 18.05444
+  },
+  {
+    "code": "1862",
+    "name": "Degerfors",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.16266,
+    "lng": 14.42404
+  },
+  {
+    "code": "2425",
+    "name": "Dorotea",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.52099,
+    "lng": 15.90971
+  },
+  {
+    "code": "1730",
+    "name": "Eda",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.7967,
+    "lng": 12.19326
+  },
+  {
+    "code": "0125",
+    "name": "Ekerö",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.35228,
+    "lng": 17.6486
+  },
+  {
+    "code": "0686",
+    "name": "Eksjö",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.61902,
+    "lng": 15.20933
+  },
+  {
+    "code": "0862",
+    "name": "Emmaboda",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 56.63611,
+    "lng": 15.5544
+  },
+  {
+    "code": "0381",
+    "name": "Enköping",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 59.66318,
+    "lng": 17.14349
+  },
+  {
+    "code": "0484",
+    "name": "Eskilstuna",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 59.31818,
+    "lng": 16.42383
+  },
+  {
+    "code": "1285",
+    "name": "Eslöv",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.83596,
+    "lng": 13.36755
+  },
+  {
+    "code": "1445",
+    "name": "Essunga",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.18648,
+    "lng": 12.74866
+  },
+  {
+    "code": "1982",
+    "name": "Fagersta",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.94734,
+    "lng": 15.88708
+  },
+  {
+    "code": "1382",
+    "name": "Falkenberg",
+    "countyCode": "13",
+    "county": "Hallands län",
+    "lat": 57.03492,
+    "lng": 12.71725
+  },
+  {
+    "code": "1499",
+    "name": "Falköping",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.14525,
+    "lng": 13.5502
+  },
+  {
+    "code": "2080",
+    "name": "Falun",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.75133,
+    "lng": 15.8394
+  },
+  {
+    "code": "1782",
+    "name": "Filipstad",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.85245,
+    "lng": 14.15318
+  },
+  {
+    "code": "0562",
+    "name": "Finspång",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.80469,
+    "lng": 15.77603
+  },
+  {
+    "code": "0482",
+    "name": "Flen",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 59.06551,
+    "lng": 16.70171
+  },
+  {
+    "code": "1763",
+    "name": "Forshaga",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.65134,
+    "lng": 13.50817
+  },
+  {
+    "code": "1439",
+    "name": "Färgelanda",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.63107,
+    "lng": 12.01521
+  },
+  {
+    "code": "2026",
+    "name": "Gagnef",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.47661,
+    "lng": 14.89613
+  },
+  {
+    "code": "0662",
+    "name": "Gislaved",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.2543,
+    "lng": 13.50804
+  },
+  {
+    "code": "0461",
+    "name": "Gnesta",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 59.08227,
+    "lng": 17.14893
+  },
+  {
+    "code": "0617",
+    "name": "Gnosjö",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.35635,
+    "lng": 13.80452
+  },
+  {
+    "code": "0980",
+    "name": "Gotland",
+    "countyCode": "09",
+    "county": "Gotlands län",
+    "lat": 57.50914,
+    "lng": 18.55608
+  },
+  {
+    "code": "1764",
+    "name": "Grums",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.39109,
+    "lng": 13.01562
+  },
+  {
+    "code": "1444",
+    "name": "Grästorp",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.33024,
+    "lng": 12.65986
+  },
+  {
+    "code": "1447",
+    "name": "Gullspång",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.933,
+    "lng": 14.16441
+  },
+  {
+    "code": "2523",
+    "name": "Gällivare",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 67.28926,
+    "lng": 20.07825
+  },
+  {
+    "code": "2180",
+    "name": "Gävle",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 60.68105,
+    "lng": 17.11499
+  },
+  {
+    "code": "1480",
+    "name": "Göteborg",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.69293,
+    "lng": 11.88344
+  },
+  {
+    "code": "1471",
+    "name": "Götene",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.55807,
+    "lng": 13.47581
+  },
+  {
+    "code": "0643",
+    "name": "Habo",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.97073,
+    "lng": 14.0625
+  },
+  {
+    "code": "1783",
+    "name": "Hagfors",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 60.08427,
+    "lng": 13.63079
+  },
+  {
+    "code": "1861",
+    "name": "Hallsberg",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.00382,
+    "lng": 15.24535
+  },
+  {
+    "code": "1961",
+    "name": "Hallstahammar",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.58841,
+    "lng": 16.22033
+  },
+  {
+    "code": "1380",
+    "name": "Halmstad",
+    "countyCode": "13",
+    "county": "Hallands län",
+    "lat": 56.7441,
+    "lng": 12.96741
+  },
+  {
+    "code": "1761",
+    "name": "Hammarö",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.31062,
+    "lng": 13.54033
+  },
+  {
+    "code": "0136",
+    "name": "Haninge",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.02306,
+    "lng": 18.28408
+  },
+  {
+    "code": "2583",
+    "name": "Haparanda",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 65.84617,
+    "lng": 23.81826
+  },
+  {
+    "code": "0331",
+    "name": "Heby",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 60.08923,
+    "lng": 17.01486
+  },
+  {
+    "code": "2083",
+    "name": "Hedemora",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.35465,
+    "lng": 16.0602
+  },
+  {
+    "code": "1283",
+    "name": "Helsingborg",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.06519,
+    "lng": 12.7842
+  },
+  {
+    "code": "1466",
+    "name": "Herrljunga",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.01323,
+    "lng": 13.11075
+  },
+  {
+    "code": "1497",
+    "name": "Hjo",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.27213,
+    "lng": 14.22912
+  },
+  {
+    "code": "2104",
+    "name": "Hofors",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 60.49126,
+    "lng": 16.41835
+  },
+  {
+    "code": "0126",
+    "name": "Huddinge",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.21394,
+    "lng": 18.01648
+  },
+  {
+    "code": "2184",
+    "name": "Hudiksvall",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 61.77535,
+    "lng": 16.8221
+  },
+  {
+    "code": "0860",
+    "name": "Hultsfred",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 57.39847,
+    "lng": 15.8017
+  },
+  {
+    "code": "1315",
+    "name": "Hylte",
+    "countyCode": "13",
+    "county": "Hallands län",
+    "lat": 56.97436,
+    "lng": 13.2777
+  },
+  {
+    "code": "0305",
+    "name": "Håbo",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 59.62693,
+    "lng": 17.50336
+  },
+  {
+    "code": "1863",
+    "name": "Hällefors",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.77772,
+    "lng": 14.61669
+  },
+  {
+    "code": "2361",
+    "name": "Härjedalen",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 62.21275,
+    "lng": 13.70328
+  },
+  {
+    "code": "2280",
+    "name": "Härnösand",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 62.71303,
+    "lng": 17.72429
+  },
+  {
+    "code": "1401",
+    "name": "Härryda",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.66946,
+    "lng": 12.31962
+  },
+  {
+    "code": "1293",
+    "name": "Hässleholm",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.20271,
+    "lng": 13.72448
+  },
+  {
+    "code": "1284",
+    "name": "Höganäs",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.22425,
+    "lng": 12.60426
+  },
+  {
+    "code": "0821",
+    "name": "Högsby",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 57.13421,
+    "lng": 15.93465
+  },
+  {
+    "code": "1266",
+    "name": "Hörby",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.83751,
+    "lng": 13.73062
+  },
+  {
+    "code": "1267",
+    "name": "Höör",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.94957,
+    "lng": 13.51393
+  },
+  {
+    "code": "2510",
+    "name": "Jokkmokk",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 66.89779,
+    "lng": 18.64962
+  },
+  {
+    "code": "0123",
+    "name": "Järfälla",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.43328,
+    "lng": 17.81867
+  },
+  {
+    "code": "0680",
+    "name": "Jönköping",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.77456,
+    "lng": 14.191
+  },
+  {
+    "code": "2514",
+    "name": "Kalix",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 65.9136,
+    "lng": 23.00279
+  },
+  {
+    "code": "0880",
+    "name": "Kalmar",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 56.68578,
+    "lng": 16.1704
+  },
+  {
+    "code": "1446",
+    "name": "Karlsborg",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.60673,
+    "lng": 14.45977
+  },
+  {
+    "code": "1082",
+    "name": "Karlshamn",
+    "countyCode": "10",
+    "county": "Blekinge län",
+    "lat": 56.24778,
+    "lng": 14.86875
+  },
+  {
+    "code": "1883",
+    "name": "Karlskoga",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.37749,
+    "lng": 14.56611
+  },
+  {
+    "code": "1080",
+    "name": "Karlskrona",
+    "countyCode": "10",
+    "county": "Blekinge län",
+    "lat": 56.25599,
+    "lng": 15.68123
+  },
+  {
+    "code": "1780",
+    "name": "Karlstad",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.47542,
+    "lng": 13.62091
+  },
+  {
+    "code": "0483",
+    "name": "Katrineholm",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 59.01347,
+    "lng": 16.26672
+  },
+  {
+    "code": "1715",
+    "name": "Kil",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.57129,
+    "lng": 13.20207
+  },
+  {
+    "code": "0513",
+    "name": "Kinda",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 57.99918,
+    "lng": 15.73014
+  },
+  {
+    "code": "2584",
+    "name": "Kiruna",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 68.16269,
+    "lng": 20.71106
+  },
+  {
+    "code": "1276",
+    "name": "Klippan",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.11181,
+    "lng": 13.24645
+  },
+  {
+    "code": "0330",
+    "name": "Knivsta",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 59.75431,
+    "lng": 17.85789
+  },
+  {
+    "code": "2282",
+    "name": "Kramfors",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 62.97804,
+    "lng": 17.97605
+  },
+  {
+    "code": "1290",
+    "name": "Kristianstad",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.00056,
+    "lng": 14.15241
+  },
+  {
+    "code": "1781",
+    "name": "Kristinehamn",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.24361,
+    "lng": 14.09419
+  },
+  {
+    "code": "2309",
+    "name": "Krokom",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 63.77394,
+    "lng": 14.20785
+  },
+  {
+    "code": "1881",
+    "name": "Kumla",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.12423,
+    "lng": 15.13944
+  },
+  {
+    "code": "1384",
+    "name": "Kungsbacka",
+    "countyCode": "13",
+    "county": "Hallands län",
+    "lat": 57.43634,
+    "lng": 12.09137
+  },
+  {
+    "code": "1960",
+    "name": "Kungsör",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.41527,
+    "lng": 16.0868
+  },
+  {
+    "code": "1482",
+    "name": "Kungälv",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.8904,
+    "lng": 11.80127
+  },
+  {
+    "code": "1261",
+    "name": "Kävlinge",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.78759,
+    "lng": 13.04102
+  },
+  {
+    "code": "1983",
+    "name": "Köping",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.57461,
+    "lng": 15.88789
+  },
+  {
+    "code": "1381",
+    "name": "Laholm",
+    "countyCode": "13",
+    "county": "Hallands län",
+    "lat": 56.50158,
+    "lng": 13.18014
+  },
+  {
+    "code": "1282",
+    "name": "Landskrona",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.89003,
+    "lng": 12.8701
+  },
+  {
+    "code": "1860",
+    "name": "Laxå",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 58.91886,
+    "lng": 14.54754
+  },
+  {
+    "code": "1814",
+    "name": "Lekeberg",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.17942,
+    "lng": 14.79138
+  },
+  {
+    "code": "2029",
+    "name": "Leksand",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.71675,
+    "lng": 14.92391
+  },
+  {
+    "code": "1441",
+    "name": "Lerum",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.82477,
+    "lng": 12.32439
+  },
+  {
+    "code": "0761",
+    "name": "Lessebo",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.77509,
+    "lng": 15.31874
+  },
+  {
+    "code": "0186",
+    "name": "Lidingö",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.36467,
+    "lng": 18.18137
+  },
+  {
+    "code": "1494",
+    "name": "Lidköping",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.50815,
+    "lng": 13.03797
+  },
+  {
+    "code": "1462",
+    "name": "Lilla Edet",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.13303,
+    "lng": 12.14235
+  },
+  {
+    "code": "1885",
+    "name": "Lindesberg",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.6489,
+    "lng": 15.33198
+  },
+  {
+    "code": "0580",
+    "name": "Linköping",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.37157,
+    "lng": 15.59924
+  },
+  {
+    "code": "0781",
+    "name": "Ljungby",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.81431,
+    "lng": 13.82769
+  },
+  {
+    "code": "2161",
+    "name": "Ljusdal",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 61.8531,
+    "lng": 15.53778
+  },
+  {
+    "code": "1864",
+    "name": "Ljusnarsberg",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.93709,
+    "lng": 14.96785
+  },
+  {
+    "code": "1262",
+    "name": "Lomma",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.70496,
+    "lng": 13.06516
+  },
+  {
+    "code": "2085",
+    "name": "Ludvika",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.18203,
+    "lng": 14.76237
+  },
+  {
+    "code": "2580",
+    "name": "Luleå",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 65.70346,
+    "lng": 22.21805
+  },
+  {
+    "code": "1281",
+    "name": "Lund",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.66778,
+    "lng": 13.37302
+  },
+  {
+    "code": "2481",
+    "name": "Lycksele",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.65376,
+    "lng": 18.46016
+  },
+  {
+    "code": "1484",
+    "name": "Lysekil",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.32769,
+    "lng": 11.44867
+  },
+  {
+    "code": "1280",
+    "name": "Malmö",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.56553,
+    "lng": 13.01087
+  },
+  {
+    "code": "2023",
+    "name": "Malung-Sälen",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.8844,
+    "lng": 13.36851
+  },
+  {
+    "code": "2418",
+    "name": "Malå",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 65.23696,
+    "lng": 18.72629
+  },
+  {
+    "code": "1493",
+    "name": "Mariestad",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.74873,
+    "lng": 13.80556
+  },
+  {
+    "code": "1463",
+    "name": "Mark",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.46421,
+    "lng": 12.6068
+  },
+  {
+    "code": "0767",
+    "name": "Markaryd",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.54103,
+    "lng": 13.61318
+  },
+  {
+    "code": "1461",
+    "name": "Mellerud",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.69815,
+    "lng": 12.42326
+  },
+  {
+    "code": "0586",
+    "name": "Mjölby",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.32287,
+    "lng": 15.16758
+  },
+  {
+    "code": "2062",
+    "name": "Mora",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 61.03255,
+    "lng": 14.26021
+  },
+  {
+    "code": "0583",
+    "name": "Motala",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.63144,
+    "lng": 15.17025
+  },
+  {
+    "code": "0642",
+    "name": "Mullsjö",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.95312,
+    "lng": 13.8281
+  },
+  {
+    "code": "1430",
+    "name": "Munkedal",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.57911,
+    "lng": 11.70875
+  },
+  {
+    "code": "1762",
+    "name": "Munkfors",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.82151,
+    "lng": 13.47891
+  },
+  {
+    "code": "1481",
+    "name": "Mölndal",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.60925,
+    "lng": 12.09
+  },
+  {
+    "code": "0861",
+    "name": "Mönsterås",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 57.05585,
+    "lng": 16.43458
+  },
+  {
+    "code": "0840",
+    "name": "Mörbylånga",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 56.50438,
+    "lng": 16.51474
+  },
+  {
+    "code": "0182",
+    "name": "Nacka",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.30034,
+    "lng": 18.25433
+  },
+  {
+    "code": "1884",
+    "name": "Nora",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.53488,
+    "lng": 14.88968
+  },
+  {
+    "code": "1962",
+    "name": "Norberg",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 60.07681,
+    "lng": 15.96892
+  },
+  {
+    "code": "2132",
+    "name": "Nordanstig",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 62.0513,
+    "lng": 17.05597
+  },
+  {
+    "code": "2401",
+    "name": "Nordmaling",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 63.6422,
+    "lng": 19.4127
+  },
+  {
+    "code": "0581",
+    "name": "Norrköping",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.59067,
+    "lng": 16.38101
+  },
+  {
+    "code": "0188",
+    "name": "Norrtälje",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.78849,
+    "lng": 18.83974
+  },
+  {
+    "code": "2417",
+    "name": "Norsjö",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.93139,
+    "lng": 19.5512
+  },
+  {
+    "code": "0881",
+    "name": "Nybro",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 56.83623,
+    "lng": 15.8854
+  },
+  {
+    "code": "0140",
+    "name": "Nykvarn",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.19379,
+    "lng": 17.39505
+  },
+  {
+    "code": "0480",
+    "name": "Nyköping",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 58.7932,
+    "lng": 16.98969
+  },
+  {
+    "code": "0192",
+    "name": "Nynäshamn",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 58.89759,
+    "lng": 17.88463
+  },
+  {
+    "code": "0682",
+    "name": "Nässjö",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.61647,
+    "lng": 14.65483
+  },
+  {
+    "code": "2101",
+    "name": "Ockelbo",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 60.92493,
+    "lng": 16.5737
+  },
+  {
+    "code": "1060",
+    "name": "Olofström",
+    "countyCode": "10",
+    "county": "Blekinge län",
+    "lat": 56.32112,
+    "lng": 14.56329
+  },
+  {
+    "code": "2034",
+    "name": "Orsa",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 61.31814,
+    "lng": 14.71621
+  },
+  {
+    "code": "1421",
+    "name": "Orust",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.16112,
+    "lng": 11.58723
+  },
+  {
+    "code": "1273",
+    "name": "Osby",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.41568,
+    "lng": 14.14753
+  },
+  {
+    "code": "0882",
+    "name": "Oskarshamn",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 57.38647,
+    "lng": 16.42403
+  },
+  {
+    "code": "2121",
+    "name": "Ovanåker",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 61.36628,
+    "lng": 15.76993
+  },
+  {
+    "code": "0481",
+    "name": "Oxelösund",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 58.6721,
+    "lng": 17.11815
+  },
+  {
+    "code": "2521",
+    "name": "Pajala",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 67.31507,
+    "lng": 22.89356
+  },
+  {
+    "code": "1402",
+    "name": "Partille",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.73167,
+    "lng": 12.12817
+  },
+  {
+    "code": "1275",
+    "name": "Perstorp",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.18713,
+    "lng": 13.3747
+  },
+  {
+    "code": "2581",
+    "name": "Piteå",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 65.37635,
+    "lng": 21.00769
+  },
+  {
+    "code": "2303",
+    "name": "Ragunda",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 63.18758,
+    "lng": 16.0558
+  },
+  {
+    "code": "2409",
+    "name": "Robertsfors",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.18529,
+    "lng": 20.78864
+  },
+  {
+    "code": "1081",
+    "name": "Ronneby",
+    "countyCode": "10",
+    "county": "Blekinge län",
+    "lat": 56.29161,
+    "lng": 15.24043
+  },
+  {
+    "code": "2031",
+    "name": "Rättvik",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 61.11707,
+    "lng": 15.29675
+  },
+  {
+    "code": "1981",
+    "name": "Sala",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.95986,
+    "lng": 16.48919
+  },
+  {
+    "code": "0128",
+    "name": "Salem",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.23892,
+    "lng": 17.68925
+  },
+  {
+    "code": "2181",
+    "name": "Sandviken",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 60.54073,
+    "lng": 16.65673
+  },
+  {
+    "code": "0191",
+    "name": "Sigtuna",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.64841,
+    "lng": 17.8908
+  },
+  {
+    "code": "1291",
+    "name": "Simrishamn",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.58075,
+    "lng": 14.20783
+  },
+  {
+    "code": "1265",
+    "name": "Sjöbo",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.64277,
+    "lng": 13.74415
+  },
+  {
+    "code": "1495",
+    "name": "Skara",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.37946,
+    "lng": 13.47801
+  },
+  {
+    "code": "2482",
+    "name": "Skellefteå",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.80639,
+    "lng": 20.59336
+  },
+  {
+    "code": "1904",
+    "name": "Skinnskatteberg",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.79709,
+    "lng": 15.72118
+  },
+  {
+    "code": "1264",
+    "name": "Skurup",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.46898,
+    "lng": 13.54938
+  },
+  {
+    "code": "1496",
+    "name": "Skövde",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.42857,
+    "lng": 13.90538
+  },
+  {
+    "code": "2061",
+    "name": "Smedjebacken",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.08807,
+    "lng": 15.45489
+  },
+  {
+    "code": "2283",
+    "name": "Sollefteå",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 63.44029,
+    "lng": 16.88554
+  },
+  {
+    "code": "0163",
+    "name": "Sollentuna",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.45114,
+    "lng": 17.9308
+  },
+  {
+    "code": "0184",
+    "name": "Solna",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.36903,
+    "lng": 18.00832
+  },
+  {
+    "code": "2422",
+    "name": "Sorsele",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 65.72196,
+    "lng": 16.73552
+  },
+  {
+    "code": "1427",
+    "name": "Sotenäs",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.40371,
+    "lng": 11.30162
+  },
+  {
+    "code": "1230",
+    "name": "Staffanstorp",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.64581,
+    "lng": 13.21087
+  },
+  {
+    "code": "1415",
+    "name": "Stenungsund",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.05485,
+    "lng": 11.90268
+  },
+  {
+    "code": "0180",
+    "name": "Stockholm",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.32203,
+    "lng": 17.99689
+  },
+  {
+    "code": "1760",
+    "name": "Storfors",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.48927,
+    "lng": 14.25746
+  },
+  {
+    "code": "2421",
+    "name": "Storuman",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 65.4375,
+    "lng": 16.04945
+  },
+  {
+    "code": "0486",
+    "name": "Strängnäs",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 59.35633,
+    "lng": 17.06928
+  },
+  {
+    "code": "1486",
+    "name": "Strömstad",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.94654,
+    "lng": 11.22994
+  },
+  {
+    "code": "2313",
+    "name": "Strömsund",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 64.22189,
+    "lng": 15.22563
+  },
+  {
+    "code": "0183",
+    "name": "Sundbyberg",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.37829,
+    "lng": 17.9602
+  },
+  {
+    "code": "2281",
+    "name": "Sundsvall",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 62.47504,
+    "lng": 16.95106
+  },
+  {
+    "code": "1766",
+    "name": "Sunne",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.89689,
+    "lng": 13.05991
+  },
+  {
+    "code": "1907",
+    "name": "Surahammar",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.76721,
+    "lng": 16.12159
+  },
+  {
+    "code": "1214",
+    "name": "Svalöv",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.95859,
+    "lng": 13.12534
+  },
+  {
+    "code": "1263",
+    "name": "Svedala",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.53409,
+    "lng": 13.26227
+  },
+  {
+    "code": "1465",
+    "name": "Svenljunga",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.39037,
+    "lng": 13.06199
+  },
+  {
+    "code": "1785",
+    "name": "Säffle",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.15296,
+    "lng": 12.89416
+  },
+  {
+    "code": "2082",
+    "name": "Säter",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.37454,
+    "lng": 15.69713
+  },
+  {
+    "code": "0684",
+    "name": "Sävsjö",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.32782,
+    "lng": 14.58126
+  },
+  {
+    "code": "2182",
+    "name": "Söderhamn",
+    "countyCode": "21",
+    "county": "Gävleborgs län",
+    "lat": 61.2544,
+    "lng": 16.96508
+  },
+  {
+    "code": "0582",
+    "name": "Söderköping",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.3938,
+    "lng": 16.58403
+  },
+  {
+    "code": "0181",
+    "name": "Södertälje",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.10235,
+    "lng": 17.54255
+  },
+  {
+    "code": "1083",
+    "name": "Sölvesborg",
+    "countyCode": "10",
+    "county": "Blekinge län",
+    "lat": 56.06918,
+    "lng": 14.66475
+  },
+  {
+    "code": "1435",
+    "name": "Tanum",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.69697,
+    "lng": 11.38757
+  },
+  {
+    "code": "1472",
+    "name": "Tibro",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.45125,
+    "lng": 14.2221
+  },
+  {
+    "code": "1498",
+    "name": "Tidaholm",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.14708,
+    "lng": 13.94482
+  },
+  {
+    "code": "0360",
+    "name": "Tierp",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 60.3888,
+    "lng": 17.66692
+  },
+  {
+    "code": "2262",
+    "name": "Timrå",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 62.61309,
+    "lng": 17.36285
+  },
+  {
+    "code": "0763",
+    "name": "Tingsryd",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.53572,
+    "lng": 14.97439
+  },
+  {
+    "code": "1419",
+    "name": "Tjörn",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.9999,
+    "lng": 11.59433
+  },
+  {
+    "code": "1270",
+    "name": "Tomelilla",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.61465,
+    "lng": 14.01287
+  },
+  {
+    "code": "1737",
+    "name": "Torsby",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 60.53195,
+    "lng": 12.87296
+  },
+  {
+    "code": "0834",
+    "name": "Torsås",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 56.41962,
+    "lng": 15.92177
+  },
+  {
+    "code": "1452",
+    "name": "Tranemo",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.51308,
+    "lng": 13.41104
+  },
+  {
+    "code": "0687",
+    "name": "Tranås",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 58.02704,
+    "lng": 14.83846
+  },
+  {
+    "code": "1287",
+    "name": "Trelleborg",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.41101,
+    "lng": 13.27251
+  },
+  {
+    "code": "1488",
+    "name": "Trollhättan",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.21772,
+    "lng": 12.34706
+  },
+  {
+    "code": "0488",
+    "name": "Trosa",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 58.82928,
+    "lng": 17.56808
+  },
+  {
+    "code": "0138",
+    "name": "Tyresö",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.21543,
+    "lng": 18.32663
+  },
+  {
+    "code": "0160",
+    "name": "Täby",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.46564,
+    "lng": 18.07146
+  },
+  {
+    "code": "1473",
+    "name": "Töreboda",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.6702,
+    "lng": 14.16743
+  },
+  {
+    "code": "1485",
+    "name": "Uddevalla",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.32277,
+    "lng": 11.85783
+  },
+  {
+    "code": "1491",
+    "name": "Ulricehamn",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.81133,
+    "lng": 13.46237
+  },
+  {
+    "code": "2480",
+    "name": "Umeå",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 63.88016,
+    "lng": 20.26471
+  },
+  {
+    "code": "0114",
+    "name": "Upplands Väsby",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.52132,
+    "lng": 17.90517
+  },
+  {
+    "code": "0139",
+    "name": "Upplands-Bro",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.52626,
+    "lng": 17.65133
+  },
+  {
+    "code": "0380",
+    "name": "Uppsala",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 59.94494,
+    "lng": 17.71649
+  },
+  {
+    "code": "0760",
+    "name": "Uppvidinge",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 57.04048,
+    "lng": 15.42488
+  },
+  {
+    "code": "0584",
+    "name": "Vadstena",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.41893,
+    "lng": 14.85268
+  },
+  {
+    "code": "0665",
+    "name": "Vaggeryd",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.47326,
+    "lng": 14.12258
+  },
+  {
+    "code": "0563",
+    "name": "Valdemarsvik",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.1938,
+    "lng": 16.68491
+  },
+  {
+    "code": "0115",
+    "name": "Vallentuna",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.58765,
+    "lng": 18.19839
+  },
+  {
+    "code": "2021",
+    "name": "Vansbro",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 60.44495,
+    "lng": 14.25866
+  },
+  {
+    "code": "1470",
+    "name": "Vara",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.24513,
+    "lng": 13.06049
+  },
+  {
+    "code": "1383",
+    "name": "Varberg",
+    "countyCode": "13",
+    "county": "Hallands län",
+    "lat": 57.1804,
+    "lng": 12.38121
+  },
+  {
+    "code": "0187",
+    "name": "Vaxholm",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.40176,
+    "lng": 18.30192
+  },
+  {
+    "code": "1233",
+    "name": "Vellinge",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.44396,
+    "lng": 12.9778
+  },
+  {
+    "code": "0685",
+    "name": "Vetlanda",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.36714,
+    "lng": 15.15992
+  },
+  {
+    "code": "2462",
+    "name": "Vilhelmina",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.93607,
+    "lng": 16.00661
+  },
+  {
+    "code": "0884",
+    "name": "Vimmerby",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 57.69132,
+    "lng": 15.87215
+  },
+  {
+    "code": "2404",
+    "name": "Vindeln",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.35625,
+    "lng": 19.51397
+  },
+  {
+    "code": "0428",
+    "name": "Vingåker",
+    "countyCode": "04",
+    "county": "Södermanlands län",
+    "lat": 59.05998,
+    "lng": 15.88637
+  },
+  {
+    "code": "1442",
+    "name": "Vårgårda",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.98829,
+    "lng": 12.76496
+  },
+  {
+    "code": "1487",
+    "name": "Vänersborg",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.45646,
+    "lng": 12.35809
+  },
+  {
+    "code": "2460",
+    "name": "Vännäs",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 63.94739,
+    "lng": 19.71493
+  },
+  {
+    "code": "0120",
+    "name": "Värmdö",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.30867,
+    "lng": 18.80344
+  },
+  {
+    "code": "0683",
+    "name": "Värnamo",
+    "countyCode": "06",
+    "county": "Jönköpings län",
+    "lat": 57.14758,
+    "lng": 14.09623
+  },
+  {
+    "code": "0883",
+    "name": "Västervik",
+    "countyCode": "08",
+    "county": "Kalmar län",
+    "lat": 57.83837,
+    "lng": 16.44891
+  },
+  {
+    "code": "1980",
+    "name": "Västerås",
+    "countyCode": "19",
+    "county": "Västmanlands län",
+    "lat": 59.62796,
+    "lng": 16.56738
+  },
+  {
+    "code": "0780",
+    "name": "Växjö",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.93123,
+    "lng": 14.87362
+  },
+  {
+    "code": "0512",
+    "name": "Ydre",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 57.8555,
+    "lng": 15.2551
+  },
+  {
+    "code": "1286",
+    "name": "Ystad",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 55.45962,
+    "lng": 13.89667
+  },
+  {
+    "code": "1492",
+    "name": "Åmål",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 58.99241,
+    "lng": 12.58716
+  },
+  {
+    "code": "2260",
+    "name": "Ånge",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 62.4727,
+    "lng": 15.72178
+  },
+  {
+    "code": "2321",
+    "name": "Åre",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 63.41543,
+    "lng": 12.98372
+  },
+  {
+    "code": "1765",
+    "name": "Årjäng",
+    "countyCode": "17",
+    "county": "Värmlands län",
+    "lat": 59.42457,
+    "lng": 12.08133
+  },
+  {
+    "code": "2463",
+    "name": "Åsele",
+    "countyCode": "24",
+    "county": "Västerbottens län",
+    "lat": 64.17455,
+    "lng": 17.62712
+  },
+  {
+    "code": "1277",
+    "name": "Åstorp",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.13089,
+    "lng": 12.99173
+  },
+  {
+    "code": "0561",
+    "name": "Åtvidaberg",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.22435,
+    "lng": 16.11002
+  },
+  {
+    "code": "0765",
+    "name": "Älmhult",
+    "countyCode": "07",
+    "county": "Kronobergs län",
+    "lat": 56.57352,
+    "lng": 14.17519
+  },
+  {
+    "code": "2039",
+    "name": "Älvdalen",
+    "countyCode": "20",
+    "county": "Dalarnas län",
+    "lat": 61.64598,
+    "lng": 13.13804
+  },
+  {
+    "code": "0319",
+    "name": "Älvkarleby",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 60.57616,
+    "lng": 17.46599
+  },
+  {
+    "code": "2560",
+    "name": "Älvsbyn",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 65.74348,
+    "lng": 20.65803
+  },
+  {
+    "code": "1292",
+    "name": "Ängelholm",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.26565,
+    "lng": 12.96099
+  },
+  {
+    "code": "1407",
+    "name": "Öckerö",
+    "countyCode": "14",
+    "county": "Västra Götalands län",
+    "lat": 57.73103,
+    "lng": 11.63967
+  },
+  {
+    "code": "0509",
+    "name": "Ödeshög",
+    "countyCode": "05",
+    "county": "Östergötlands län",
+    "lat": 58.20373,
+    "lng": 14.70974
+  },
+  {
+    "code": "1880",
+    "name": "Örebro",
+    "countyCode": "18",
+    "county": "Örebro län",
+    "lat": 59.26375,
+    "lng": 15.33131
+  },
+  {
+    "code": "1257",
+    "name": "Örkelljunga",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.3171,
+    "lng": 13.33967
+  },
+  {
+    "code": "2284",
+    "name": "Örnsköldsvik",
+    "countyCode": "22",
+    "county": "Västernorrlands län",
+    "lat": 63.52722,
+    "lng": 18.2662
+  },
+  {
+    "code": "2380",
+    "name": "Östersund",
+    "countyCode": "23",
+    "county": "Jämtlands län",
+    "lat": 63.23858,
+    "lng": 14.86737
+  },
+  {
+    "code": "0117",
+    "name": "Österåker",
+    "countyCode": "01",
+    "county": "Stockholms län",
+    "lat": 59.50204,
+    "lng": 18.55746
+  },
+  {
+    "code": "0382",
+    "name": "Östhammar",
+    "countyCode": "03",
+    "county": "Uppsala län",
+    "lat": 60.25478,
+    "lng": 18.27145
+  },
+  {
+    "code": "1256",
+    "name": "Östra Göinge",
+    "countyCode": "12",
+    "county": "Skåne län",
+    "lat": 56.26535,
+    "lng": 14.14437
+  },
+  {
+    "code": "2513",
+    "name": "Överkalix",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 66.4659,
+    "lng": 22.58423
+  },
+  {
+    "code": "2518",
+    "name": "Övertorneå",
+    "countyCode": "25",
+    "county": "Norrbottens län",
+    "lat": 66.52992,
+    "lng": 23.49884
+  }
+]

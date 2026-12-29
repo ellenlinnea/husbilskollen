@@ -1,0 +1,805 @@
+{
+  "0509": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Ödeshögs kommun är camping med tält, stolar, bord, markis, grill eller stödben förbjuden på kommunal mark i tätorter och detaljplanerade områden, samt på alla badplatser, idrottsanläggningar, begravningsplatser och kyrkogårdar. Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer vanlig skyltning och 24-timmarsregeln.",
+      "en": "In Ödeshög Municipality, camping with tents, chairs, tables, awnings, barbecues, or leveling jacks is forbidden on municipal land in planned urban areas, as well as at all bathing spots, sports facilities, cemeteries, and churchyards. Simply parking legally and sleeping inside the motorhome with nothing set up outside follows local signage and the 24-hour rule."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet i tätort & badplatser",
+          "en": "Forbidden in urban areas & bathing spots"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Ödeshögs kommuns allmänna lokala ordningsföreskrifter (Camping): \"Inom detaljplanelagt område får camping inte äga rum på kommunal mark med undantag för platser som är avsedda för camping. Vidare får camping inte ske på idrottsanläggningar, badplatser, begravningsplatser och kyrkogårdar.\"",
+      "en": "Ödeshög Municipality Local Order Ordinance (Camping): \"Within areas covered by a detailed development plan, camping may not take place on municipal land except in places designated for camping. Furthermore, camping may not take place at sports facilities, bathing spots, cemeteries, and churchyards.\""
+    },
+    "parkingOvernight": {
+      "sv": "Ordningsföreskrifterna förbjuder camping, men innehåller inget uttryckligt förbud mot att bara sova inne i en lagligt parkerad husbil utan saker utanför. Allmän kommunal parkering i Ödeshög är i regel avgiftsfri utan P-skiva och följer 24-timmarsregeln på vardagar om inget annat skyltas. Nere vid Hästholmens hamn gäller dock avgiftsbelagd max 3-timmarsparkering under juni till augusti (längre avgiftsfri parkering finns vid Stationsvägen). För övernattning finns även tillåten en-nattsparkering vid Naturum Tåkern samt ställplatser vid exempelvis Hästholmens Västergård och Borghamn Strand.",
+      "en": "The local ordinance forbids camping but does not explicitly ban simply sleeping inside a legally parked motorhome with nothing outside. General municipal parking in Ödeshög is normally free without a parking disc and follows the 24-hour weekday rule unless posted otherwise. At Hästholmen harbor, paid parking with a 3-hour limit applies from June to August (longer free parking is available at Stationsvägen). Overnight stays are also permitted for one night at Naturum Tåkern, and designated pitches are available at places such as Hästholmens Västergård and Borghamn Strand."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping med tält, utemöbler, markis, grill eller stödben är förbjuden på kommunal mark inom detaljplanerat område (utom på platser avsedda för camping) samt helt förbjuden på alla idrottsanläggningar, badplatser, begravningsplatser och kyrkogårdar. Du får inte heller köra ut eller ställa husbilen på naturmark, gräsmattor eller stränder enligt terrängkörningslagen.",
+      "en": "Camping with tents, outdoor furniture, awnings, barbecues, or leveling jacks is forbidden on municipal land in planned urban areas (except in designated camping areas) and strictly forbidden at all sports facilities, bathing spots, cemeteries, and churchyards. Driving or parking on natural ground, lawns, or beaches is also illegal under the Off-Road Driving Act."
+    },
+    "zones": [
+      {
+        "id": "odeshog-detaljplan-och-badplatser",
+        "name": {
+          "sv": "Kommunal mark i tätort, badplatser & idrottsanläggningar",
+          "en": "Municipal urban land, bathing spots & sports facilities"
+        },
+        "description": {
+          "sv": "Campingförbud på all kommunal mark inom detaljplanerat område (utom på platser avsedda för camping) samt på samtliga badplatser, idrottsanläggningar, begravningsplatser och kyrkogårdar.",
+          "en": "Camping is forbidden on all municipal land within planned urban areas (except designated camping areas) as well as at all bathing spots, sports facilities, cemeteries, and churchyards."
+        },
+        "status": "strict_ban"
+      },
+      {
+        "id": "odeshog-hastholmens-hamn",
+        "name": {
+          "sv": "Hästholmens hamn (sommarparkering)",
+          "en": "Hästholmen harbor (summer parking)"
+        },
+        "description": {
+          "sv": "Under juni till augusti gäller avgiftsbelagd parkering med max 3 timmars parkeringstid nere i hamnområdet. För längre parkering hänvisas du till den avgiftsfria parkeringen vid Stationsvägen.",
+          "en": "From June to August, paid parking with a 3-hour maximum stay applies directly in the harbor area. For longer parking, use the free parking area at Stationsvägen."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.odeshog.se",
+    "sourceLabel": {
+      "sv": "Ödeshögs kommun (Allmänna lokala ordningsföreskrifter)",
+      "en": "Ödeshög Municipality (Local Order Ordinance)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0512": {
+    "status": "standard",
+    "summary": {
+      "sv": "Ydre kommun har inget särskilt campingförbud i sina lokala ordningsföreskrifter. Nationella grundregler gäller: du får parkera lagligt och sova inne i husbilen utan saker utanför enligt 24-timmarsregeln och lokal skyltning, men aldrig ställa fordonet i naturmark eller breda ut campingutrustning på vanliga gator och P-platser.",
+      "en": "Ydre Municipality has no specific camping ban in its local order ordinance. Standard Swedish rules apply: you may park legally and sleep inside your motorhome with nothing outside under the 24-hour rule and local signage, but never park off-road on natural ground or spread camping gear on streets and regular car parks."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt 24-timmarsregeln",
+          "en": "Allowed per 24-hour rule"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Ej på gata/P-plats eller i terräng",
+          "en": "Not on streets/car parks or off-road"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Ydre kommun saknar allmänna lokala ordningsföreskrifter med särskilt campingförbud på offentlig plats (kommunens lokala ordningsföreskrifter avser alkoholförtäring i Österbymo och Rydsnäs). Trafikförordningen, terrängkörningslagen och eventuella naturreservatsregler styr därför i stället.",
+      "en": "Ydre Municipality has no general local order ordinance restricting camping on public spaces (its local order ordinance covers alcohol consumption in Österbymo and Rydsnäs). The Road Traffic Ordinance, the Off-Road Driving Act, and nature reserve rules apply instead."
+    },
+    "parkingOvernight": {
+      "sv": "Du får parkera husbilen på allmänna vägar, rastplatser och vanliga parkeringsplatser där det är tillåtet och sova inne i fordonet utan saker utanför. Om inget annat skyltas gäller 24-timmarsregeln på vardagar (på helger oftast fram till nästa vardag). Följ alltid lokala vägmärken, och tänk på att många områden runt sjön Sommen och i naturreservat som Hedners park och Svenshem har egna lokala regler eller skyltning.",
+      "en": "You may park your motorhome on public roads, rest areas, and regular car parks where parking is allowed and sleep inside the vehicle with nothing set up outside. Unless posted otherwise, the 24-hour rule applies on weekdays (and over weekends until the next weekday). Always check local road signs, especially near Lake Sommen and in nature reserves such as Hedners park and Svenshem."
+    },
+    "campingPublicSpace": {
+      "sv": "Även utan särskilt kommunalt förbud är det inte tillåtet att ställa ut stolar, bord, markis, grill eller stödben på vanliga gator och parkeringsplatser så att det stör eller tar upp extra yta. Allemansrätten gäller inte motordrivna fordon, och terrängkörningslagen förbjuder att köra ut eller parkera husbilen på skogsmark, stränder, ängar eller gräsmattor. För regelrätt camping hänvisas du till campingplatser och ställplatser i kommunen.",
+      "en": "Even without a specific municipal ban, you may not set up chairs, tables, awnings, barbecues, or leveling jacks on regular streets and car parks in a way that obstructs or occupies extra space. The Right of Public Access does not cover motor vehicles, and the Off-Road Driving Act prohibits driving or parking on forest land, beaches, meadows, or lawns. Use designated campsites and motorhome pitches for proper camping."
+    },
+    "zones": [],
+    "sourceUrl": "https://www.ydre.se",
+    "sourceLabel": {
+      "sv": "Ydre kommun (Författningssamling & lokala föreskrifter)",
+      "en": "Ydre Municipality (Local regulations)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0513": {
+    "status": "standard",
+    "summary": {
+      "sv": "I Kinda kommun har inget generellt lokalt förbud mot övernattning i husbil hittats i tillgängliga utdrag ur ordningsföreskrifterna. Nationella grundregler gäller: du får parkera lagligt och sova inne i husbilen utan saker utanför enligt 24-timmarsregeln och skyltning på plats, men aldrig ställa fordonet i naturmark.",
+      "en": "In Kinda Municipality, no general local ban on sleeping in a motorhome has been found in available ordinance excerpts. Standard Swedish rules apply: you may park legally and sleep inside the motorhome with nothing outside under the 24-hour rule and local signage, but never park off-road on natural ground."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt 24-timmarsregeln",
+          "en": "Allowed per 24-hour rule"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Följ skyltning, ej i terräng",
+          "en": "Follow signage, no off-road"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Kinda kommun har lokala ordningsföreskrifter som reglerar ordningen på offentliga platser (publicerade som PDF på kinda.se), men inget särskilt generellt kommunalt husbilsförbud framgår av öppna källor. Nationella trafik- och terrängregler samt lokal skyltning gäller. Kontrollera alltid skyltning på plats, särskilt vid kommunala badplatser som Åsundabadet i Rimforsa och Hornåberg i Horn.",
+      "en": "Kinda Municipality publishes local order ordinances for public spaces (available as a PDF on kinda.se), but no general municipal motorhome overnight ban is indicated in open sources. National traffic and off-road rules as well as local signage apply. Always check on-site signs, especially near municipal bathing spots such as Åsundabadet in Rimforsa and Hornåberg in Horn."
+    },
+    "parkingOvernight": {
+      "sv": "Att parkera husbilen på en laglig parkeringsplats eller längs gata där parkering är tillåten och bara sova inne i bilen utan saker utanför följer trafikförordningen och 24-timmarsregeln på vardagar, om inte skyltar på platsen anger kortare tid eller förbud. Kontrollera alltid lokala P-skyltar vid badplatser, hamnar och i tätorterna Kisa, Rimforsa och Horn.",
+      "en": "Parking a motorhome in a legal space or along a street where parking is permitted and simply sleeping inside with nothing outside follows the Road Traffic Ordinance and the 24-hour weekday rule, unless on-site signs specify a shorter limit or ban. Always check local signs near bathing spots, harbors, and in Kisa, Rimforsa, and Horn."
+    },
+    "campingPublicSpace": {
+      "sv": "På vanliga gator och parkeringsplatser får du inte breda ut stolar, bord, markis, grill eller stödben så att du hindrar andra eller bryter mot lokala ordningsregler. Allemansrätten gäller inte husbilar, och terrängkörningslagen förbjuder körning och uppställning på stränder, skogsmark och gräsmattor. För regelrätt camping hänvisas du till ordnade campingplatser och ställplatser i kommunen.",
+      "en": "On regular streets and car parks, you may not set up chairs, tables, awnings, barbecues, or leveling jacks in a way that obstructs others or breaches local rules. The Right of Public Access does not cover motorhomes, and the Off-Road Driving Act forbids driving or parking on beaches, forest land, and lawns. Use designated campsites and motorhome pitches for proper camping."
+    },
+    "zones": [],
+    "sourceUrl": "https://www.kinda.se",
+    "sourceLabel": {
+      "sv": "Kinda kommun (Lokala ordningsföreskrifter)",
+      "en": "Kinda Municipality (Local Order Ordinance)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0560": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Boxholms kommun är camping förbjuden på offentliga platser samt vid badplatserna Timmeröbadet, Sjögarpsbadet, Malexanders badplats och Rinnabadet, utom på anvisade campingplatser vid Timmeröbadet och Malexander. Att bara parkera lagligt på vanlig P-plats och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning.",
+      "en": "In Boxholm Municipality, camping is forbidden on public spaces and at the bathing spots Timmeröbadet, Sjögarpsbadet, Malexander, and Rinnabadet, except in designated camping areas at Timmeröbadet and Malexander. Simply parking legally in a regular space and sleeping inside the motorhome with nothing outside follows the 24-hour rule and signage."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt 24-timmarsregeln",
+          "en": "Allowed per 24-hour rule"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet på offentlig plats",
+          "en": "Forbidden on public spaces"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Boxholms kommuns lokala ordningsföreskrifter 15 §: \"Camping är förbjudet på offentliga och därmed jämställda platser med undantag för särskilt anvisade platser vid Timmeröbadet och Malexanders badplats.\" Enligt 3 § jämställs Timmeröbadet, Sjögarpsbadet, Malexanders badplats och Rinnabadet med offentlig plats.",
+      "en": "Boxholm Municipality Local Order Ordinance § 15: \"Camping is forbidden on public spaces and places equated therewith, except for specially designated areas at Timmeröbadet and Malexander bathing spot.\" Under § 3, Timmeröbadet, Sjögarpsbadet, Malexander bathing spot, and Rinnabadet are equated with public spaces."
+    },
+    "parkingOvernight": {
+      "sv": "Förbudet i 15 § gäller camping och nämner inte uttryckligen ren övernattning i fordon. På vanliga gator och allmänna parkeringsplatser får du därför som huvudregel parkera lagligt och bara sova inne i husbilen utan saker utanför, så länge du ryms i rutan och följer 24-timmarsregeln på vardagar och skyltning på plats. Centrala kommunala parkeringar i Boxholm är avgiftsfria. För längre vistelse eller campingkänsla hänvisas du till Timmerö camping eller Malexander Camping.",
+      "en": "Section 15 bans camping and does not explicitly prohibit simply sleeping inside a parked vehicle. On regular streets and public car parks, you may generally park legally and sleep inside the motorhome with nothing outside, provided you fit within the markings and follow the 24-hour weekday rule and local signs. Central municipal car parks in Boxholm are free. For longer stays or camping setups, use Timmerö camping or Malexander Camping."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping med tält, stolar, bord, markis, grill eller stödben är förbjuden på offentliga platser i kommunen samt vid Timmeröbadet, Sjögarpsbadet, Malexanders badplats och Rinnabadet, med undantag för de särskilt anvisade campingplatserna vid Timmeröbadet (Timmerö camping) och Malexanders badplats (Malexander Camping).",
+      "en": "All camping with tents, chairs, tables, awnings, barbecues, or leveling jacks is forbidden on public spaces in the municipality and at Timmeröbadet, Sjögarpsbadet, Malexander bathing spot, and Rinnabadet, except on the specially designated camping sites at Timmeröbadet and Malexander."
+    },
+    "zones": [
+      {
+        "id": "boxholm-badplatser",
+        "name": {
+          "sv": "Timmeröbadet, Malexander, Sjögarpsbadet & Rinnabadet (3 § & 15 §)",
+          "en": "Timmeröbadet, Malexander, Sjögarpsbadet & Rinnabadet (§§ 3 & 15)"
+        },
+        "description": {
+          "sv": "Campingförbud gäller på alla fyra badplatserna enligt 15 §. Undantag gäller endast på de särskilt anvisade campingplatserna vid Timmeröbadet och Malexanders badplats.",
+          "en": "Camping is forbidden at all four bathing spots under § 15. Exceptions apply only to the specially designated camping areas at Timmeröbadet and Malexander bathing spot."
+        },
+        "status": "strict_ban"
+      }
+    ],
+    "sourceUrl": "https://www.boxholm.se",
+    "sourceLabel": {
+      "sv": "Boxholms kommun (Lokala ordningsföreskrifter, 3 § & 15 §)",
+      "en": "Boxholm Municipality (Local Order Ordinance, §§ 3 & 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0561": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Åtvidabergs kommun får camping på fritidsområden och andra allmänt upplåtna områden bara ske på de platser och under de tider kommunen bestämt. Att bara parkera lagligt på vanlig gata eller P-plats och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning.",
+      "en": "In Åtvidaberg Municipality, camping in recreational and public-use areas is only allowed in places and during times designated by the municipality. Simply parking legally on a regular street or car park and sleeping inside the motorhome with nothing outside follows the 24-hour rule and signage."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt 24-timmarsregeln",
+          "en": "Allowed per 24-hour rule"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Endast på anvisade platser",
+          "en": "Designated spots only"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Åtvidabergs kommuns allmänna lokala ordningsföreskrifter 13 §: \"Inom områden som upplåtits för fritidsändamål eller eljest till allmänt begagnande får camping äga rum endast på de platser och under de tider av året som kommunen bestämt.\"",
+      "en": "Åtvidaberg Municipality Local Order Ordinance § 13: \"Within areas designated for recreational purposes or otherwise open for general public use, camping may only take place in the locations and during the times of year determined by the municipality.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 13 förbjuder camping men har inget uttryckligt förbud mot att bara sova inne i en lagligt parkerad husbil utan saker utanför. På vanliga gator och parkeringsplatser får du därför stå enligt 24-timmarsregeln på vardagar och skyltning på plats, så länge fordonet ryms i rutan och inga campingprylar tas fram. Kommunen har även en kostnadsfri dygnet-runt-öppen serviceplats för husbilar vid Eksågsvägen (tömning av grå- och svartvatten samt färskvatten).",
+      "en": "Section 13 restricts camping but does not explicitly ban simply sleeping inside a legally parked motorhome with nothing outside. On regular streets and car parks, you may park under the 24-hour weekday rule and local signage, provided the vehicle fits within the space and no camping gear is put out. The municipality also offers a free 24/7 motorhome service point on Eksågsvägen for grey/black water disposal and fresh water."
+    },
+    "campingPublicSpace": {
+      "sv": "På kommunala fritidsområden, badplatser och andra ytor som är upplåtna för allmänt bruk är camping med tält, stolar, bord, markis, grill eller stödben bara tillåten på platser och tider som kommunen särskilt anvisat. Utanför vägar och parkeringsytor gäller dessutom terrängkörningslagen som förbjuder husbilar på naturmark, stränder och gräsmattor.",
+      "en": "In municipal recreational areas, bathing spots, and other public-use areas, camping with tents, chairs, tables, awnings, barbecues, or leveling jacks is only allowed in places and during times designated by the municipality. Off-road driving or parking on natural ground, beaches, and lawns is also forbidden under the Off-Road Driving Act."
+    },
+    "zones": [
+      {
+        "id": "atvidaberg-fritids-och-allmanna-omraden",
+        "name": {
+          "sv": "Fritidsområden & allmänt upplåtna ytor (13 §)",
+          "en": "Recreational & public-use areas (§ 13)"
+        },
+        "description": {
+          "sv": "På områden som upplåtits för fritidsändamål eller allmänt bruk är camping endast tillåten på de platser och under de tider på året som kommunen bestämt.",
+          "en": "In areas designated for recreation or general public use, camping is only permitted in locations and during seasons determined by the municipality."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.atvidaberg.se",
+    "sourceLabel": {
+      "sv": "Åtvidabergs kommun (Allmänna lokala ordningsföreskrifter, 13 §)",
+      "en": "Åtvidaberg Municipality (Local Order Ordinance, § 13)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0562": {
+    "status": "standard",
+    "summary": {
+      "sv": "Finspångs kommuns allmänna lokala ordningsföreskrifter saknar en särskild campingparagraf. Nationella grundregler gäller: du får parkera lagligt och sova inne i husbilen utan saker utanför enligt 24-timmarsregeln och lokal skyltning, medan utemöbler, markis och uppställning i naturmark inte är tillåtet på vanliga P-platser eller i terräng.",
+      "en": "Finspång Municipality's local order ordinance does not contain a specific camping ban. Standard Swedish rules apply: you may park legally and sleep inside your motorhome with nothing outside under the 24-hour rule and local signage, while setting up outdoor furniture or awnings on car parks and parking off-road are not allowed."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt 24-timmarsregeln",
+          "en": "Allowed per 24-hour rule"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Ej på gata/P-plats eller i terräng",
+          "en": "Not on streets/car parks or off-road"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Finspångs kommuns allmänna lokala ordningsföreskrifter (FFS 101.00) innehåller ingen särskild paragraf med generellt förbud mot camping eller övernattning i husbil. Trafikförordningen, lokal skyltning och terrängkörningslagen styr därför vad som gäller.",
+      "en": "Finspång Municipality's Local Order Ordinance (FFS 101.00) does not contain a specific section banning camping or overnight stays in motorhomes. The Road Traffic Ordinance, local signage, and the Off-Road Driving Act therefore govern what is allowed."
+    },
+    "parkingOvernight": {
+      "sv": "Du får parkera husbilen lagligt på vanliga gator och allmänna parkeringsplatser och bara sova inne i bilen utan saker utanför, så länge du följer 24-timmarsregeln på vardagar och eventuella lokala P-skyltar eller viktgränser. Kommunen har även iordningställda ställplatser vid Grosvads camping (Arena Grosvad, med el, vatten och tömning) och vid Stationsområdet nära Bergslagstorget.",
+      "en": "You may legally park your motorhome on regular streets and public car parks and simply sleep inside with nothing set up outside, as long as you follow the 24-hour weekday rule and any local parking signs or weight limits. The municipality also offers designated motorhome pitches at Grosvads camping (Arena Grosvad, with electricity, water, and disposal) and at Stationsområdet near Bergslagstorget."
+    },
+    "campingPublicSpace": {
+      "sv": "Även om ett särskilt campingförbud saknas i ordningsföreskrifterna får du inte ställa ut stolar, bord, markis, grill eller stödben på vanliga gator och parkeringsplatser utan markägarens tillstånd. Enligt terrängkörningslagen är det helt förbjudet att köra ut eller parkera husbilen på gräsmattor, stränder, skogsstigar eller annan naturmark. För camping hänvisas du till ställplatser och campingplatser.",
+      "en": "Even without a dedicated camping ban in the local ordinance, you may not put out chairs, tables, awnings, barbecues, or leveling jacks on public streets and car parks without landowner permission. Under the Off-Road Driving Act, driving or parking on lawns, beaches, forest trails, or other natural ground is strictly forbidden. Use designated motorhome pitches or campsites for camping."
+    },
+    "zones": [],
+    "sourceUrl": "https://www.finspang.se",
+    "sourceLabel": {
+      "sv": "Finspångs kommun (Allmänna lokala ordningsföreskrifter, FFS 101.00)",
+      "en": "Finspång Municipality (Local Order Ordinance, FFS 101.00)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0563": {
+    "status": "strict_ban",
+    "summary": {
+      "sv": "I Valdemarsviks kommun definierar de lokala ordningsföreskrifterna camping som tältning samt uppställning av husbil och husvagn, och tillåter detta endast inom områden avsedda för ändamålet. Det är dessutom uttryckligen förbjudet vid badplatserna Sandgärdet och Ken. För övernattning hänvisas du till ordnade ställplatser eller campingplatser.",
+      "en": "In Valdemarsvik Municipality, the local order ordinance defines camping as pitching tents and setting up motorhomes and caravans, permitting this only in areas intended for the purpose. It is also explicitly forbidden at the bathing spots Sandgärdet and Ken. Use designated motorhome pitches or campsites overnight."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Hänvisas till ställplats/camping",
+          "en": "Use motorhome pitches/campsites"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet utanför anvisade platser",
+          "en": "Forbidden outside designated sites"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Valdemarsviks kommuns lokala ordningsföreskrifter 14 §: \"Camping får endast ske inom de områden som är avsedda för ändamålet. Med camping avses tältning och uppställning av husbil samt husvagn. För campingplatserna Ekön, Grännäs och Yxningen gäller särskilda ordningsbestämmelser. Camping får inte ske inom följande kommunala badplatser: Sandgärdet och Ken. Områdens belägenhet och omfattning framgår av bilagda kartor.\"",
+      "en": "Valdemarsvik Municipality Local Order Ordinance § 14: \"Camping may only take place within areas intended for the purpose. Camping means pitching tents and setting up motorhomes and caravans. Special regulations apply to the campsites Ekön, Grännäs, and Yxningen. Camping may not take place within the following municipal bathing spots: Sandgärdet and Ken. The location and extent of the areas are shown on the attached maps.\""
+    },
+    "parkingOvernight": {
+      "sv": "Du får göra vanliga dagstopp på allmänna parkeringsplatser enligt skyltning om fordonet ryms i rutan. Eftersom 14 § uttryckligen räknar uppställning av husbil som camping och begränsar det till områden avsedda för ändamålet är övernattning i husbil på offentliga platser och vid badplatserna Sandgärdet och Ken däremot inte tillåten. Använd i stället de populära ställplatserna i Valdemarsviks gästhamn eller campingplatserna vid Ekön, Grännäs och Yxningen.",
+      "en": "Short daytime parking in regular public spaces is permitted per local signage if your vehicle fits inside the markings. However, because § 14 explicitly defines setting up a motorhome as camping and restricts it to areas intended for the purpose, overnight stays in a motorhome on public spaces and at the Sandgärdet and Ken bathing spots are not permitted. Use the designated motorhome pitches at Valdemarsvik guest harbor or the campsites at Ekön, Grännäs, and Yxningen instead."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping med tält, husbil eller husvagn samt utemöbler, markis, grill eller stödben är förbjuden på offentliga platser utanför de områden som är avsedda för ändamålet, och uttryckligen förbjuden på kommunens badplatser Sandgärdet (i Gryt) och Ken.",
+      "en": "All camping with tents, motorhomes, or caravans as well as outdoor furniture, awnings, barbecues, or leveling jacks is forbidden on public spaces outside designated areas, and explicitly forbidden at the municipal bathing spots Sandgärdet (in Gryt) and Ken."
+    },
+    "zones": [
+      {
+        "id": "valdemarsvik-offentliga-platser",
+        "name": {
+          "sv": "Offentliga platser i kommunen (14 §)",
+          "en": "Public spaces in the municipality (§ 14)"
+        },
+        "description": {
+          "sv": "Camping, inklusive uppställning av husbil och husvagn, får endast ske inom områden avsedda för ändamålet (ställplatser och campingplatser).",
+          "en": "Camping, including setting up motorhomes and caravans, is only permitted in areas intended for the purpose (motorhome pitches and campsites)."
+        },
+        "status": "strict_ban"
+      },
+      {
+        "id": "valdemarsvik-sandgardet-ken",
+        "name": {
+          "sv": "Badplatserna Sandgärdet & Ken (14 §)",
+          "en": "Sandgärdet & Ken bathing spots (§ 14)"
+        },
+        "description": {
+          "sv": "Uttryckligt förbud mot tältning och uppställning av husbil och husvagn vid de kommunala badplatserna Sandgärdet i Gryt och Ken.",
+          "en": "Explicit ban on pitching tents and setting up motorhomes and caravans at the municipal bathing spots Sandgärdet in Gryt and Ken."
+        },
+        "status": "strict_ban"
+      }
+    ],
+    "sourceUrl": "https://www.valdemarsvik.se",
+    "sourceLabel": {
+      "sv": "Valdemarsviks kommun (Lokala ordningsföreskrifter, 14 §)",
+      "en": "Valdemarsvik Municipality (Local Order Ordinance, § 14)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0580": {
+    "status": "strict_ban",
+    "summary": {
+      "sv": "Linköpings kommuns lokala ordningsföreskrifter förbjuder uttryckligen kortvarigt boende i husbil, husvagn, tält eller annat fordon på offentliga platser, badplatser och Vidingsjö som inte är iordningsställda för detta, utan polistillstånd. För övernattning behöver du därför använda ordnade ställplatser eller campingplatser.",
+      "en": "Linköping Municipality's local order ordinance explicitly forbids short-term stays in a motorhome, caravan, tent, or other vehicle on public spaces, bathing spots, and Vidingsjö unless the area is set up for it or you have a police permit. Use designated motorhome pitches or campsites overnight."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet på offentlig plats",
+          "en": "Forbidden on public spaces"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet utan polistillstånd",
+          "en": "Forbidden without police permit"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Linköpings kommuns lokala ordningsföreskrifter 15 §: \"Camping, dvs. kortvarigt boende i tält, husvagn, husbil eller annat fordon, får inte, utan Polismyndighetens tillstånd, ske på områden som inte är iordningsställda härför.\" Enligt 3 § jämställs bland annat Vidingsjö motionsanläggning inklusive motionsspår, kommunens allmänna badplatser och begravningsplatser med offentlig plats.",
+      "en": "Linköping Municipality Local Order Ordinance § 15: \"Camping, i.e. short-term accommodation in a tent, caravan, motorhome, or other vehicle, may not take place without permission from the Police Authority in areas that are not prepared for this purpose.\" Under § 3, Vidingsjö exercise facility and trails, municipal public bathing spots, and cemeteries are equated with public spaces."
+    },
+    "parkingOvernight": {
+      "sv": "Dagtid får du parkera husbilen på vanliga gator och parkeringsplatser där personbil får stå, så länge bilen ryms inom rutan och du följer avgifter, lokala skyltar och servicedagar (1 oktober till 30 april). Observera att husbil inte får parkera på den vanliga besöksparkeringen vid Gamla Linköpings stadskvarter. För att sova i husbilen förbjuder 15 § uttryckligen kortvarigt boende i husbil eller annat fordon på offentliga platser, badplatser och Vidingsjö som inte är iordningsställda för detta. Använd i stället iordningsställda ställplatser som Valla gård (Stratomtavägen), Bergs slussar, Tannefors slussar eller First Camp Glyttinge.",
+      "en": "During the day you may park a motorhome on regular streets and car parks where passenger cars are permitted, as long as it fits inside the space and you follow fees, signage, and winter street-cleaning rules (October 1 to April 30). Note that motorhomes are barred from the regular visitor car park at Gamla Linköping's town quarters. For sleeping in the vehicle, § 15 explicitly forbids short-term accommodation in a motorhome or other vehicle on public spaces, bathing spots, and Vidingsjö not prepared for it. Use designated pitches such as Valla gård (Stratomtavägen), Bergs slussar, Tannefors slussar, or First Camp Glyttinge instead."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping med tält, stolar, bord, markis, grill, stödben eller kortvarigt boende i husbil är förbjuden utan tillstånd från Polismyndigheten på alla offentliga platser, allmänna badplatser och vid Vidingsjö motionsanläggning om platsen inte är särskilt iordningsställd för camping. Terrängkörningslagen förbjuder dessutom uppställning på naturmark och gräsmattor.",
+      "en": "All camping with tents, chairs, tables, awnings, barbecues, leveling jacks, or short-term stays in a motorhome is forbidden without a Police Authority permit on all public spaces, municipal bathing spots, and at Vidingsjö exercise area unless specially prepared for camping. The Off-Road Driving Act also bans parking on natural ground and lawns."
+    },
+    "zones": [
+      {
+        "id": "linkoping-offentliga-och-badplatser",
+        "name": {
+          "sv": "Offentliga platser, allmänna badplatser & Vidingsjö (3 § & 15 §)",
+          "en": "Public spaces, bathing spots & Vidingsjö (§§ 3 & 15)"
+        },
+        "description": {
+          "sv": "Förbud utan polistillstånd mot både camping och kortvarigt boende i tält, husvagn, husbil eller annat fordon på offentliga platser, kommunens allmänna badplatser, begravningsplatser och Vidingsjö motionsanläggning om området inte är iordningsställt för detta.",
+          "en": "Ban without a police permit on both camping and short-term stays in tents, caravans, motorhomes, or other vehicles on public spaces, municipal bathing spots, cemeteries, and Vidingsjö exercise facility unless specially prepared for it."
+        },
+        "status": "strict_ban"
+      },
+      {
+        "id": "linkoping-gamla-linkoping",
+        "name": {
+          "sv": "Gamla Linköping & Valla gård",
+          "en": "Gamla Linköping & Valla gård"
+        },
+        "description": {
+          "sv": "Det är förbjudet att parkera husbil på den stora vanliga besöksparkeringen vid stadskvarteren i Gamla Linköping. Husbilar hänvisas i stället till de markerade, avgiftsbelagda ställplatserna vid Valla gård (Stratomtavägen).",
+          "en": "Motorhome parking is prohibited in the main regular visitor car park at Gamla Linköping's town quarters. Motorhomes are directed to the marked, paid motorhome pitches at Valla gård (Stratomtavägen)."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.linkoping.se",
+    "sourceLabel": {
+      "sv": "Linköpings kommun (Lokala ordningsföreskrifter, 3 § & 15 §)",
+      "en": "Linköping Municipality (Local Order Ordinance, §§ 3 & 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0581": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Norrköpings kommun gäller ett uttryckligt campingförbud utan polistillstånd inom det avgränsade området på Himmelstalunds friluftsområde (utom på anlagd camping och anvisade ställplatser). På vanliga gator och allmänna P-platser får du parkera lagligt och bara sova inne i husbilen utan saker utanför enligt 24-timmarsregeln och skyltning.",
+      "en": "In Norrköping Municipality, an explicit camping ban without a police permit applies within the designated area of Himmelstalund outdoor recreation area (except on official campsites and designated motorhome pitches). On regular streets and public car parks, you may legally park and simply sleep inside the motorhome with nothing outside under the 24-hour rule and signage."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Förbjudet på Himmelstalund",
+          "en": "Forbidden at Himmelstalund"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Norrköpings kommuns allmänna lokala ordningsföreskrifter 14 §: Inom det särskilt avgränsade området på Himmelstalunds friluftsområde (som enligt 3 § jämställs med offentlig plats) är camping förbjuden utan tillstånd av Polismyndigheten. Förbudet gäller inte på anlagda campingplatser.",
+      "en": "Norrköping Municipality Local Order Ordinance § 14: Within the demarcated area of Himmelstalund outdoor recreation area (equated with a public space under § 3), camping is forbidden without permission from the Police Authority. The ban does not apply to established campsites."
+    },
+    "parkingOvernight": {
+      "sv": "Ordningsföreskrifterna förbjuder inte generellt att bara sova inne i en lagligt parkerad husbil utan saker utanför. På allmänna parkeringsplatser gäller 24-timmarsregeln på vardagar om inget annat skyltas, och i centrala Norrköping (innanför promenaderna) gäller parkeringsavgift vardagar 08.00 till 20.00 och dag före söndag/helgdag 08.00 till 15.00. Följ alltid lokal skyltning och lokala trafikföreskrifter. Kommunen erbjuder även officiella ställplatser med el vid Himmelstalund (säsongsöppet till 30 oktober) och i Inre hamnen.",
+      "en": "The local ordinance does not generally ban simply sleeping inside a legally parked motorhome with nothing set up outside. On public car parks, the 24-hour weekday rule applies unless posted otherwise, and central Norrköping (within the promenades) charges fees weekdays 08:00 to 20:00 and days before Sundays/holidays 08:00 to 15:00. Always follow local signage and traffic regulations. The municipality also offers official motorhome pitches with electricity at Himmelstalund (seasonal until October 30) and Inre hamnen."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping med tält, stolar, bord, markis, grill eller stödben är uttryckligen förbjuden utan polistillstånd inom det avgränsade området på Himmelstalunds friluftsområde enligt 14 § (med undantag för anlagda campingplatser och anvisade ställplatser). Även på stadens parker, torg och övriga offentliga platser gäller att allemansrätten inte ger rätt att campa eller ställa ut campingmöbler, och terrängkörningslagen förbjuder uppställning i naturmark.",
+      "en": "Camping with tents, chairs, tables, awnings, barbecues, or leveling jacks is explicitly forbidden without a police permit within the demarcated area of Himmelstalund outdoor recreation area under § 14 (except on official campsites and designated pitches). In city parks, squares, and other public spaces, you may not camp or put out camping furniture either, and the Off-Road Driving Act forbids parking on natural ground."
+    },
+    "zones": [
+      {
+        "id": "norrkoping-himmelstalund",
+        "name": {
+          "sv": "Himmelstalunds friluftsområde (14 §)",
+          "en": "Himmelstalund outdoor recreation area (§ 14)"
+        },
+        "description": {
+          "sv": "Camping är förbjuden utan tillstånd av Polismyndigheten inom det avgränsade friluftsområdet (bilaga 1). Förbudet gäller inte på den anlagda campingplatsen eller de officiella ställplatserna i området.",
+          "en": "Camping is forbidden without a Police Authority permit within the demarcated outdoor recreation area (appendix 1). The ban does not apply to the established campsite or the official motorhome pitches."
+        },
+        "status": "strict_ban"
+      }
+    ],
+    "sourceUrl": "https://www.norrkoping.se",
+    "sourceLabel": {
+      "sv": "Norrköpings kommun (Allmänna lokala ordningsföreskrifter, 3 § & 14 §)",
+      "en": "Norrköping Municipality (Local Order Ordinance, §§ 3 & 14)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0582": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Söderköpings kommun är camping förbjuden inom allt detaljplanelagt område annat än på särskilt anordnade platser. Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats, men tänk på strikta sommarskyltar kring stadskärnan och Göta kanal.",
+      "en": "In Söderköping Municipality, camping is forbidden in all areas covered by a detailed development plan except in specially arranged sites. Simply parking legally and sleeping inside the motorhome with nothing outside follows the 24-hour rule and local signage, though summer parking rules near the town center and Göta Canal can be strict."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet inom detaljplan",
+          "en": "Forbidden in planned urban areas"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Söderköpings kommuns allmänna lokala ordningsföreskrifter 15 §: \"Camping får inte ske inom område som omfattas av detaljplan, annat än på särskilt anordnade platser. I samband med Söderköpings Gästabud medges undantag från lydelsen i första stycket för de tält, husbilar, husvagnar mm tillhörande ackrediterade deltagare. Dessa anvisas till särskilda avgränsade platser.\"",
+      "en": "Söderköping Municipality Local Order Ordinance § 15: \"Camping may not take place within an area covered by a detailed development plan, other than in specially arranged places. In connection with Söderköpings Gästabud, an exemption is granted for tents, motorhomes, caravans, etc. belonging to accredited participants, who are assigned to specially demarcated areas.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 15 förbjuder camping inom detaljplanerat område men innehåller inget uttryckligt förbud mot att bara sova inne i en lagligt parkerad husbil utan saker utanför. På vanliga P-platser och gator gäller 24-timmarsregeln på vardagar och lokal skyltning, så länge bilen ryms i rutan och inga stolar, bord, markis, grill eller stödben sätts ut. Kontrollera alltid vägmärken noga under sommarsäsongen. För enkel och bekväm övernattning finns ordnade ställplatser vid Göta kanal, Korskullens Camping, Kanalmagasinet i Mem och Stegeborgs hamn.",
+      "en": "Section 15 forbids camping in planned urban areas but does not explicitly ban simply sleeping inside a legally parked motorhome with nothing outside. On regular car parks and streets, the 24-hour weekday rule and local signage apply as long as you fit inside the space and keep chairs, tables, awnings, barbecues, and leveling jacks packed away. Check road signs carefully in summer. Convenient designated pitches are available at Göta Canal, Korskullens Camping, Kanalmagasinet in Mem, and Stegeborg harbor."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping med tält, stolar, bord, markis, grill eller stödben är förbjuden inom allt detaljplanelagt område i kommunen enligt 15 §, utom på särskilt anordnade camping- och ställplatser (samt anvisade deltagarytor under Söderköpings Gästabud). Överträdelse kan ge penningböter. Utanför tätort förbjuder terrängkörningslagen uppställning i naturmark.",
+      "en": "All camping with tents, chairs, tables, awnings, barbecues, or leveling jacks is forbidden in all planned urban areas under § 15, except at specially arranged campsites and motorhome pitches (plus assigned areas for accredited participants during Söderköpings Gästabud). Breaches may incur fines. Outside urban areas, the Off-Road Driving Act forbids parking on natural ground."
+    },
+    "zones": [
+      {
+        "id": "soderkoping-detaljplan",
+        "name": {
+          "sv": "Detaljplanelagt område (15 §)",
+          "en": "Planned urban areas (§ 15)"
+        },
+        "description": {
+          "sv": "Campingförbud inom alla områden som omfattas av detaljplan i kommunen, annat än på särskilt anordnade platser (ställplatser och campingar).",
+          "en": "Camping is forbidden in all areas covered by a detailed development plan in the municipality, except in specially arranged sites (motorhome pitches and campsites)."
+        },
+        "status": "strict_ban"
+      }
+    ],
+    "sourceUrl": "https://www.soderkoping.se",
+    "sourceLabel": {
+      "sv": "Söderköpings kommun (Allmänna lokala ordningsföreskrifter, 15 §)",
+      "en": "Söderköping Municipality (Local Order Ordinance, § 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0583": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Motala kommun är det enligt lokala ordningsföreskrifter förbjudet både att campa och att sova i husbil, husvagn, bil eller tält inom kommunens allmänna badplatser, till exempel Varamon, Jerusalemsbadet och Strandbadet. Utanför badplatserna får du parkera lagligt och sova inne i husbilen utan saker utanför enligt 24-timmarsregeln och skyltning.",
+      "en": "In Motala Municipality, the local order ordinance forbids both camping and sleeping in a motorhome, caravan, car, or tent within municipal public bathing spots such as Varamon, Jerusalemsbadet, and Strandbadet. Outside bathing spots, you may park legally and sleep inside the motorhome with nothing outside under the 24-hour rule and signage."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Förbjudet vid kommunens badplatser",
+          "en": "Forbidden at municipal bathing spots"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Förbjudet vid kommunens badplatser",
+          "en": "Forbidden at municipal bathing spots"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Motala kommuns allmänna lokala ordningsföreskrifter 15 § (Camping m.m.): \"Camping får inte ske inom kommunens allmänna badplatser. Med camping avses övernattning i tält, husvagn, husbil, bil eller liknande.\"",
+      "en": "Motala Municipality Local Order Ordinance § 15 (Camping etc.): \"Camping may not take place within the municipality's public bathing spots. Camping means overnight stays in a tent, caravan, motorhome, car, or similar.\""
+    },
+    "parkingOvernight": {
+      "sv": "Inom kommunens allmänna badplatser (bland annat Varamon, Jerusalemsbadet och Strandbadet) är det enligt 15 § uttryckligen förbjudet att övernatta i husbil, bil eller husvagn, även om du inte ställer ut något utanför. På övriga vanliga gator och parkeringsplatser i kommunen utanför badplatserna gäller 24-timmarsregeln på vardagar och lokal skyltning, så länge du bara sover inne i bilen utan saker utanför. Motala har även en digital parkeringskarta för husbil (bland annat med avgiftsbelagda sommarplatser längs Bispgatan vid Varamon) samt ställplatser vid Furulid (Varamon), Motala Verkstad och Södra Allén.",
+      "en": "Within municipal public bathing spots (including Varamon, Jerusalemsbadet, and Strandbadet), § 15 explicitly forbids sleeping overnight in a motorhome, car, or caravan even with nothing set up outside. On regular streets and car parks outside the bathing spots, the 24-hour weekday rule and local signage apply as long as you simply sleep inside with nothing outside. Motala also provides a digital motorhome parking map (including paid summer spaces along Bispgatan by Varamon) as well as motorhome pitches at Furulid (Varamon), Motala Verkstad, and Södra Allén."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping och övernattning med tält, husvagn, husbil, bil, utemöbler, markis eller stödben är förbjuden inom kommunens allmänna badplatser enligt 15 §. Mellan 15 maj och 15 september gäller dessutom särskilda eldnings- och grillregler vid Varamon, Jerusalemsbadet och Strandbadet (endast anordnad eldningsplats eller medhavd grill på anvisat område). På vanliga gator och P-platser får du inte heller ställa ut campingutrustning, och terrängkörningslagen förbjuder uppställning på naturmark.",
+      "en": "All camping and overnight stays with tents, caravans, motorhomes, cars, outdoor furniture, awnings, or leveling jacks are forbidden within municipal public bathing spots under § 15. From May 15 to September 15, fire and barbecue restrictions also apply at Varamon, Jerusalemsbadet, and Strandbadet (designated fire pits or portable grills in designated zones only). Setting up camping gear on regular streets and car parks or parking off-road on natural ground is also not permitted."
+    },
+    "zones": [
+      {
+        "id": "motala-allmanna-badplatser",
+        "name": {
+          "sv": "Kommunens allmänna badplatser (15 §)",
+          "en": "Municipal public bathing spots (§ 15)"
+        },
+        "description": {
+          "sv": "Totalförbud enligt 15 § mot både camping och övernattning i tält, husvagn, husbil, bil eller liknande inom kommunens allmänna badplatser, bland annat Varamon, Jerusalemsbadet och Strandbadet.",
+          "en": "Complete ban under § 15 on both camping and overnight stays in tents, caravans, motorhomes, cars, or similar within municipal public bathing spots, including Varamon, Jerusalemsbadet, and Strandbadet."
+        },
+        "status": "strict_ban"
+      }
+    ],
+    "sourceUrl": "https://www.motala.se/kommun-och-politik/ordningsregler/",
+    "sourceLabel": {
+      "sv": "Motala kommun (Allmänna lokala ordningsföreskrifter, 15 §)",
+      "en": "Motala Municipality (Local Order Ordinance, § 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0584": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "I Vadstena kommun är camping förbjuden på offentlig plats i detaljplanerade områden samt på badplatser och utpekade friluftsområden, utom på anvisad plats vid Vätterviksbadet eller på officiella ställplatser. Att bara parkera lagligt och sova inne i husbilen utan saker utanför styrs av lokal skyltning, som ofta är tidsbegränsad i centrum.",
+      "en": "In Vadstena Municipality, camping is forbidden on public spaces in planned urban areas as well as at bathing spots and designated recreation areas, except at the designated area by Vätterviksbadet or official motorhome pitches. Simply parking legally and sleeping inside with nothing outside is governed by local signage, which is often time-limited in the center."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Förbjudet i tätort & badplatser",
+          "en": "Forbidden in urban areas & bathing spots"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Vadstena kommuns lokala ordningsföreskrifter 14 §: \"Camping får inte ske på offentlig plats inom detaljplanerat område samt plats jämställd med offentlig plats enligt 3 §. Detta gäller inte anvisad plats för camping vid Vätterviksbadet eller ställplats.\"",
+      "en": "Vadstena Municipality Local Order Ordinance § 14: \"Camping may not take place on public spaces within areas covered by a detailed development plan or on places equated with public spaces under § 3. This does not apply to the designated camping area at Vätterviksbadet or motorhome pitches.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 14 förbjuder camping men nämner inte uttryckligen ren övernattning inne i en lagligt parkerad husbil utan saker utanför. I centrala Vadstena och kring slottet är dock många vanliga parkeringsplatser tidsbegränsade med P-skiva eller anpassade för personbilar, så kontrollera skyltarna mycket noga. För övernattning hänvisas husbilar i första hand till Vadstena Gästhamn & Ställplats vid slottet, Vadstena ParkStop vid Södra Vägen, campingen vid Vätterviksbadet eller gratis en-nattsparkering vid Naturum Tåkern.",
+      "en": "Section 14 forbids camping but does not explicitly ban simply sleeping inside a legally parked motorhome with nothing outside. In central Vadstena and around the castle, however, many regular spaces have parking-disc limits or are sized for passenger cars, so check signs carefully. For overnight stays, motorhomes are primarily directed to Vadstena Guest Harbor & Motorhome Pitch by the castle, Vadstena ParkStop on Södra Vägen, the campsite at Vätterviksbadet, or the free one-night parking at Naturum Tåkern."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping med tält, stolar, bord, markis, grill eller stödben är förbjuden på offentlig plats inom detaljplanerat område samt på kommunens badplatser och friluftsområden (bland annat Tycklingebadet och Bårstadbadet) enligt 14 § och 3 §. Undantag gäller bara på anvisad plats vid Vätterviksbadet eller på officiella ställplatser.",
+      "en": "All camping with tents, chairs, tables, awnings, barbecues, or leveling jacks is forbidden on public spaces in planned urban areas as well as at municipal bathing spots and recreation areas (including Tycklingebadet and Bårstadbadet) under §§ 14 and 3. Exceptions apply only to the designated camping area at Vätterviksbadet or official motorhome pitches."
+    },
+    "zones": [
+      {
+        "id": "vadstena-detaljplan-och-badplatser",
+        "name": {
+          "sv": "Detaljplanerat område & kommunala badplatser (3 § & 14 §)",
+          "en": "Planned urban areas & municipal bathing spots (§§ 3 & 14)"
+        },
+        "description": {
+          "sv": "Campingförbud på offentlig plats inom detaljplanerat område samt på kommunens badplatser och friluftsområden (bland annat Tycklingebadet och Bårstadbadet). Undantag gäller anvisad camping vid Vätterviksbadet och officiella ställplatser.",
+          "en": "Camping ban on public spaces in planned urban areas as well as at municipal bathing spots and recreation areas (including Tycklingebadet and Bårstadbadet). Exceptions apply to the designated camping area at Vätterviksbadet and official motorhome pitches."
+        },
+        "status": "strict_ban"
+      }
+    ],
+    "sourceUrl": "https://www.vadstena.se",
+    "sourceLabel": {
+      "sv": "Vadstena kommun (Lokala ordningsföreskrifter, 3 § & 14 §)",
+      "en": "Vadstena Municipality (Local Order Ordinance, §§ 3 & 14)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0586": {
+    "status": "standard",
+    "summary": {
+      "sv": "Mjölby kommun har ingen särskild paragraf med generellt campingförbud i sina lokala ordningsföreskrifter, men ordningslagen gäller på de fem utpekade bad- och campingplatserna i 3 §. Du får parkera lagligt och bara sova inne i husbilen utan saker utanför enligt 24-timmarsregeln och skyltning, och allmän kommunal parkering är normalt avgiftsfri.",
+      "en": "Mjölby Municipality has no dedicated section with a general camping ban in its local order ordinance, though public-order rules apply to the five bathing and camping sites listed in § 3. You may park legally and simply sleep inside the motorhome with nothing outside under the 24-hour rule and signage, and general municipal parking is normally free."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt skyltning",
+          "en": "Allowed per signage"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Tillåtet enligt 24-timmarsregeln",
+          "en": "Allowed per 24-hour rule"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Ej på gata/P-plats eller i terräng",
+          "en": "Not on streets/car parks or off-road"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Mjölby kommuns allmänna lokala ordningsföreskrifter 3 §: \"Vid tillämpningen av 3 kap ordningslagen och dessa föreskrifter ska, med stöd av 1 kap 2 § andra stycket ordningslagen, följande områden jämställas med offentlig plats: de allmänna bad- och/eller campingplatserna vid Skogssjön, Månsjön, Nederlösa, Hargsjön och Mantorp Park.\"",
+      "en": "Mjölby Municipality Local Order Ordinance § 3: \"In applying Chapter 3 of the Public Order Act and these regulations, the following areas shall be equated with public spaces: the public bathing and/or camping sites at Skogssjön, Månsjön, Nederlösa, Hargsjön, and Mantorp Park.\""
+    },
+    "parkingOvernight": {
+      "sv": "Kommunen har inget generellt lokalt förbud mot att bara sova inne i en lagligt parkerad husbil utan saker utanför. Allmänna kommunala parkeringsplatser i Mjölby är i regel avgiftsfria utan P-skiva, och på gator och allmänna platser i tätort gäller normalt max 24 timmar i följd på vardagar om inget annat skyltas. Mjölby visar även särskilda husbilsparkeringar i sin digitala Mjölbykarta.",
+      "en": "The municipality has no general local ban on simply sleeping inside a legally parked motorhome with nothing set up outside. General municipal car parks in Mjölby are normally free without a parking disc, and streets and public parking areas in urban zones generally allow up to 24 consecutive hours on weekdays unless posted otherwise. Mjölby also lists designated motorhome parking in its digital Mjölbykarta."
+    },
+    "campingPublicSpace": {
+      "sv": "Även utan en egen allmän campingförbudsparagraf får du inte ställa ut stolar, bord, markis, grill eller stödben på vanliga gator och parkeringsplatser, och vid bad- och campingplatserna Skogssjön, Månsjön, Nederlösa, Hargsjön och Mantorp Park gäller ordningslagens regler för offentlig plats enligt 3 §. Utanför vägar och parkeringsytor förbjuder terrängkörningslagen körning och uppställning på naturmark, stränder och gräsmattor.",
+      "en": "Even without a standalone general camping ban, you may not set up chairs, tables, awnings, barbecues, or leveling jacks on regular streets and car parks, and public-order rules apply at Skogssjön, Månsjön, Nederlösa, Hargsjön, and Mantorp Park under § 3. Off-road driving and parking on natural ground, beaches, and lawns are forbidden under the Off-Road Driving Act."
+    },
+    "zones": [
+      {
+        "id": "mjolby-bad-och-campingplatser",
+        "name": {
+          "sv": "Skogssjön, Månsjön, Nederlösa, Hargsjön & Mantorp Park (3 §)",
+          "en": "Skogssjön, Månsjön, Nederlösa, Hargsjön & Mantorp Park (§ 3)"
+        },
+        "description": {
+          "sv": "Dessa fem bad- och/eller campingplatser omfattas av ordningslagens regler för offentlig plats enligt 3 § i kommunens lokala ordningsföreskrifter. Följ alltid lokal skyltning och regler på respektive anläggning.",
+          "en": "These five bathing and/or camping sites are subject to public-space rules under § 3 of the municipal local order ordinance. Always follow local signage and site regulations."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.mjolby.se",
+    "sourceLabel": {
+      "sv": "Mjölby kommun (Allmänna lokala ordningsföreskrifter, 3 §)",
+      "en": "Mjölby Municipality (Local Order Ordinance, § 3)"
+    },
+    "lastVerified": "2026-12-29"
+  }
+}

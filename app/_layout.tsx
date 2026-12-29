@@ -1,56 +1,86 @@
-import { useFonts } from 'expo-font';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
 import 'react-native-reanimated';
 
+import { LanguageToggle } from '@/components/LanguageToggle';
 import { useColorScheme } from '@/components/useColorScheme';
+import Colors from '@/constants/Colors';
+import { MunicipalitiesProvider } from '@/context/MunicipalitiesContext';
+import '@/i18n';
+import { loadSavedLanguage } from '@/i18n';
 
 export {
-  // Catch any errors thrown by the Layout component.
+  // Fångar oväntade fel i navigeringsträdet
   ErrorBoundary,
 } from 'expo-router';
 
 export const unstable_settings = {
-  // Ensure that reloading on `/modal` keeps a back button present.
+  // Säkerställer att flikarna alltid är startvyn
   anchor: '(tabs)',
 };
 
-// Prevent the splash screen from auto-hiding before asset loading is complete.
-SplashScreen.preventAutoHideAsync();
+// Dölj startskärmen först när appen har hunnit monteras
+SplashScreen.preventAutoHideAsync().catch(() => {
+  // Ignorera på plattformar där startskärmen inte används (t.ex. webb)
+});
 
 export default function RootLayout() {
-  const [loaded, error] = useFonts({
-    SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
-  });
-
-  // Expo Router uses Error Boundaries to catch errors in the navigation tree.
   useEffect(() => {
-    if (error) throw error;
-  }, [error]);
-
-  useEffect(() => {
-    if (loaded) {
-      SplashScreen.hideAsync();
-    }
-  }, [loaded]);
-
-  if (!loaded) {
-    return null;
-  }
+    // Läs in användarens sparade språkval i bakgrunden och dölj startskärmen
+    loadSavedLanguage().finally(() => {
+      SplashScreen.hideAsync().catch(() => {});
+    });
+  }, []);
 
   return <RootLayoutNav />;
 }
 
 function RootLayoutNav() {
   const colorScheme = useColorScheme();
+  const palette = Colors[colorScheme];
+
+  // Anpassat ljust och mörkt tema för navigeringen
+  const navigationTheme = {
+    ...(colorScheme === 'dark' ? DarkTheme : DefaultTheme),
+    colors: {
+      ...(colorScheme === 'dark' ? DarkTheme.colors : DefaultTheme.colors),
+      primary: palette.tint,
+      background: palette.background,
+      card: palette.card,
+      text: palette.text,
+      border: palette.border,
+    },
+  };
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
-      </Stack>
-    </ThemeProvider>
+    <MunicipalitiesProvider>
+      <ThemeProvider value={navigationTheme}>
+        <Stack>
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen
+            name="municipality/[code]"
+            options={{
+              headerShadowVisible: false,
+              headerStyle: { backgroundColor: palette.card },
+              headerTintColor: palette.text,
+              headerTitleStyle: { fontWeight: '700', fontSize: 18 },
+              headerRight: () => <LanguageToggle />,
+            }}
+          />
+          <Stack.Screen
+            name="report"
+            options={{
+              presentation: 'modal',
+              headerShadowVisible: false,
+              headerStyle: { backgroundColor: palette.card },
+              headerTintColor: palette.text,
+              headerTitleStyle: { fontWeight: '700', fontSize: 18 },
+            }}
+          />
+          <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
+        </Stack>
+      </ThemeProvider>
+    </MunicipalitiesProvider>
   );
 }

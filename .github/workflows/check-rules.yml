@@ -1,0 +1,29 @@
+# Kör veckovis bevakning av kommunernas webbsidor och PDF-föreskrifter.
+# Lägg in hemligheterna i GitHub -> Settings -> Secrets and variables -> Actions.
+
+name: Veckobevakning kommunregler
+
+on:
+  schedule:
+    # Varje måndag kl. 06:00 UTC (07:00/08:00 svensk tid)
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  check-rules:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hämta kod
+        uses: actions/checkout@v4
+
+      - name: Konfigurera Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Kontrollera kommunernas källsidor
+        env:
+          EXPO_PUBLIC_SUPABASE_URL: ${{ secrets.EXPO_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run check:rules

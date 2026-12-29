@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "husbilsparkering",
-    "slug": "husbilsparkering",
+    "name": "Husbilskollen",
+    "slug": "husbilskollen",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "husbilsparkering",
+    "scheme": "husbilskollen",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
@@ -21,7 +21,7 @@
     },
     "web": {
       "bundler": "metro",
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -32,6 +32,13 @@
           "image": "./assets/images/splash-icon.png",
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-localization",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Husbilskollen använder din position för att direkt visa reglerna i den kommun du befinner dig i."
         }
       ]
     ],

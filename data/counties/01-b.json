@@ -1,0 +1,946 @@
+{
+  "0163": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Sollentuna kommun förbjuder tältning och camping på offentliga platser utan polistillstånd (4.11 i ordningsföreskrifterna). Att bara sova inne i en lagligt parkerad husbil utan saker utanför förbjuds inte uttryckligen, men styrs av skyltning och tidsgränser.",
+      "en": "Sollentuna municipality prohibits tenting and camping in public areas without police permission (section 4.11 of the local ordinances). Simply sleeping inside a legally parked motorhome with nothing outside is not explicitly banned, but depends on posted signs and time limits."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltning, avgift och P-skiva på plats",
+          "en": "Yes, follow posted signs, fees, and parking disc rules"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning, endast inne i bilen utan saker utanför",
+          "en": "Depends on signs, inside the vehicle only with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats och fritidsområden (4.11)",
+          "en": "No, banned in public spaces and recreation areas (4.11)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Sollentuna kommuns allmänna lokala ordningsföreskrifter (4.11 Camping): Tältning och camping är förbjuden på offentliga platser inom kommunen (Polismyndigheten kan medge undantag om särskilda skäl finns). Inom områden upplåtna för fritidsändamål får camping endast ske på de platser och tider som kommunen bestämmer.",
+      "en": "Sollentuna municipality local ordinances (4.11 Camping): Tenting and camping are prohibited in public places within the municipality (the police may grant exceptions for special reasons). In areas set aside for recreation, camping is only permitted at places and times decided by the municipality."
+    },
+    "parkingOvernight": {
+      "sv": "Ordningsföreskrifterna förbjuder tältning och camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. På allmän gata och kommunala parkeringar gäller 24-timmarsregeln på vardagar om inget annat skyltas, men i centrum och vid pendel- och besöksparkeringar gäller ofta avgift, P-skiva eller kortare tidsgräns. Husbilen måste rymmas i rutan och du får inte ställa ut stolar, bord, markis, grill eller stödben.",
+      "en": "The local ordinances ban tenting and camping, not explicitly sleeping inside a legally parked motorhome with nothing outside. The 24-hour weekday rule applies on public streets and car parks unless signs say otherwise, though central areas and commuter lots often enforce fees, parking discs, or shorter time limits. Your motorhome must fit inside the bay and you may not put out chairs, tables, an awning, a grill, or leveling jacks."
+    },
+    "campingPublicSpace": {
+      "sv": "Tältning och camping är förbjudet på offentliga platser som gator, torg, parker och allmänna parkeringar, samt på kommunala fritidsområden utanför särskilt anvisade platser (4.11). Stolar, bord, markis, grill eller stödben räknas som camping. Terrängkörningslagen förbjuder dessutom körning och parkering på gräs, stränder och i naturreservat.",
+      "en": "Tenting and camping are prohibited in public places such as streets, squares, parks, and public car parks, as well as in municipal recreation areas outside designated sites (4.11). Chairs, tables, awnings, grills, or leveling jacks count as camping. National off-road driving laws also forbid driving or parking on grass, beaches, and in nature reserves."
+    },
+    "zones": [
+      {
+        "id": "sollentuna-offentlig-fritid",
+        "name": {
+          "sv": "Offentliga platser och kommunala fritidsområden",
+          "en": "Public spaces and municipal recreation areas"
+        },
+        "description": {
+          "sv": "Camping och tältning är förbjudet utan tillstånd enligt 4.11 i ordningsföreskrifterna. På fritidsområden får camping bara ske på platser och tider som kommunen anvisar.",
+          "en": "Camping and pitching tents are prohibited without permission under section 4.11 of the ordinances. In recreation areas, camping is only permitted where and when designated by the municipality."
+        },
+        "status": "strict_ban",
+        "lat": 59.428,
+        "lng": 17.9509
+      }
+    ],
+    "sourceUrl": "https://www.sollentuna.se",
+    "sourceLabel": {
+      "sv": "Sollentuna kommun: Allmänna lokala ordningsföreskrifter",
+      "en": "Sollentuna Municipality: Local ordinances"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0184": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Solna stad förbjuder camping på offentliga platser och populära parkområden som Råstasjön, Brunnsviken, Haga och Ulriksdal enligt 17 §. Att bara sova inne i en lagligt parkerad husbil utan saker utanför förbjuds inte uttryckligen, men i hela Solna gäller områdesförbud med parkering endast på markerade platser.",
+      "en": "City of Solna prohibits camping in public spaces and popular park areas such as Råstasjön, Brunnsviken, Haga, and Ulriksdal under § 17. Simply sleeping inside a legally parked motorhome with nothing outside is not explicitly banned, but area-wide parking restrictions apply across Solna."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "conditional",
+        "label": {
+          "sv": "Endast på markerade P-platser mot avgift eller tidsgräns",
+          "en": "Marked parking bays only, subject to fees or time limits"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning, endast inne i bilen utan saker utanför",
+          "en": "Depends on signs, inside the vehicle only with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats och parkområden (17 §)",
+          "en": "No, banned in public spaces and park areas (§ 17)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Solna stads lokala ordningsföreskrifter (17 § Camping): Camping är inom offentliga platser, samt platser som omfattas av 3 § (bland annat områden kring Råstasjön, Brunnsvikens norra strand, Haga och Ulriksdals slottsområden), endast tillåten på för ändamålet särskilt anordnade områden.",
+      "en": "City of Solna local ordinances (§ 17 Camping): Within public spaces and areas listed in § 3 (including areas around Råstasjön, the northern shore of Brunnsviken, Haga, and Ulriksdal palace grounds), camping is only permitted in areas specifically arranged for that purpose."
+    },
+    "parkingOvernight": {
+      "sv": "17 § förbjuder camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. Tänk dock på att Solna har områdesförbud (du får bara parkera på särskilt markerade P-platser), ofta med avgift, tidsgränser och hård parkeringsbevakning. Husbilen måste rymmas inom rutan och du får inte sätta ut stolar, bord, markis, grill eller stödben.",
+      "en": "Section 17 bans camping, not explicitly sleeping inside a legally parked motorhome with nothing outside. Keep in mind that Solna has area-wide parking restrictions (parking is only allowed in marked bays), often with fees, time limits, and active enforcement. The motorhome must fit inside the bay and you may not put out chairs, tables, an awning, a grill, or leveling jacks."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är helt förbjudet på gator, torg, parker och allmänna parkeringar samt kring Råstasjön, Brunnsvikens norra strand, Haga och Ulriksdal utanför särskilt anordnade campingområden (17 §). Även i naturreservat som Igelbäcken är uppställning för camping förbjuden. Stolar, bord, markis, grill och stödben hör hemma på officiella ställplatser eller campingplatser.",
+      "en": "Camping is strictly prohibited on streets, squares, parks, and public car parks, as well as around Råstasjön, northern Brunnsviken, Haga, and Ulriksdal outside designated camping areas (§ 17). Nature reserves like Igelbäcken also ban camping setups. Chairs, tables, awnings, grills, and leveling jacks belong at official pitches or campsites."
+    },
+    "zones": [
+      {
+        "id": "solna-haga-ulriksdal-rastasjon",
+        "name": {
+          "sv": "Råstasjön, Brunnsvikens norra strand, Haga och Ulriksdal",
+          "en": "Råstasjön, northern Brunnsviken, Haga, and Ulriksdal"
+        },
+        "description": {
+          "sv": "Omfattas uttryckligen av campingförbudet i 17 § och 3 § i Solna stads lokala ordningsföreskrifter. Terrängkörningslagen förbjuder dessutom fordon på gräs- och parkmark.",
+          "en": "Explicitly covered by the camping ban in §§ 17 and 3 of Solna's local ordinances. National off-road driving laws also forbid vehicles on grass and parkland."
+        },
+        "status": "strict_ban",
+        "lat": 59.3662,
+        "lng": 18.019
+      },
+      {
+        "id": "solna-igelbäcken",
+        "name": {
+          "sv": "Igelbäckens naturreservat",
+          "en": "Igelbäcken Nature Reserve"
+        },
+        "description": {
+          "sv": "Reservatsföreskrifter förbjuder camping och uppställning av husvagn eller tält utan tillstånd.",
+          "en": "Nature reserve regulations prohibit camping and setting up caravans or tents without permission."
+        },
+        "status": "strict_ban",
+        "lat": 59.386,
+        "lng": 17.991
+      }
+    ],
+    "sourceUrl": "https://www.solna.se",
+    "sourceLabel": {
+      "sv": "Solna stad: Allmänna lokala ordningsföreskrifter (17 §)",
+      "en": "City of Solna: Local ordinances (§ 17)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0180": {
+    "status": "strict_ban",
+    "summary": {
+      "sv": "Stockholms stad förbjuder camping på all offentlig plats (17 §) och har dessutom nattförbud på gator och vägar kl. 22.00–06.00 för husbilar över 4,25 ton. Lättare husbilar upp till 4,25 ton följer skyltar, avgifter och städdagar utan några saker utanför.",
+      "en": "City of Stockholm bans camping in all public spaces (§ 17) and also prohibits night street parking from 22:00 to 06:00 for motorhomes over 4.25 tonnes. Lighter motorhomes up to 4.25 tonnes must follow posted signs, fees, and street-cleaning days with nothing set up outside."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, vanlig P-ruta mot avgift om husbilen ryms i rutan",
+          "en": "Yes, regular paid parking bay if the vehicle fits inside"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Förbjudet över 4,25 ton kl. 22–06; under 4,25 ton styr skyltar och städdagar",
+          "en": "Banned over 4.25 t (22:00–06:00); under 4.25 t follows signs and cleaning days"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på all offentlig plats (17 §)",
+          "en": "No, banned in all public spaces (§ 17)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Stockholms stads allmänna lokala ordningsföreskrifter (17 § Camping): \"Camping får inte ske på offentlig plats.\" Lokala trafikföreskrifter förbjuder dessutom parkering på väg kl. 22.00–06.00 för fordon med totalvikt över 4,25 ton samt för frånkopplade släpfordon längre än 3 meter.",
+      "en": "City of Stockholm local ordinances (§ 17 Camping): \"Camping is not permitted in public places.\" Local traffic regulations also ban parking on public roads between 22:00 and 06:00 for vehicles with a gross weight over 4.25 tonnes, as well as unhitched trailers longer than 3 metres."
+    },
+    "parkingOvernight": {
+      "sv": "Har du en husbil över 4,25 ton får du inte parkera på gata eller väg i Stockholms stad mellan kl. 22.00 och 06.00, oavsett om du sover i bilen eller inte. Väger husbilen 4,25 ton eller mindre förbjuder 17 § inte uttryckligen att bara sova inne i en lagligt parkerad bil utan saker utanför, men gatumark i Stockholm har avgift, kortare tidsgränser, städdagar och trånga rutor. För en lugn och laglig övernattning rekommenderas stadens ställplatser som Långholmen eller Tantolunden.",
+      "en": "If your motorhome exceeds 4.25 tonnes gross weight, street and road parking within the City of Stockholm is prohibited between 22:00 and 06:00 regardless of whether you sleep inside. For motorhomes up to 4.25 tonnes, § 17 does not explicitly forbid sleeping inside a legally parked vehicle with nothing outside, but street parking involves fees, time limits, street-cleaning days, and tight bays. Official motorhome pitches such as Långholmen or Tantolunden are strongly recommended for overnight stays."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är helt förbjudet på all offentlig plats som gator, torg, parker och allmänna parkeringar enligt 17 §. Du får inte ställa ut stolar, bord, markis, grill, stödben eller tält på offentlig mark. För camping och övernattning hänvisas till etablerade ställplatser och campingplatser som Långholmen, Tantolunden eller Bredäng Camping.",
+      "en": "Camping is strictly prohibited in all public spaces such as streets, squares, parks, and public car parks under § 17. You may not put out chairs, tables, an awning, a grill, leveling jacks, or tents on public ground. Use established motorhome pitches or campsites such as Långholmen, Tantolunden, or Bredäng Camping."
+    },
+    "zones": [
+      {
+        "id": "stockholm-tunga-fordon",
+        "name": {
+          "sv": "Hela kommunen: nattförbud över 4,25 ton (kl. 22–06)",
+          "en": "City-wide: night parking ban over 4.25 tonnes (22:00–06:00)"
+        },
+        "description": {
+          "sv": "Lokala trafikföreskrifter förbjuder parkering på allmän väg och gata kl. 22.00–06.00 för fordon med totalvikt över 4,25 ton och frånkopplade släp över 3 meter.",
+          "en": "Local traffic regulations prohibit parking on public roads and streets from 22:00 to 06:00 for vehicles over 4.25 tonnes gross weight and unhitched trailers over 3 metres."
+        },
+        "status": "strict_ban",
+        "lat": 59.3293,
+        "lng": 18.0686
+      },
+      {
+        "id": "stockholm-offentlig-plats",
+        "name": {
+          "sv": "Gator, torg, parker och badplatser",
+          "en": "Streets, squares, parks, and beaches"
+        },
+        "description": {
+          "sv": "Totalt campingförbud på offentlig plats enligt 17 §. Använd ställplatser som Långholmen eller Tantolunden.",
+          "en": "Complete camping ban in public areas under § 17. Use official pitches such as Långholmen or Tantolunden."
+        },
+        "status": "strict_ban",
+        "lat": 59.3208,
+        "lng": 18.0265
+      }
+    ],
+    "sourceUrl": "https://start.stockholm",
+    "sourceLabel": {
+      "sv": "Stockholms stad: Allmänna lokala ordningsföreskrifter (17 §) och lokala trafikföreskrifter",
+      "en": "City of Stockholm: Local ordinances (§ 17) and local traffic regulations"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0183": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Sundbybergs stad förbjuder camping på offentliga platser samt vid bland annat Ursviks motionsspår, Ekbacken och idrottsplatsen enligt 15 §. Att bara sova inne i en lagligt parkerad husbil utan saker utanför förbjuds inte uttryckligen, men gatorna har snäva parkeringsregler och avgifter.",
+      "en": "City of Sundbyberg prohibits camping in public spaces as well as areas including Ursvik exercise trails, Ekbacken, and the sports ground under § 15. Simply sleeping inside a legally parked motorhome with nothing outside is not explicitly banned, though tight urban parking rules and fees apply."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltar, avgifter och städdagar",
+          "en": "Yes, follow posted signs, fees, and street-cleaning days"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning, endast inne i bilen utan saker utanför",
+          "en": "Depends on signs, inside the vehicle only with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats och utpekade områden (15 §)",
+          "en": "No, banned in public spaces and designated areas (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Sundbybergs stads lokala ordningsföreskrifter (15 § Camping): \"Camping är förbjudet på offentliga platser och på platser som enligt 3 § dessa föreskrifter jämställs med offentlig plats.\" I 3 § ingår bland annat Sundbybergs begravningsplats, Sundbybergs idrottsplats, Ursviks motionsspår och området runt Ekbacken.",
+      "en": "City of Sundbyberg local ordinances (§ 15 Camping): \"Camping is prohibited in public places and in places equated with public places under § 3 of these ordinances.\" Section 3 includes Sundbyberg Cemetery, Sundbyberg Sports Ground, Ursvik exercise trails, and the area around Ekbacken."
+    },
+    "parkingOvernight": {
+      "sv": "15 § förbjuder camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. Sundbyberg är dock mycket tättbebyggt med avgiftsbelagd gatumark, boendeparkering, tidsgränser och städdagar. Kontrollera alltid skyltningen noga, rym husbilen inom rutan och sätt aldrig ut stolar, bord, markis, grill eller stödben.",
+      "en": "Section 15 bans camping, not explicitly sleeping inside a legally parked motorhome with nothing outside. However, Sundbyberg is densely built with paid street parking, resident zones, time limits, and street-cleaning days. Always check signs carefully, fit inside the bay, and never put out chairs, tables, an awning, a grill, or leveling jacks."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är helt förbjudet på gator, torg, parker och allmänna parkeringar samt vid Ursviks motionsspår, Ekbacken, Sundbybergs idrottsplats och begravningsplatsen (15 § och 3 §). Stolar, bord, markis, grill, stödben eller tält räknas som camping. Terrängkörningslagen förbjuder dessutom körning och parkering i skog och på gräsytor.",
+      "en": "Camping is strictly prohibited on streets, squares, parks, and public car parks, as well as at Ursvik exercise trails, Ekbacken, Sundbyberg Sports Ground, and the cemetery (§§ 15 and 3). Chairs, tables, awnings, grills, leveling jacks, or tents count as camping. National off-road driving laws also forbid driving or parking in forests and on grass."
+    },
+    "zones": [
+      {
+        "id": "sundbyberg-ursvik-ekbacken",
+        "name": {
+          "sv": "Ursviks motionsspår, Ekbacken och idrottsplatsen",
+          "en": "Ursvik exercise trails, Ekbacken, and sports ground"
+        },
+        "description": {
+          "sv": "Utpekade områden i 3 § där camping är helt förbjudet enligt 15 § i Sundbybergs lokala ordningsföreskrifter.",
+          "en": "Designated areas under § 3 where camping is strictly prohibited under § 15 of Sundbyberg's local ordinances."
+        },
+        "status": "strict_ban",
+        "lat": 59.3738,
+        "lng": 17.9597
+      }
+    ],
+    "sourceUrl": "https://www.sundbyberg.se",
+    "sourceLabel": {
+      "sv": "Sundbybergs stad: Allmänna lokala ordningsföreskrifter (15 §)",
+      "en": "City of Sundbyberg: Local ordinances (§ 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0181": {
+    "status": "strict_ban",
+    "summary": {
+      "sv": "Södertälje kommun har strikta regler i 15 § som uttryckligen förbjuder tillfälligt boende i husbil, husvagn eller tält på offentlig plats, badplatser och friluftsområden utan polistillstånd. Använd campingplatser eller officiella ställplatser för övernattning.",
+      "en": "Södertälje municipality enforces strict rules in § 15 explicitly banning temporary lodging in motorhomes, caravans, or tents in public spaces, beaches, and recreation areas without police permission. Use campsites or official motorhome pitches for overnight stays."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, vanlig dagparkering enligt skyltar och avgift",
+          "en": "Yes, regular daytime parking per signs and fees"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på offentlig plats, räknas som camping (15 §)",
+          "en": "No in public spaces, classified as camping (§ 15)"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats och badplatser utan polistillstånd (15 §)",
+          "en": "No, banned in public areas and beaches without police permit (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Södertälje kommuns allmänna lokala ordningsföreskrifter (15 §): \"Camping, dvs tillfälligt boende i tält, husvagn, husbil och/eller annan anordning i samma syfte, får inte ske utan polismyndighetens tillstånd på offentlig plats eller inom de områden som jämställs med offentlig plats i enlighet med 3 § ovan.\"",
+      "en": "Södertälje municipality local ordinances (§ 15): \"Camping, meaning temporary lodging in a tent, caravan, motorhome and/or other arrangement for the same purpose, may not take place without police permission in a public place or within areas equated with public places under § 3.\""
+    },
+    "parkingOvernight": {
+      "sv": "Södertälje är strängare än många andra kommuner eftersom 15 § uttryckligen beskriver camping som \"tillfälligt boende i tält, husvagn, husbil\". Det innebär att även övernattning inne i husbilen på offentliga gator, torg, parkeringar samt utpekade badplatser och friluftsområden är förbjudet utan tillstånd från Polisen. Vanlig dagparkering och kortare rast för att vila följer lokala P-skyltar, men för övernattning bör du välja en etablerad campingplats eller ställplats.",
+      "en": "Södertälje is stricter than many municipalities because § 15 explicitly defines camping as \"temporary lodging in a tent, caravan, motorhome\". This means even sleeping inside your motorhome on public streets, squares, car parks, and designated beaches or recreation areas is prohibited without police permission. Regular daytime parking and brief rest stops follow posted signs, but use an established campsite or official pitch for overnight stays."
+    },
+    "campingPublicSpace": {
+      "sv": "Helt förbjudet utan polistillstånd på all offentlig plats samt på utpekade badplatser och friluftsområden enligt 15 § och 3 §. Det gäller både att bo i husbilen och att ställa ut stolar, bord, markis, grill, stödben eller tält. Utanför vägnätet gäller dessutom terrängkörningslagen som förbjuder fordon i skog, mark och på stränder.",
+      "en": "Strictly prohibited without police permission in all public spaces and designated beaches and recreation areas under §§ 15 and 3. This covers both lodging inside the motorhome and setting up chairs, tables, awnings, grills, leveling jacks, or tents. Off public roads, national off-road driving laws also forbid vehicles in forests, meadows, and on beaches."
+    },
+    "zones": [
+      {
+        "id": "sodertalje-offentlig-bad",
+        "name": {
+          "sv": "Offentliga platser, badplatser och friluftsområden",
+          "en": "Public spaces, beaches, and recreation areas"
+        },
+        "description": {
+          "sv": "Förbud mot både camping och tillfälligt boende i husbil, husvagn och tält utan polistillstånd enligt 15 § och 3 §.",
+          "en": "Ban on both camping and temporary lodging in motorhomes, caravans, and tents without police permission under §§ 15 and 3."
+        },
+        "status": "strict_ban",
+        "lat": 59.1955,
+        "lng": 17.6253
+      }
+    ],
+    "sourceUrl": "https://www.sodertalje.se",
+    "sourceLabel": {
+      "sv": "Södertälje kommun: Allmänna lokala ordningsföreskrifter (15 §)",
+      "en": "Södertälje Municipality: Local ordinances (§ 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0138": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Tyresö kommun skärpte i mars 2026 sina lokala ordningsföreskrifter och förbjuder camping och längre övernattning i husbil, husvagn eller tält på utpekade offentliga parkeringar och friluftsområden (bland annat vid Tyresö centrum och Alléplan). Tillfällig vila utan saker utanför styrs av skyltning på övriga platser.",
+      "en": "In March 2026 Tyresö municipality tightened its local ordinances, banning camping and extended overnight stays in motorhomes, caravans, or tents at designated public car parks and recreation areas (including Tyresö Centrum and Alléplan). Brief rest inside the vehicle with nothing outside follows signs elsewhere."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltning och tidsgränser på plats",
+          "en": "Yes, follow posted signs and time limits"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Förbjudet för längre övernattning på utpekade P-platser och friluftsområden (beslut mars 2026)",
+          "en": "Extended overnight stays banned at designated car parks and recreation areas (March 2026 rule)"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på utpekade offentliga platser och i naturreservat",
+          "en": "No, banned in designated public spaces and nature reserves"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Tyresö kommuns reviderade lokala ordningsföreskrifter (beslutade av kommunfullmäktige 19 mars 2026, § 22): Camping och annan otillåten övernattning med tält, husvagn eller husbil förbjuds på utpekade offentliga platser och parkeringar (bland annat grusparkeringen vid Tyresö centrum, Alléplan i Trollbäcken och specifika friluftsområden).",
+      "en": "Tyresö municipality revised local ordinances (adopted by the Municipal Council on 19 March 2026, § 22): Camping and unauthorized overnight stays with tents, caravans, or motorhomes are banned in designated public spaces and car parks (including the gravel lot at Tyresö Centrum, Alléplan in Trollbäcken, and specified recreation areas)."
+    },
+    "parkingOvernight": {
+      "sv": "Enligt Tyresös skärpta ordningsregler från mars 2026 är det förbjudet att ställa upp husbil för camping eller längre övernattning på utpekade parkeringsplatser (som grusparkeringen vid Tyresö centrum och Alléplan) samt friluftsområden. En enstaka tillfällig övernattning inne i en lagligt parkerad husbil utan saker utanför kan enligt kommunens riktlinjer bedömas annorlunda där skyltar tillåter parkering, så länge du inte stör, skräpar ned eller blockerar för andra. Kontrollera alltid skyltarna på plats.",
+      "en": "Under Tyresö's stricter March 2026 ordinances, parking a motorhome for camping or extended overnight stays is prohibited at designated car parks (such as the gravel car park by Tyresö Centrum and Alléplan) and recreation areas. According to municipal guidance, an occasional temporary rest inside a legally parked vehicle with nothing outside may be assessed differently where signs permit parking, provided it causes no disturbance, litter, or obstruction. Always check signs on site."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping med stolar, bord, markis, grill, stödben eller tält är förbjudet på utpekade offentliga platser och allmänna parkeringar. I naturreservat som Alby naturreservat förbjuder dessutom reservatsföreskrifterna camping och tältning utanför anvisade platser, och terrängkörningslagen förbjuder husbil i skog och naturmark.",
+      "en": "Camping with chairs, tables, awnings, grills, leveling jacks, or tents is prohibited in designated public spaces and public car parks. In nature reserves such as Alby Nature Reserve, reserve rules also forbid camping and pitching tents outside designated areas, and national off-road driving laws keep motorhomes off natural ground."
+    },
+    "zones": [
+      {
+        "id": "tyreso-centrum-alleplan",
+        "name": {
+          "sv": "Tyresö centrum (grusparkeringen) och Alléplan i Trollbäcken",
+          "en": "Tyresö Centrum (gravel lot) and Alléplan in Trollbäcken"
+        },
+        "description": {
+          "sv": "Utpekade parkeringsytor i 2026 års reviderade ordningsföreskrifter med förbud mot camping och otillåten övernattning i husbil, husvagn eller tält.",
+          "en": "Parking areas designated in the revised 2026 ordinances banning camping and unauthorized overnight stays in motorhomes, caravans, or tents."
+        },
+        "status": "strict_ban",
+        "lat": 59.2431,
+        "lng": 18.2292
+      },
+      {
+        "id": "tyreso-alby-reservat",
+        "name": {
+          "sv": "Alby naturreservat och kommunala friluftsområden",
+          "en": "Alby Nature Reserve and municipal recreation areas"
+        },
+        "description": {
+          "sv": "Reservatsföreskrifter och ordningsregler förbjuder camping och tältning utanför anvisade platser.",
+          "en": "Nature reserve regulations and local ordinances prohibit camping and tenting outside designated sites."
+        },
+        "status": "strict_ban",
+        "lat": 59.2339,
+        "lng": 18.2683
+      }
+    ],
+    "sourceUrl": "https://www.tyreso.se",
+    "sourceLabel": {
+      "sv": "Tyresö kommun: Lokala ordningsföreskrifter (reviderade mars 2026)",
+      "en": "Tyresö Municipality: Local ordinances (revised March 2026)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0160": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Täby kommun förbjuder camping på offentliga platser, badplatser, friluftsområden och i naturreservat enligt 16 § och 3 §. Att bara sova inne i en lagligt parkerad husbil utan saker utanför förbjuds inte uttryckligen i 16 §, men är förbjudet i flera naturreservat som Stolpaskogen och styrs av skyltning och P-skiva.",
+      "en": "Täby municipality prohibits camping in public spaces, beaches, recreation areas, and nature reserves under §§ 16 and 3. Simply sleeping inside a legally parked motorhome with nothing outside is not explicitly banned by § 16, though nature reserves like Stolpaskogen forbid setting up camping vehicles and posted signs apply."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltning, avgift och P-skiva",
+          "en": "Yes, follow posted signs, fees, and parking disc rules"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning, endast inne i bilen utan saker utanför (ej i naturreservat)",
+          "en": "Depends on signs, inside the vehicle only with nothing outside (not in nature reserves)"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats, badplatser och friluftsområden (16 §)",
+          "en": "No, banned in public spaces, beaches, and recreation areas (§ 16)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Täby kommuns lokala ordningsföreskrifter (16 § Camping): \"Camping är förbjudet på offentliga platser som enligt 3 § dessa föreskrifter jämställas med offentlig plats.\" I 3 § räknas bland annat torg, parker, lekplatser, idrottsplatser, friluftsområden, vandringsleder, naturreservat och badplatser (bland annat kring Rönningesjön).",
+      "en": "Täby municipality local ordinances (§ 16 Camping): \"Camping is prohibited in public places and places equated with public places under § 3 of these ordinances.\" Section 3 lists squares, parks, playgrounds, sports grounds, recreation areas, hiking trails, nature reserves, and beaches (including around Rönningesjön)."
+    },
+    "parkingOvernight": {
+      "sv": "16 § förbjuder camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. På vanliga kommunala parkeringar gäller 24-timmarsregeln på vardagar om inget annat skyltas, men P-skiva och kortare tidsgränser är vanliga i centrum och vid knutpunkter. Husbilen måste rymmas i rutan och du får aldrig ta fram stolar, bord, markis, grill eller stödben. I naturreservat som Stolpaskogen finns dessutom särskilda förbud mot uppställning av campingfordon.",
+      "en": "Section 16 bans camping, not explicitly sleeping inside a legally parked motorhome with nothing outside. On regular municipal lots the 24-hour weekday rule applies unless signs state otherwise, though parking discs and shorter limits are common in central areas. The motorhome must fit inside the bay and you may never put out chairs, tables, an awning, a grill, or leveling jacks. Nature reserves such as Stolpaskogen also enforce specific bans on camping vehicle setups."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är helt förbjudet på offentliga platser som torg, parker, badplatser, friluftsområden, idrottsplatser och naturreservat enligt 16 § och 3 §. Stolar, bord, markis, grill, stödben eller tält räknas som camping. Terrängkörningslagen förbjuder dessutom att köra eller parkera husbil på gräs, stränder och i skog.",
+      "en": "Camping is strictly prohibited in public spaces including squares, parks, beaches, recreation areas, sports grounds, and nature reserves under §§ 16 and 3. Chairs, tables, awnings, grills, leveling jacks, or tents count as camping. National off-road driving laws also forbid driving or parking on grass, beaches, and in woodland."
+    },
+    "zones": [
+      {
+        "id": "taby-ronningesjon-bad",
+        "name": {
+          "sv": "Rönningesjön, badplatser och friluftsområden",
+          "en": "Rönningesjön, beaches, and recreation areas"
+        },
+        "description": {
+          "sv": "Omfattas av campingförbudet i 16 § och 3 § i Täbys lokala ordningsföreskrifter.",
+          "en": "Covered by the camping ban under §§ 16 and 3 of Täby's local ordinances."
+        },
+        "status": "strict_ban",
+        "lat": 59.4525,
+        "lng": 18.106
+      },
+      {
+        "id": "taby-stolpaskogen",
+        "name": {
+          "sv": "Stolpaskogen och kommunens naturreservat",
+          "en": "Stolpaskogen and municipal nature reserves"
+        },
+        "description": {
+          "sv": "Reservatsföreskrifter förbjuder camping samt uppställning av husvagn eller motordrivet fordon utanför anvisade platser.",
+          "en": "Nature reserve regulations prohibit camping as well as setting up caravans or motor vehicles outside designated areas."
+        },
+        "status": "strict_ban",
+        "lat": 59.464,
+        "lng": 18.081
+      }
+    ],
+    "sourceUrl": "https://www.taby.se",
+    "sourceLabel": {
+      "sv": "Täby kommun: Allmänna lokala ordningsföreskrifter (16 §)",
+      "en": "Täby Municipality: Local ordinances (§ 16)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0114": {
+    "status": "standard",
+    "summary": {
+      "sv": "Upplands Väsby kommun saknar ett generellt campingförbud i sina allmänna lokala ordningsföreskrifter. Nationella regler (24-timmarsregeln, skyltning på plats och terrängkörningslagen) styr, medan särskilda förbud gäller i naturreservat som Sättra gård.",
+      "en": "Upplands Väsby municipality has no general camping ban in its local public-order ordinances. National rules (the 24-hour rule, posted signs, and off-road driving laws) govern parking and overnight stays, while nature reserves like Sättra Gård have their own restrictions."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltning och 24-timmarsregeln på vardagar",
+          "en": "Yes, follow posted signs and the 24-hour weekday rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, inne i bilen på laglig P-plats enligt skyltar (ej i naturreservat)",
+          "en": "Yes, inside the vehicle in legal bays per signs (not in nature reserves)"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Inget allmänt campingförbud i ordningsreglerna, men ej på badplatser eller i naturreservat",
+          "en": "No general camping ban in ordinances, but avoid beaches and nature reserves"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Upplands Väsby kommuns allmänna lokala ordningsföreskrifter innehåller ingen särskild paragraf som generellt förbjuder camping på offentlig plats. Däremot gäller ordningslagen, lokala trafikföreskrifter, terrängkörningslagen samt reservatsregler i kommunens naturreservat (till exempel Sättra gårds naturreservat där tältning och uppställning av husvagn kräver markägarens tillstånd).",
+      "en": "Upplands Väsby municipality's local ordinances contain no specific section banning camping across public spaces. National public-order law, local traffic regulations, off-road driving laws, and nature reserve rules apply (for example in Sättra Gård Nature Reserve, where pitching tents or parking caravans requires landowner permission)."
+    },
+    "parkingOvernight": {
+      "sv": "Du får som huvudregel parkera lagligt och bara sova inne i husbilen utan saker utanför på allmän gata och kommunala parkeringar i upp till 24 timmar på vardagar (längre över helger), om inte skyltar på plats anger kortare tid, P-skiva eller förbud. Husbilen ska stå inom rutan och du ska inte ställa ut stolar, bord, markis, grill eller stödben på vanliga parkeringar.",
+      "en": "As a general rule you may park legally and simply sleep inside your motorhome with nothing outside on public streets and municipal car parks for up to 24 hours on weekdays (longer on weekends), unless signs state shorter limits, a parking disc, or a ban. Keep the vehicle within the bay and do not put out chairs, tables, an awning, a grill, or leveling jacks on regular car parks."
+    },
+    "campingPublicSpace": {
+      "sv": "Kommunen har inget generellt campingförbud inskrivet i ordningsföreskrifterna, men på allmänna gator, torg, badplatser och parker får man ändå inte breda ut sig med stolar, bord, markis, grill eller tält utan polistillstånd eller markägarens godkännande. I naturreservat som Sättra gård och Vallensjö gäller reservatsregler, och terrängkörningslagen förbjuder alltid husbil på gräs, stränder och i skog.",
+      "en": "The municipality has no general camping ban in its local ordinances, yet setting up chairs, tables, awnings, grills, or tents on streets, squares, beaches, or parks still requires landowner or police permission. Nature reserves such as Sättra Gård and Vallensjö enforce reserve rules, and national off-road driving laws always forbid motorhomes on grass, beaches, and woodland."
+    },
+    "zones": [
+      {
+        "id": "upplandsvasby-sattra-gard",
+        "name": {
+          "sv": "Sättra gårds naturreservat (Runsahalvön)",
+          "en": "Sättra Gård Nature Reserve (Runsa Peninsula)"
+        },
+        "description": {
+          "sv": "Reservatsföreskrifterna förbjuder tältning och uppställning av husvagn utan markägarens tillstånd. Parkera endast på anvisade besöksparkeringar.",
+          "en": "Nature reserve regulations forbid pitching tents or parking caravans without landowner permission. Park only in designated visitor lots."
+        },
+        "status": "restricted_zones",
+        "lat": 59.5468,
+        "lng": 17.8508
+      }
+    ],
+    "sourceUrl": "https://www.upplandsvasby.se",
+    "sourceLabel": {
+      "sv": "Upplands Väsby kommun: Lokala ordningsföreskrifter och naturreservat",
+      "en": "Upplands Väsby Municipality: Local ordinances and nature reserves"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0139": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Upplands-Bro kommun förbjuder tältning och camping på offentlig plats utan polistillstånd (15 §). I naturreservaten Lillsjön-Örnässjön och Lejondal är det dessutom uttryckligen förbjudet att övernatta i husbil, husvagn eller bil.",
+      "en": "Upplands-Bro municipality prohibits tenting and camping in public areas without police permission (§ 15). In Lillsjön-Örnässjön and Lejondal nature reserves, sleeping overnight in a motorhome, caravan, or car is also explicitly banned."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltning och tidsgränser på plats",
+          "en": "Yes, follow posted signs and time limits"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning i tätort; uttryckligen förbjudet i Lillsjön-Örnässjöns och Lejondals naturreservat",
+          "en": "Depends on signs in town; explicitly banned in Lillsjön-Örnässjön and Lejondal reserves"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats utan polistillstånd (15 §)",
+          "en": "No, banned in public areas without police permit (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Upplands-Bro kommuns allmänna lokala ordningsföreskrifter (15 §): \"Tältning och camping är förbjuden på offentlig plats. Polismyndigheten kan medge undantag från förbudet om särskilda skäl föreligger.\" I reservatsföreskrifterna för Lillsjön-Örnässjöns naturreservat är det dessutom uttryckligen förbjudet att \"övernatta i husvagn, husbil, bil eller liknande\".",
+      "en": "Upplands-Bro municipality local ordinances (§ 15): \"Tenting and camping are prohibited in public places. The police may grant an exemption if special reasons exist.\" Regulations for Lillsjön-Örnässjön Nature Reserve also explicitly forbid \"sleeping overnight in a caravan, motorhome, car, or similar\"."
+    },
+    "parkingOvernight": {
+      "sv": "På vanliga parkeringar i tätorterna (som Kungsängen och Bro) förbjuder 15 § camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. Där gäller 24-timmarsregeln på vardagar och skyltningen på plats, utan stolar, bord, markis, grill eller stödben. I kommunens naturreservat (särskilt Lillsjön-Örnässjön och Lejondal) är däremot all övernattning i husbil och bil uttryckligen förbjuden.",
+      "en": "On regular car parks in urban areas (such as Kungsängen and Bro), § 15 bans camping rather than explicitly forbidding sleeping inside a legally parked motorhome with nothing outside. There the 24-hour weekday rule and posted signs apply, with no chairs, tables, awnings, grills, or leveling jacks. Inside municipal nature reserves (especially Lillsjön-Örnässjön and Lejondal), however, sleeping overnight in a motorhome or car is explicitly prohibited."
+    },
+    "campingPublicSpace": {
+      "sv": "Tältning och camping är förbjudet på all offentlig plats som gator, torg, parker och allmänna parkeringar utan polistillstånd (15 §). Stolar, bord, markis, grill eller stödben räknas som camping. I naturreservaten gäller skärpta reservatsförbud och terrängkörningslagen förbjuder alltid körning och parkering på gräs, skog och stränder.",
+      "en": "Tenting and camping are prohibited in all public spaces such as streets, squares, parks, and public car parks without police permission (§ 15). Chairs, tables, awnings, grills, or leveling jacks count as camping. Nature reserves enforce stricter bans and national off-road driving laws always forbid driving or parking on grass, woodland, and beaches."
+    },
+    "zones": [
+      {
+        "id": "upplandsbro-lillsjon-ornassjon",
+        "name": {
+          "sv": "Lillsjön-Örnässjöns naturreservat",
+          "en": "Lillsjön-Örnässjön Nature Reserve"
+        },
+        "description": {
+          "sv": "Uttryckligt förbud i reservatsföreskrifterna mot att övernatta i husbil, husvagn, bil eller liknande samt mot tältning utanför anvisade platser.",
+          "en": "Explicit ban in reserve regulations on sleeping overnight in motorhomes, caravans, cars, or similar, and on tenting outside designated sites."
+        },
+        "status": "strict_ban",
+        "lat": 59.4926,
+        "lng": 17.7176
+      },
+      {
+        "id": "upplandsbro-lejondal",
+        "name": {
+          "sv": "Lejondals naturreservat",
+          "en": "Lejondal Nature Reserve"
+        },
+        "description": {
+          "sv": "Reservatsföreskrifterna förbjuder övernattning i husbil och husvagn samt uppställning för camping.",
+          "en": "Nature reserve regulations prohibit sleeping overnight in motorhomes and caravans as well as camping setups."
+        },
+        "status": "strict_ban",
+        "lat": 59.527,
+        "lng": 17.669
+      }
+    ],
+    "sourceUrl": "https://www.upplands-bro.se",
+    "sourceLabel": {
+      "sv": "Upplands-Bro kommun: Lokala ordningsföreskrifter (15 §) och naturreservat",
+      "en": "Upplands-Bro Municipality: Local ordinances (§ 15) and nature reserves"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0115": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Vallentuna kommun förbjuder camping på offentliga platser samt utpekade badplatser, friluftsområden och idrottsanläggningar enligt 16 §. Att bara sova inne i en lagligt parkerad husbil utan saker utanför förbjuds inte uttryckligen, men styrs av skyltning och tidsgränser.",
+      "en": "Vallentuna municipality prohibits camping in public spaces as well as designated beaches, recreation areas, and sports grounds under § 16. Simply sleeping inside a legally parked motorhome with nothing outside is not explicitly banned, but depends on posted signs and time limits."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltning och P-skiva på plats",
+          "en": "Yes, follow posted signs and parking disc rules"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning, endast inne i bilen utan saker utanför",
+          "en": "Depends on signs, inside the vehicle only with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, endast tillåtet på särskilt anordnade områden (16 §)",
+          "en": "No, only permitted in specifically designated areas (§ 16)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Vallentuna kommuns lokala ordningsföreskrifter (16 § Camping): \"Camping är, inom offentliga platser eller platser som enligt § 3 i dessa föreskrifter jämställs med offentlig plats, endast tillåten på för ändamålet särskilt anordnade områden.\" I 3 § ingår bland annat kommunala badplatser, friluftsområden och idrottsanläggningar.",
+      "en": "Vallentuna municipality local ordinances (§ 16 Camping): \"Within public places or places equated with public places under § 3 of these ordinances, camping is only permitted in areas specifically arranged for that purpose.\" Section 3 includes municipal beaches, recreation areas, and sports facilities."
+    },
+    "parkingOvernight": {
+      "sv": "16 § förbjuder camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. På allmän gata och kommunala P-platser gäller 24-timmarsregeln på vardagar om inget annat skyltas, men i Vallentuna centrum och vid pendelparkeringar gäller ofta P-skiva eller tidsgränser. Husbilen måste rymmas i rutan och du får inte ställa ut stolar, bord, markis, grill eller stödben.",
+      "en": "Section 16 bans camping, not explicitly sleeping inside a legally parked motorhome with nothing outside. On public streets and municipal lots the 24-hour weekday rule applies unless signs say otherwise, though central Vallentuna and commuter car parks often require a parking disc or enforce shorter limits. Fit inside the bay and do not put out chairs, tables, an awning, a grill, or leveling jacks."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är bara tillåtet på särskilt anordnade områden och är förbjudet på gator, torg, parker, badplatser, friluftsområden och idrottsanläggningar (16 § och 3 §). Stolar, bord, markis, grill, stödben eller tält räknas som camping. Terrängkörningslagen förbjuder dessutom att köra eller ställa husbilen på gräs, stränder och skogsmark.",
+      "en": "Camping is only allowed in designated sites and is prohibited on streets, squares, parks, beaches, recreation areas, and sports grounds (§§ 16 and 3). Chairs, tables, awnings, grills, leveling jacks, or tents count as camping. National off-road driving laws also forbid driving or parking on grass, beaches, and woodland."
+    },
+    "zones": [
+      {
+        "id": "vallentuna-bad-fritid",
+        "name": {
+          "sv": "Kommunala badplatser, friluftsområden och idrottsanläggningar",
+          "en": "Municipal beaches, recreation areas, and sports facilities"
+        },
+        "description": {
+          "sv": "Omfattas av campingförbudet i 16 § och 3 § i Vallentunas lokala ordningsföreskrifter.",
+          "en": "Covered by the camping ban under §§ 16 and 3 of Vallentuna's local ordinances."
+        },
+        "status": "strict_ban",
+        "lat": 59.5344,
+        "lng": 18.0776
+      }
+    ],
+    "sourceUrl": "https://www.vallentuna.se",
+    "sourceLabel": {
+      "sv": "Vallentuna kommun: Allmänna lokala ordningsföreskrifter (16 §)",
+      "en": "Vallentuna Municipality: Local ordinances (§ 16)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0187": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Vaxholms stad förbjuder all camping på offentlig plats utanför Eriksö camping (26 §). Centrala Vaxholm har dessutom parkeringsförbudszoner och korta tidsgränser på sommaren, så för övernattning hänvisas husbilar till ställplatserna på Waxholms Camping på Eriksö.",
+      "en": "City of Vaxholm bans all camping in public spaces outside Eriksö Camping (§ 26). Central Vaxholm also enforces no-parking zones and short summer time limits, so motorhomes staying overnight are directed to the year-round pitches at Waxholms Camping on Eriksö."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "conditional",
+        "label": {
+          "sv": "Endast på anvisade P-platser, ofta kort tidsgräns (t.ex. 4 timmar) och avgift sommartid",
+          "en": "Designated bays only, often short time limits (e.g. 4 hours) and fees in summer"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Svårt i centrum pga tidsgränser och P-förbudszoner; använd Eriksö ställplats",
+          "en": "Difficult centrally due to time limits and no-parking zones; use Eriksö pitches"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, endast tillåtet på Eriksö camping (26 §)",
+          "en": "No, only permitted at Eriksö Camping (§ 26)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Vaxholms stads lokala ordningsföreskrifter (26 §): \"Camping får endast ske på den plats som kommunen upplåtit för campingändamål: Eriksö camping inom Eriksö friluftsområde.\"",
+      "en": "City of Vaxholm local ordinances (§ 26): \"Camping may only take place at the site designated by the municipality for camping purposes: Eriksö Camping within Eriksö recreation area.\""
+    },
+    "parkingOvernight": {
+      "sv": "26 § förbjuder camping på offentlig plats utanför Eriksö, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. I centrala Vaxholm råder dock parkeringsförbudszoner (du får bara stå i markerade rutor) och många P-platser, till exempel vid Lägret och Lägergatan, har korta tidsgränser som max 4 timmar mot avgift under juni till augusti. Det gör övernattning på gatumark svårt i praktiken. Använd i stället de året-runt-öppna husbilsställplatserna på Waxholms Camping på Eriksö.",
+      "en": "Section 26 bans camping in public areas outside Eriksö rather than explicitly banning sleeping inside a legally parked motorhome with nothing outside. However, central Vaxholm has no-parking zones (marked bays only) and key car parks such as Lägret and Lägergatan enforce short limits like max 4 hours paid parking from June through August. In practice, overnight street parking is hard to find, so use the year-round motorhome pitches at Waxholms Camping on Eriksö."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är helt förbjudet på gator, torg, parker, hamnområden och badplatser i hela Vaxholm utanför Eriksö camping (26 §). Du får aldrig ställa ut stolar, bord, markis, grill, stödben eller tält på offentliga ytor. Terrängkörningslagen förbjuder dessutom att köra eller parkera på naturmark och stränder.",
+      "en": "Camping is strictly prohibited on streets, squares, parks, harbour areas, and beaches throughout Vaxholm outside Eriksö Camping (§ 26). Never set out chairs, tables, an awning, a grill, leveling jacks, or tents on public ground. National off-road driving laws also prohibit driving or parking on natural ground and beaches."
+    },
+    "zones": [
+      {
+        "id": "vaxholm-centrum-lagret",
+        "name": {
+          "sv": "Centrala Vaxholm (bl.a. Lägret och Lägergatan)",
+          "en": "Central Vaxholm (incl. Lägret and Lägergatan)"
+        },
+        "description": {
+          "sv": "Campingförbud enligt 26 §, parkeringsförbudszoner och korta tidsgränser med avgift under sommarsäsongen.",
+          "en": "Camping ban under § 26, no-parking zones, and short paid parking time limits during the summer season."
+        },
+        "status": "strict_ban",
+        "lat": 59.4033,
+        "lng": 18.3526
+      },
+      {
+        "id": "vaxholm-erikso",
+        "name": {
+          "sv": "Eriksö friluftsområde (anvisad camping och ställplats)",
+          "en": "Eriksö recreation area (designated campsite and pitches)"
+        },
+        "description": {
+          "sv": "Den enda kommunalt upplåtna platsen för camping enligt 26 §. Waxholms Camping har bokningsbara husbilsställplatser öppna året runt.",
+          "en": "The only municipally designated camping site under § 26. Waxholms Camping operates bookable motorhome pitches year-round."
+        },
+        "status": "standard",
+        "lat": 59.402,
+        "lng": 18.321
+      }
+    ],
+    "sourceUrl": "https://www.vaxholm.se",
+    "sourceLabel": {
+      "sv": "Vaxholms stad: Lokala ordningsföreskrifter (26 §) och parkering",
+      "en": "City of Vaxholm: Local ordinances (§ 26) and parking"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0120": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Värmdö kommun förbjuder camping på offentlig plats om inte området särskilt upplåtits för det (15 §). Att bara sova inne i en lagligt parkerad husbil utan saker utanför förbjuds inte uttryckligen i 15 §, men många skärgårdsvägar, hamnar och badplatser har egna lokala förbud och skyltar.",
+      "en": "Värmdö municipality prohibits camping in public spaces unless specifically designated (§ 15). Simply sleeping inside a legally parked motorhome with nothing outside is not explicitly banned by § 15, but many archipelago roads, harbours, and beaches enforce local bans and posted restrictions."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, men läs skyltar vid badplatser, hamnar och skärgårdsvägar",
+          "en": "Yes, but check signs at beaches, harbours, and archipelago roads"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Beror på skyltning, endast inne i bilen utan saker utanför",
+          "en": "Depends on signs, inside the vehicle only with nothing outside"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej, förbjudet på offentlig plats utan särskilt beslut (15 §)",
+          "en": "No, banned in public areas unless specifically designated (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Värmdö kommuns lokala ordningsföreskrifter (15 §): \"Camping får inte ske på offentlig plats annat än i den mån begränsat område blivit upplåtet för camping genom särskilt beslut.\"",
+      "en": "Värmdö municipality local ordinances (§ 15): \"Camping may not take place in a public space except to the extent that a limited area has been designated for camping by a specific decision.\""
+    },
+    "parkingOvernight": {
+      "sv": "15 § förbjuder camping, inte uttryckligen att bara sova inne i en lagligt parkerad husbil utan saker utanför. På allmän väg och gata i tätort gäller 24-timmarsregeln på vardagar om inget annat skyltas. I skärgården och vid badplatser, hamnar och naturreservat (som Björnö) är dock parkeringarna ofta hårt styrda med tidsgränser, avgifter, förbud mot nattparkering eller skyltning enbart för personbil klass I. Tänk också på att många vägar i Värmdö är enskilda vägar där vägföreningen eller markägaren bestämmer. Ställ aldrig ut stolar, bord, markis, grill eller stödben på en vanlig parkering. Ställplatser finns bland annat vid Stavsnäs vinterhamn (fåtal platser) och privata alternativ som Siggesta Gård.",
+      "en": "Section 15 bans camping, not explicitly sleeping inside a legally parked motorhome with nothing outside. On public urban streets the 24-hour weekday rule applies unless signs state otherwise. Across the archipelago and at beaches, harbours, and nature reserves (such as Björnö), however, car parks are heavily regulated with time limits, fees, night bans, or passenger-car-only signs. Many local roads in Värmdö are private roads governed by road associations or landowners. Never put out chairs, tables, awnings, grills, or leveling jacks on regular car parks. Dedicated pitches exist at Stavsnäs Winter Harbour (a small number of bays) and private sites like Siggesta Gård."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping är förbjudet på all offentlig plats som gator, torg, parker och allmänna parkeringar utanför särskilt upplåtna campingområden (15 §). Stolar, bord, markis, grill, stödben eller tält räknas som camping. Terrängkörningslagen gäller strikt i hela skärgården, så du får aldrig köra ut eller parkera husbil på stränder, klippor, ängar eller i skog.",
+      "en": "Camping is prohibited in all public areas such as streets, squares, parks, and public car parks outside specifically designated sites (§ 15). Chairs, tables, awnings, grills, leveling jacks, or tents count as camping. National off-road driving laws apply strictly across the archipelago, so never drive or park on beaches, rocks, meadows, or in woodland."
+    },
+    "zones": [
+      {
+        "id": "varmdo-bjorno",
+        "name": {
+          "sv": "Björnö naturreservat (Ingarö)",
+          "en": "Björnö Nature Reserve (Ingarö)"
+        },
+        "description": {
+          "sv": "Förvaltas av Skärgårdsstiftelsen. Riktig camping och husbil i terräng är förbjudet; följ alltid aktuell skyltning och avgifter vid infartsparkeringarna.",
+          "en": "Managed by the Archipelago Foundation. Camping and off-road parking are forbidden; always follow current posted signs and payment rules at entrance car parks."
+        },
+        "status": "restricted_zones",
+        "lat": 59.2225,
+        "lng": 18.5453
+      },
+      {
+        "id": "varmdo-stavsnas-hamnar",
+        "name": {
+          "sv": "Stavsnäs vinterhamn och badplatser i skärgården",
+          "en": "Stavsnäs Winter Harbour and archipelago beaches"
+        },
+        "description": {
+          "sv": "Campingförbud på offentlig plats enligt 15 § och lokala trafikregler vid hamnar och badplatser. Vid Stavsnäs vinterhamn finns ett fåtal särskilt anvisade husbilsplatser.",
+          "en": "Public-space camping ban under § 15 and local traffic restrictions at harbours and beaches. A small number of designated motorhome bays are available at Stavsnäs Winter Harbour."
+        },
+        "status": "restricted_zones",
+        "lat": 59.2896,
+        "lng": 18.6989
+      }
+    ],
+    "sourceUrl": "https://www.varmdo.se",
+    "sourceLabel": {
+      "sv": "Värmdö kommun: Lokala ordningsföreskrifter (15 §) och lokala trafikföreskrifter",
+      "en": "Värmdö Municipality: Local ordinances (§ 15) and local traffic regulations"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "0117": {
+    "status": "standard",
+    "summary": {
+      "sv": "Österåkers kommuns gällande ordningsföreskrifter (ÖFS 2025:15) saknar ett generellt campingförbud på offentlig plats. Nationella regler, skyltning och lokala trafikföreskrifter styr, och kommunen erbjuder särskilda husbilsplatser vid Båthamnsvägen intill Åkers kanal.",
+      "en": "Österåker municipality's current local ordinances (ÖFS 2025:15) contain no general camping ban in public spaces. National rules, posted signs, and local traffic regulations apply, and the municipality offers dedicated motorhome parking along Båthamnsvägen by Åkers Kanal."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, följ skyltar och 24-timmarsregeln (egna husbilsplatser vid Båthamnsvägen)",
+          "en": "Yes, follow posted signs and the 24-hour rule (motorhome bays at Båthamnsvägen)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, inne i bilen utan saker utanför på laglig P-plats och vid Båthamnsvägen",
+          "en": "Yes, inside the vehicle with nothing outside in legal bays and at Båthamnsvägen"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Inget allmänt förbud i ordningsreglerna, men håll dig på väg/P-plats och följ hamn- och reservatsregler",
+          "en": "No general ban in ordinances, but stay on roads/lots and follow harbour and reserve rules"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Österåkers kommuns allmänna lokala ordningsföreskrifter (ÖFS 2025:15) innehåller ingen paragraf som förbjuder camping eller övernattning i husbil på offentlig plats. Uppställning styrs i stället av trafikförordningen (24-timmarsregeln), lokala trafikföreskrifter (LTF), terrängkörningslagen samt kommunens hamnföreskrifter (ÖFS 2022:11) i hamnområden.",
+      "en": "Österåker municipality's local ordinances (ÖFS 2025:15) include no section banning camping or overnight stays in motorhomes in public spaces. Instead, parking is governed by national traffic law (24-hour rule), local traffic regulations, off-road driving laws, and municipal harbour regulations (ÖFS 2022:11) in harbour areas."
+    },
+    "parkingOvernight": {
+      "sv": "Du får som huvudregel parkera lagligt och bara sova inne i husbilen utan saker utanför på allmän gata och kommunala parkeringar i upp till 24 timmar på vardagar (längre över helger), om inte lokala skyltar anger något annat. Vid Båthamnsvägen intill Åkers kanal i Åkersberga finns dessutom särskilda kommunala platser för husbil (personbil klass II) med max 24 timmar på vardagar och fri uppställning över helgdagar (utan fast vatten- eller latrintömning). För full service finns privata alternativ som Östanå Havscamp.",
+      "en": "As a general rule you may park legally and simply sleep inside your motorhome with nothing outside on public streets and municipal car parks for up to 24 hours on weekdays (longer on weekends), unless signs state otherwise. Along Båthamnsvägen by Åkers Kanal in Åkersberga, the municipality also provides dedicated motorhome spaces (personbil klass II) for up to 24 hours on weekdays and free over weekends (no permanent water or waste emptying). Private full-service options include Östanå Havscamp."
+    },
+    "campingPublicSpace": {
+      "sv": "Österåker saknar en generell campingparagraf i sina ordningsföreskrifter, men på vanliga gator, parkeringar och i hamnområden (som Åkers kanal och Åsättra brygga) ska du ändå inte breda ut dig med stolar, bord, markis, grill eller stödben så att det hindrar trafiken eller hamnverksamheten. Terrängkörningslagen gäller alltid strikt, så kör aldrig ut med husbilen på gräs, stränder eller i naturmark.",
+      "en": "Österåker has no general camping ban in its local ordinances, but on regular streets, car parks, and in harbour areas (such as Åkers Kanal and Åsättra pier) you should still avoid putting out chairs, tables, awnings, grills, or leveling jacks in a way that obstructs traffic or harbour operations. National off-road driving laws always apply strictly, so never drive onto grass, beaches, or natural ground."
+    },
+    "zones": [
+      {
+        "id": "osteraker-bathamnsvagen",
+        "name": {
+          "sv": "Båthamnsvägen vid Åkers kanal (kommunala husbilsplatser)",
+          "en": "Båthamnsvägen by Åkers Kanal (municipal motorhome bays)"
+        },
+        "description": {
+          "sv": "Anvisade platser för husbil (personbil klass II), max 24 timmar på vardagar och längre över helger. Ingen fast latrintömning eller vattenpåfyllning.",
+          "en": "Designated motorhome bays (personbil klass II), max 24 hours on weekdays and longer on weekends. No permanent waste emptying or water supply."
+        },
+        "status": "standard",
+        "lat": 59.4748,
+        "lng": 18.3005
+      },
+      {
+        "id": "osteraker-hamnar",
+        "name": {
+          "sv": "Kommunala hamnområden (Åkers kanal och Åsättra brygga)",
+          "en": "Municipal harbour areas (Åkers Kanal and Åsättra pier)"
+        },
+        "description": {
+          "sv": "Omfattas av kommunens särskilda ordnings- och säkerhetsföreskrifter för kommunala hamnar (ÖFS 2022:11) samt lokal skyltning.",
+          "en": "Subject to municipal harbour order and safety regulations (ÖFS 2022:11) and posted local parking signs."
+        },
+        "status": "restricted_zones",
+        "lat": 59.5469,
+        "lng": 18.5453
+      }
+    ],
+    "sourceUrl": "https://www.osteraker.se",
+    "sourceLabel": {
+      "sv": "Österåkers kommun: Lokala ordningsföreskrifter (ÖFS 2025:15) och husbilsparkering",
+      "en": "Österåker Municipality: Local ordinances (ÖFS 2025:15) and motorhome parking"
+    },
+    "lastVerified": "2026-12-29"
+  }
+}

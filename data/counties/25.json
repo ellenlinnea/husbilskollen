@@ -1,0 +1,861 @@
+{
+  "2505": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Arvidsjaurs kommun förbjuder camping på offentliga platser och badplatser utanför särskilt anvisade platser (14 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Arvidsjaur Municipality bans camping in public areas and at swimming beaches outside designated sites (§ 14). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på offentliga platser och badplatser (14 §)",
+          "en": "No in public areas or at swimming beaches (§ 14)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Arvidsjaurs kommuns allmänna lokala ordningsföreskrifter (14 §): \"Camping inom område som utgör eller jämställs med offentlig plats får endast ske på för ändamålet särskilt anvisade platser samt under de tider som särskilt föreskrivits. Camping får ej heller ske inom badplatser om där ej avsatts särskilda områden för campingändamål.\"",
+      "en": "Arvidsjaur Municipality local public-order ordinances (§ 14): \"Camping in public areas or areas treated as public spaces may only take place in sites specifically designated for this purpose and during specified times. Camping is also prohibited at swimming beaches unless a specific area has been set aside for camping.\""
+    },
+    "parkingOvernight": {
+      "sv": "Föreskrifterna förbjuder bara camping på offentliga platser och badplatser, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om inga lokala skyltar säger annat. Det finns även enklare ställplatser vid korsningen väg 95/94, i Lauker och vid utebadet i Abborrträsk.",
+      "en": "The local ordinances only prohibit camping in public areas and at beaches, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state otherwise. Simple motorhome stops are also available at the Route 95/94 junction, in Lauker, and by the outdoor pool in Abborrträsk."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på gator, torg, parker och badplatser utanför särskilt anvisade camping- och ställplatser enligt 14 §. Tänk också på att terrängkörningslagen förbjuder husbilar på naturmark, stränder och gräsmattor, och att markägaren bestämmer på enskilda vägar.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited on streets, squares, in parks, and at swimming beaches outside designated camping or motorhome sites under § 14. Remember that national off-road laws forbid driving or parking on natural ground, beaches, or lawns, and landowners control private roads."
+    },
+    "zones": [
+      {
+        "id": "arvidsjaur-offentlig-plats-badplatser",
+        "name": {
+          "sv": "Offentliga platser och badplatser",
+          "en": "Public areas & swimming beaches"
+        },
+        "description": {
+          "sv": "Camping är bara tillåten på särskilt anvisade platser och är förbjuden på kommunens badplatser enligt 14 § i de lokala ordningsföreskrifterna.",
+          "en": "Camping is only permitted in specifically designated sites and is prohibited at municipal swimming beaches under § 14 of the local ordinances."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.arvidsjaur.se",
+    "sourceLabel": {
+      "sv": "Arvidsjaurs kommun: Allmänna lokala ordningsföreskrifter (14 §)",
+      "en": "Arvidsjaur Municipality: Local public-order ordinances (§ 14)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2506": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Arjeplogs kommun förbjuder camping på offentliga platser i kommunen (15 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och lokal skyltning, men på centrala torg som Guld-Klas torg gäller särskilda parkeringsregler.",
+      "en": "Arjeplog Municipality prohibits camping in public spaces (§ 15). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and local signs, though central squares like Guld-Klas torg have stricter parking limits."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför där parkering tillåts",
+          "en": "Yes, sleeping inside only with nothing outside where parking is allowed"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på offentliga platser i kommunen (15 §)",
+          "en": "No in public areas of the municipality (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Arjeplogs kommuns allmänna lokala ordningsföreskrifter (15 §): \"Camping får inte ske på offentlig plats eller plats som enligt 3 § i Arjeplogs lokala ordningsföreskrifter jämställts med offentlig plats.\"",
+      "en": "Arjeplog Municipality local public-order ordinances (§ 15): \"Camping is not permitted in any public place or any area treated as a public place under § 3 of Arjeplog's local public-order ordinances.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 15 förbjuder camping på offentlig plats, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om inga lokala skyltar säger annat. Var extra noga med skyltningen på Guld-Klas torg och vid hamnområden i centrala Arjeplog där kortare P-tider gäller.",
+      "en": "Section 15 prohibits camping in public spaces, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state otherwise. Pay close attention to signs at Guld-Klas torg and central harbor areas where shorter parking limits apply."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på gator, torg, parker och andra offentliga platser enligt 15 §. Terrängkörningslagen förbjuder dessutom körning och parkering på naturmark, stränder och gräsmattor. För camping hänvisas till ställplatser och campingplatser i kommunen.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited on streets, squares, in parks, and in other public spaces under § 15. National off-road laws also ban driving or parking on natural ground, beaches, or lawns. For camping, use designated motorhome sites or campsites."
+    },
+    "zones": [
+      {
+        "id": "arjeplog-offentlig-plats",
+        "name": {
+          "sv": "Offentliga platser och Guld-Klas torg",
+          "en": "Public areas & Guld-Klas torg"
+        },
+        "description": {
+          "sv": "Camping är förbjuden på alla offentliga platser enligt 15 §. På Guld-Klas torg och vissa centrala hamnområden gäller dessutom särskilda parkeringsbegränsningar enligt skyltning på plats.",
+          "en": "Camping is banned in all public spaces under § 15. At Guld-Klas torg and certain central harbor areas, stricter local parking limits also apply as posted."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.arjeplog.se",
+    "sourceLabel": {
+      "sv": "Arjeplogs kommun: Allmänna lokala ordningsföreskrifter (15 §)",
+      "en": "Arjeplog Municipality: Local public-order ordinances (§ 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2510": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Jokkmokks kommun förbjuder camping på offentliga platser utanför särskilt avsedda platser (14 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Jokkmokk Municipality bans camping in public areas outside designated sites (§ 14). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på offentliga platser utanför avsedda platser (14 §)",
+          "en": "No in public areas outside designated sites (§ 14)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Jokkmokks kommuns allmänna lokala ordningsföreskrifter (14 §): \"Camping får inte ske på andra än därför avsedda platser.\"",
+      "en": "Jokkmokk Municipality local public-order ordinances (§ 14): \"Camping may not take place in areas other than those designated for that purpose.\""
+    },
+    "parkingOvernight": {
+      "sv": "Föreskrifterna förbjuder bara camping på offentliga platser, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om inga lokala skyltar säger annat.",
+      "en": "The local ordinances only prohibit camping in public areas, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state otherwise."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) på gator, torg, parker och andra offentliga platser är förbjuden enligt 14 §. Använd i stället campingplatser eller anvisade ställplatser. Terrängkörningslagen förbjuder alltid husbilar på naturmark, stränder och gräsmattor, och på enskilda vägar bestämmer markägaren.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) on streets, squares, in parks, and in other public spaces is prohibited under § 14. Use official campsites or designated motorhome sites instead. National off-road laws always forbid motorhomes on natural ground, beaches, or lawns, and landowners control private roads."
+    },
+    "zones": [
+      {
+        "id": "jokkmokk-offentlig-plats",
+        "name": {
+          "sv": "Offentliga platser i kommunen",
+          "en": "Public areas in the municipality"
+        },
+        "description": {
+          "sv": "Camping får endast ske på särskilt avsedda camping- eller ställplatser enligt 14 § i kommunens allmänna lokala ordningsföreskrifter.",
+          "en": "Camping is only permitted at specifically designated campsites or motorhome areas under § 14 of the municipal ordinances."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.jokkmokk.se",
+    "sourceLabel": {
+      "sv": "Jokkmokks kommun: Allmänna lokala ordningsföreskrifter (14 §)",
+      "en": "Jokkmokk Municipality: Local public-order ordinances (§ 14)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2513": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Överkalix kommun förbjuder camping på torg, i parker, på kyrkogårdar, på begravningsplatser och på badplatser (14 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Överkalix Municipality bans camping on squares, in parks, at cemeteries, and at swimming beaches (§ 14). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på torg, i parker, på badplatser och kyrkogårdar (14 §)",
+          "en": "No on squares, in parks, at beaches, or at cemeteries (§ 14)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Överkalix kommuns allmänna lokala ordningsföreskrifter (25 FS 2008:49, 14 §): \"Camping får inte ske inom kyrkogårdar, begravningsplatser, parker och torg. Camping får ej heller ske inom badplatser om där ej avsatts särskilda områden för campingändamål.\"",
+      "en": "Överkalix Municipality local public-order ordinances (25 FS 2008:49, § 14): \"Camping is not permitted within cemeteries, burial grounds, parks, and squares. Camping is also prohibited at swimming beaches unless specific areas have been set aside for camping.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 14 förbjuder bara camping på de utpekade platserna, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om inga lokala skyltar säger annat.",
+      "en": "Section 14 only prohibits camping in the listed places, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state otherwise."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på torg, i parker, på kyrkogårdar, på begravningsplatser och på badplatser utan avsatt campingdel enligt 14 §. Tänk också på att terrängkörningslagen förbjuder husbilar på naturmark, stränder och gräsmattor.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited on squares, in parks, at cemeteries, and at swimming beaches without a designated camping zone under § 14. Remember that national off-road laws also ban motorhomes on natural ground, beaches, or lawns."
+    },
+    "zones": [
+      {
+        "id": "overkalix-torg-parker-badplatser",
+        "name": {
+          "sv": "Torg, parker, badplatser och kyrkogårdar",
+          "en": "Squares, parks, beaches & cemeteries"
+        },
+        "description": {
+          "sv": "Camping är uttryckligen förbjuden på torg, i parker, på kyrkogårdar, på begravningsplatser och på badplatser utan särskilt campingområde enligt 14 §.",
+          "en": "Camping is explicitly prohibited on squares, in parks, at cemeteries, and at swimming beaches without a designated camping area under § 14."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.overkalix.se",
+    "sourceLabel": {
+      "sv": "Överkalix kommun: Allmänna lokala ordningsföreskrifter (14 §)",
+      "en": "Överkalix Municipality: Local public-order ordinances (§ 14)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2514": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Kalix kommun förbjuder camping på torg, i parker samt på kyrkogårdar och begravningsplatser (15 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Kalix Municipality prohibits camping on squares, in parks, and at cemeteries (§ 15). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på torg, i parker och på kyrkogårdar (15 §)",
+          "en": "No on squares, in parks, or at cemeteries (§ 15)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Kalix kommuns allmänna lokala ordningsföreskrifter (15 §): \"Camping får inte ske på följande platser: På torg, begravningsplatser/kyrkogårdar och i parker.\"",
+      "en": "Kalix Municipality local public-order ordinances (§ 15): \"Camping is not permitted in the following places: On squares, burial grounds/cemeteries, and in parks.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 15 förbjuder bara camping på torg, i parker och på kyrkogårdar, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om inga lokala skyltar säger annat.",
+      "en": "Section 15 only prohibits camping on squares, in parks, and at cemeteries, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state otherwise."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på torg, i parker och på kyrkogårdar/begravningsplatser enligt 15 §. Terrängkörningslagen förbjuder dessutom husbilar på naturmark, stränder och gräsmattor. Kommunens räddningstjänst rekommenderar minst 4 meters säkerhetsavstånd mellan husbilar vid uppställning på camping och ställplats.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited on squares, in parks, and at cemeteries under § 15. National off-road laws also ban motorhomes on natural ground, beaches, or lawns. Local fire safety guidance recommends keeping at least 4 meters between camping vehicles on campsites and motorhome stops."
+    },
+    "zones": [
+      {
+        "id": "kalix-torg-parker-kyrkogardar",
+        "name": {
+          "sv": "Torg, parker och kyrkogårdar",
+          "en": "Squares, parks & cemeteries"
+        },
+        "description": {
+          "sv": "Camping är uttryckligen förbjuden på torg, i parker samt på kyrkogårdar och begravningsplatser enligt 15 § i kommunens allmänna lokala ordningsföreskrifter.",
+          "en": "Camping is explicitly prohibited on squares, in parks, and at cemeteries and burial grounds under § 15 of the municipal ordinances."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.kalix.se",
+    "sourceLabel": {
+      "sv": "Kalix kommun: Allmänna lokala ordningsföreskrifter (15 §)",
+      "en": "Kalix Municipality: Local public-order ordinances (§ 15)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2518": {
+    "status": "standard",
+    "summary": {
+      "sv": "Övertorneå kommun har inget konstaterat särskilt camping- eller övernattningsförbud i husbil i sina lokala ordningsföreskrifter. Sveriges nationella grundregler, 24-timmarsregeln och skyltning på plats gäller.",
+      "en": "Övertorneå Municipality has no identified special motorhome camping or overnight ban in its local ordinances. Sweden's national baseline rules, the 24-hour parking rule, and posted signs apply."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, 24-timmarsregeln på vardagar (följ skyltar)",
+          "en": "Yes, 24-hour weekday rule (follow road signs)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen på laglig P-plats och rastplats",
+          "en": "Yes, sleeping inside on legal parking lots & rest areas"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Inga extra kommunförbud hittade, håll dig på väg och P-plats",
+          "en": "No extra local bans found, stay on roads and parking lots"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Inget särskilt campingförbud för husbil har påträffats i Övertorneå kommuns lokala ordningsföreskrifter. Nationella regler i trafikförordningen (24-timmarsregeln), skyltning på plats och terrängkörningslagen gäller.",
+      "en": "No special motorhome camping ban has been found in Övertorneå Municipality's local ordinances. National traffic regulations (the 24-hour rule), posted road signs, and off-road driving laws apply."
+    },
+    "parkingOvernight": {
+      "sv": "Att parkera lagligt och bara sova inne i husbilen utan saker utanför är tillåtet på allmänna P-platser och statliga rastplatser (t.ex. längs riksväg 99) i upp till 24 timmar på vardagar och över helgdagar till nästa vardag, så länge lokala vägmärken inte anger något annat.",
+      "en": "Parking legally and simply sleeping inside your motorhome with nothing outside is allowed in public parking lots and highway rest areas (such as along Route 99) for up to 24 hours on weekdays and across weekends until the next weekday, unless posted signs state otherwise."
+    },
+    "campingPublicSpace": {
+      "sv": "Även utan ett särskilt lokalt campingförbud får du aldrig köra eller parkera husbilen på naturmark, älvstränder eller gräsmattor enligt terrängkörningslagen. På vanliga P-platser bör du undvika att breda ut stolar, bord, markis, grill eller stödben. På enskilda vägar och privat mark är det markägaren som bestämmer.",
+      "en": "Even without an extra local camping ban, national off-road laws strictly forbid driving or parking on natural ground, riverbanks, or lawns. On regular parking lots, avoid setting out chairs, tables, awnings, grills, or leveling legs. Landowners control private roads and private land."
+    },
+    "zones": [],
+    "sourceUrl": "https://www.overtornea.se",
+    "sourceLabel": {
+      "sv": "Övertorneå kommun: Officiell webbplats",
+      "en": "Övertorneå Municipality: Official website"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2521": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Pajala kommun förbjuder camping på kommunens offentliga platser (13 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Pajala Municipality prohibits camping in municipal public spaces (§ 13). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på offentliga platser i kommunen (13 §)",
+          "en": "No in municipal public areas (§ 13)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Pajala kommuns allmänna lokala ordningsföreskrifter (13 §): \"Camping får inte ske på platser samt områden som kommunen enligt § 32 jämställt med offentlig plats.\"",
+      "en": "Pajala Municipality local public-order ordinances (§ 13): \"Camping is not permitted in public places or areas that the municipality has designated as equivalent to public spaces.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 13 förbjuder bara camping på kommunens offentliga platser, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om inga lokala skyltar säger annat.",
+      "en": "Section 13 only prohibits camping in municipal public spaces, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state otherwise."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på gator, torg, parker och andra offentliga platser enligt 13 §. Terrängkörningslagen förbjuder dessutom körning och parkering på naturmark, stränder och gräsmattor, och på privat mark krävs markägarens tillstånd.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited on streets, squares, in parks, and in other public spaces under § 13. National off-road laws also forbid driving or parking on natural ground, beaches, or lawns, and private land requires the landowner's permission."
+    },
+    "zones": [
+      {
+        "id": "pajala-offentlig-plats",
+        "name": {
+          "sv": "Offentliga platser i Pajala kommun",
+          "en": "Public areas in Pajala Municipality"
+        },
+        "description": {
+          "sv": "Camping är förbjuden på kommunens offentliga platser enligt 13 § i de allmänna lokala ordningsföreskrifterna.",
+          "en": "Camping is prohibited in municipal public areas under § 13 of the local public-order ordinances."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.pajala.se",
+    "sourceLabel": {
+      "sv": "Pajala kommun: Allmänna lokala ordningsföreskrifter (13 §)",
+      "en": "Pajala Municipality: Local public-order ordinances (§ 13)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2523": {
+    "status": "standard",
+    "summary": {
+      "sv": "Gällivare kommun saknar ett generellt campingförbud i sina lokala ordningsföreskrifter. Sveriges nationella grundregler, 24-timmarsregeln och lokal skyltning på plats gäller.",
+      "en": "Gällivare Municipality has no general camping ban in its local public-order ordinances. Sweden's national baseline rules, the 24-hour parking rule, and local road signs apply."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, 24-timmarsregeln på vardagar (följ skyltar)",
+          "en": "Yes, 24-hour weekday rule (follow road signs)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen på laglig P-plats och rastplats",
+          "en": "Yes, sleeping inside on legal parking lots & rest areas"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Inga extra kommunförbud, men håll dig på väg och P-plats",
+          "en": "No extra local bans, but stay on roads and parking lots"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Gällivare kommuns Föreskrift om den allmänna ordningen enligt ordningslagen saknar ett särskilt campingförbud för husbil (de lokala zonerna för bl.a. Campingplatsen i Gällivare, badplatser och skidspår gäller kopplingstvång för hundar och katter). Nationella trafikregler och terrängkörningslagen gäller.",
+      "en": "Gällivare Municipality's local public-order ordinance has no special motorhome camping ban (its listed zones such as Campingplatsen i Gällivare, swimming beaches, and ski trails apply to leash rules for dogs and cats). National traffic rules and off-road driving laws apply."
+    },
+    "parkingOvernight": {
+      "sv": "Att parkera lagligt och bara sova inne i husbilen utan saker utanför är tillåtet på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (och över helger till nästa vardag), om inga lokala vägmärken anger annat. Kontrollera alltid skyltningen i centrala Gällivare och Malmberget.",
+      "en": "Parking legally and simply sleeping inside your motorhome with nothing outside is allowed in regular parking lots and highway rest areas for up to 24 hours on weekdays (and across weekends until the next weekday), unless posted signs state otherwise. Always check local parking signs in central Gällivare and Malmberget."
+    },
+    "campingPublicSpace": {
+      "sv": "Kommunen har inget generellt campingförbud i sina lokala ordningsföreskrifter. På vanliga P-platser bör du ändå undvika att ställa ut stolar, bord, markis, grill eller stödben. Terrängkörningslagen förbjuder alltid att köra eller ställa upp husbil på naturmark, stränder eller gräsmattor, och på enskilda vägar bestämmer markägaren.",
+      "en": "The municipality has no general camping ban in its local ordinances. Even so, avoid setting out chairs, tables, awnings, grills, or leveling legs on regular parking lots. National off-road laws always forbid driving or parking on natural ground, beaches, or lawns, and landowners control private roads."
+    },
+    "zones": [],
+    "sourceUrl": "https://www.gallivare.se",
+    "sourceLabel": {
+      "sv": "Gällivare kommun: Föreskrift om den allmänna ordningen",
+      "en": "Gällivare Municipality: Local public-order ordinance"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2560": {
+    "status": "standard",
+    "summary": {
+      "sv": "Älvsbyns kommun saknar ett generellt camping- eller övernattningsförbud för husbil i sina lokala ordningsföreskrifter. Nationella grundregler, 24-timmarsregeln och lokal skyltning gäller, och vid Selholmen finns dessutom vattenskyddsområde.",
+      "en": "Älvsbyn Municipality has no general motorhome camping or overnight ban in its local ordinances. National baseline rules, the 24-hour parking rule, and local signs apply, with added water-protection rules around Selholmen."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, 24-timmarsregeln på vardagar (följ skyltar)",
+          "en": "Yes, 24-hour weekday rule (follow road signs)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen på laglig P-plats och rastplats",
+          "en": "Yes, sleeping inside on legal parking lots & rest areas"
+        }
+      },
+      "campingPublic": {
+        "level": "conditional",
+        "label": {
+          "sv": "Inga generella kommunförbud, undvik camping på badplatser",
+          "en": "No general local bans, avoid camping at swimming beaches"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Älvsbyns kommuns lokala ordningsföreskrifter (3 §) låter ordningsreglerna omfatta bl.a. kommunens badplatser, Selholmens bad- och campingplats, Älvåsens strövområde och Kanisbergets sportanläggning, men saknar ett uttalat kommunövergripande campingförbud. Nationella trafikregler och terrängkörningslagen gäller.",
+      "en": "Älvsbyn Municipality's local public-order ordinances (§ 3) extend general public-order rules to municipal swimming beaches, Selholmen beach and campsite, Älvåsen recreation area, and Kanisberget sports facility, but do not include a municipality-wide camping ban. National traffic rules and off-road driving laws apply."
+    },
+    "parkingOvernight": {
+      "sv": "Att parkera lagligt och bara sova inne i husbilen utan saker utanför är tillåtet på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (och över helgdagar till nästa vardag), om inga lokala skyltar anger något annat.",
+      "en": "Parking legally and simply sleeping inside your motorhome with nothing outside is allowed in regular parking lots and highway rest areas for up to 24 hours on weekdays (and across weekends until the next weekday), unless local signs state otherwise."
+    },
+    "campingPublicSpace": {
+      "sv": "Kommunen har inget generellt campingförbud i ordningsföreskrifterna, men på vanliga P-platser och vid badplatser bör du inte ställa ut stolar, bord, markis, grill eller stödben. Selholmen ligger inom vattenskyddsområde där extra försiktighet med spill och avlopp krävs. Terrängkörningslagen förbjuder husbilar på naturmark, stränder och gräsmattor, och i renskötselområde måste du visa hänsyn till renar.",
+      "en": "The municipality has no general camping ban in its ordinances, but on regular parking lots and at swimming beaches you should not set out chairs, tables, awnings, grills, or leveling legs. Selholmen lies inside a water-protection zone requiring extra care with waste and runoff. Off-road laws forbid motorhomes on natural ground, beaches, or lawns, and in reindeer-herding areas you must avoid disturbing reindeer."
+    },
+    "zones": [],
+    "sourceUrl": "https://www.alvsbyn.se",
+    "sourceLabel": {
+      "sv": "Älvsbyns kommun: Allmänna lokala ordningsföreskrifter",
+      "en": "Älvsbyn Municipality: Local public-order ordinances"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2580": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Luleå kommun förbjuder camping med tält, husvagn eller husbil inom alla områden med detaljplan utanför campingplatser och upplåten mark. Ren parkering av husbil är däremot tillåten i centrum, och vid Gültzauudden finns en gratis kommunal husbilsparkering (maj till september).",
+      "en": "Luleå Municipality bans camping with tents, caravans, or motorhomes in all detailed-plan (urban) areas outside campsites and designated land. Regular motorhome parking is allowed in the city center, and Gültzauudden offers free municipal motorhome parking from May to September."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på större P-platser (även över två längsgående rutor)",
+          "en": "Yes, in larger parking lots (may span two lengthwise bays)"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Bara ren parkering enligt skyltar; husbilsparkering vid Gültzauudden",
+          "en": "Parking only per signs; dedicated motorhome stop at Gültzauudden"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej inom detaljplan utanför camping och upplåten mark",
+          "en": "No in urban detailed-plan areas outside designated sites"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Luleå kommuns allmänna lokala ordningsföreskrifter (Camping): \"Camping (tält, husvagn, husbil eller liknande) som inte sker på campinganläggning, eller mark som upplåtits för detta ändamål, är förbjuden inom områden med detaljplan.\"",
+      "en": "Luleå Municipality local public-order ordinances (Camping): \"Camping (tents, caravans, motorhomes, or similar) that does not take place at a campsite or on land designated for this purpose is prohibited within areas covered by a detailed development plan.\""
+    },
+    "parkingOvernight": {
+      "sv": "Ordningsföreskrifterna förbjuder camping (även med husbil) inom alla detaljplanelagda områden. För ren parkering tillåter Luleå kommun husbilar på större parkeringsplatser i centrum mot normal taxa (du får stå över två rutor på längden om det är lätt att köra därifrån, men inte tvärs över tvärställda rutor). Vid Gültzauudden längst ned på Repslagargatan finns 6 kommunala husbilsplatser där du får stå gratis i upp till 7 dygn mellan 1 maj och 30 september (övrig tid max 4 timmar; ingen el eller tömning). Utanför detaljplan gäller 24-timmarsregeln och skyltning för att bara sova inne i husbilen utan saker utanför.",
+      "en": "The local ordinances ban camping (explicitly mentioning motorhomes) in all detailed-plan urban areas. For regular parking, Luleå allows motorhomes in larger central parking lots at standard rates (you may straddle two spaces lengthwise if easy to exit, but not across angled/perpendicular bays). At Gültzauudden at the end of Repslagargatan, 6 municipal motorhome spaces allow free stays up to 7 days from May 1 to September 30 (max 4 hours off-season; no electricity or dump station). Outside detailed-plan zones, the 24-hour rule and road signs apply for simply sleeping inside with nothing outside."
+    },
+    "campingPublicSpace": {
+      "sv": "All camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden inom detaljplanelagda områden i Luleå om du inte står på en campingplats eller särskilt upplåten mark. För full service med el, vatten och tömning hänvisar kommunen till campingplatser och privata ställplatser som First Camp Arcus eller båthamnar.",
+      "en": "All camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited in detailed-plan areas of Luleå unless you are at a campsite or on specially designated land. For electricity, water, and waste disposal, the municipality directs visitors to campsites and private motorhome stops such as First Camp Arcus or local marinas."
+    },
+    "zones": [
+      {
+        "id": "lulea-detaljplan",
+        "name": {
+          "sv": "Områden med detaljplan (tätorter och stadskärna)",
+          "en": "Detailed-plan areas (urban & city center)"
+        },
+        "description": {
+          "sv": "Camping med tält, husvagn, husbil eller liknande är förbjuden utanför campinganläggningar och särskilt upplåten mark.",
+          "en": "Camping with tents, caravans, motorhomes, or similar is prohibited outside campsites and specially designated areas."
+        },
+        "status": "restricted_zones"
+      },
+      {
+        "id": "lulea-gultzauudden",
+        "name": {
+          "sv": "Kommunal husbilsparkering, Gültzauudden (Repslagargatan)",
+          "en": "Municipal motorhome parking, Gültzauudden (Repslagargatan)"
+        },
+        "description": {
+          "sv": "6 kommunala husbilsplatser vid vattnet. Gratis i upp till 7 dygn 1 maj till 30 september (övrig tid max 4 timmar). Ingen el, vatten eller tömning.",
+          "en": "6 municipal waterside motorhome bays. Free for up to 7 days May 1 to September 30 (max 4 hours off-season). No electricity, water, or waste facilities."
+        },
+        "status": "standard",
+        "lat": 65.5818,
+        "lng": 22.1342
+      }
+    ],
+    "sourceUrl": "https://www.lulea.se",
+    "sourceLabel": {
+      "sv": "Luleå kommun: Allmänna lokala ordningsföreskrifter & husbilsparkering",
+      "en": "Luleå Municipality: Local public-order ordinances & motorhome parking"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2581": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Piteå kommun förbjuder camping utanför campinganläggning inom detaljplanelagt område, sammanhållen bebyggelse samt vid Sandängesstranden och norra sidan av Pitsund (14 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer lokal skyltning och 24-timmarsregeln.",
+      "en": "Piteå Municipality prohibits camping outside campsites in detailed-plan areas, built-up neighborhoods, Sandängesstranden, and northern Pitsund (§ 14). Simply parking legally and sleeping inside your motorhome with nothing outside follows local signs and the 24-hour rule."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, längre fordon hänvisas i centrum främst till Kolugnsvägen",
+          "en": "Yes, larger vehicles in town are directed mainly to Kolugnsvägen"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Bara sova utan saker utanför där skyltar tillåter; använd ställplats i tätort",
+          "en": "Sleeping inside only where signs allow; use motorhome stops in town"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej i detaljplan, tätort, Sandängesstranden och norra Pitsund (14 §)",
+          "en": "No in urban zones, Sandängesstranden, or northern Pitsund (§ 14)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Piteå kommuns allmänna lokala ordningsföreskrifter (14 §): Camping som inte sker på en anvisad campinganläggning är förbjuden inom områden med detaljplan eller sammanhållen bebyggelse samt vid Sandängesstranden och norra sidan av Pitsund, om inte särskilt tillstånd getts av Samhällsbyggnadsnämnden.",
+      "en": "Piteå Municipality local public-order ordinances (§ 14): Camping outside a designated campsite is prohibited in areas with a detailed development plan or continuous built-up settlement, as well as at Sandängesstranden and the north side of Pitsund, unless special permission is granted by the Community Planning Committee."
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 14 förbjuder camping (tält och uppställning med utrustning utanför bilen), inte uttryckligen ren parkering med sömn inne i fordonet. På allmänna P-platser och statliga rastplatser där personbil klass II får stå gäller 24-timmarsregeln och skyltning på plats, så länge inga stolar, bord, markis, grill eller stödben används. Vid dagsbesök i Piteå centrum hänvisar kommunen husbilar främst till Kolugnsvägen (mitt emot Räddningstjänsten) samt platser som Kv. Bangården och Bryggargatan. För bekväm övernattning finns gott om ställplatser, som Västra Kajen, Mohem i Pitsund, Jävre och Pite Havsbad.",
+      "en": "Section 14 prohibits camping (tents and setting up gear outside the vehicle), not explicitly pure parking while sleeping inside. In public parking lots and highway rest areas where motorhomes are allowed, the 24-hour rule and posted signs apply as long as no chairs, tables, awnings, grills, or leveling legs are put out. For daytime visits in central Piteå, the municipality directs motorhomes mainly to Kolugnsvägen (opposite the fire station) as well as Kv. Bangården and Bryggargatan. For overnight stays, several motorhome stops exist including Västra Kajen, Mohem in Pitsund, Jävre, and Pite Havsbad."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden utanför anvisade campingplatser inom alla detaljplanelagda områden, sammanhållen bebyggelse samt vid naturreservatet Sandängesstranden och norra sidan av Pitsund enligt 14 §. Terrängkörningslagen förbjuder också husbilar på naturmark, stränder och gräsmattor.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited outside designated campsites in all detailed-plan urban zones, built-up neighborhoods, Sandängesstranden nature reserve, and the north side of Pitsund under § 14. Off-road driving laws also forbid motorhomes on natural ground, beaches, or lawns."
+    },
+    "zones": [
+      {
+        "id": "pitea-detaljplan-bebyggelse",
+        "name": {
+          "sv": "Detaljplanelagda områden och sammanhållen bebyggelse",
+          "en": "Detailed-plan & built-up areas"
+        },
+        "description": {
+          "sv": "Camping utanför anvisad campinganläggning är förbjuden enligt 14 § i kommunens lokala ordningsföreskrifter.",
+          "en": "Camping outside designated campsites is prohibited under § 14 of the municipal public-order ordinances."
+        },
+        "status": "restricted_zones"
+      },
+      {
+        "id": "pitea-sandangesstranden-pitsund",
+        "name": {
+          "sv": "Sandängesstranden och norra sidan av Pitsund",
+          "en": "Sandängesstranden & north side of Pitsund"
+        },
+        "description": {
+          "sv": "Särskilt utpekat campingförbud enligt 14 § i ordningsföreskrifterna. Sandängesstranden är dessutom naturreservat med körförbud utanför befintliga vägar.",
+          "en": "Specifically designated camping ban under § 14 of the local ordinances. Sandängesstranden is also a nature reserve prohibiting motor vehicles off existing roads."
+        },
+        "status": "restricted_zones",
+        "lat": 65.235,
+        "lng": 21.505
+      }
+    ],
+    "sourceUrl": "https://www.pitea.se",
+    "sourceLabel": {
+      "sv": "Piteå kommun: Allmänna lokala ordningsföreskrifter (14 §) & parkering",
+      "en": "Piteå Municipality: Local public-order ordinances (§ 14) & parking"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2582": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Bodens kommun förbjuder camping på offentliga platser utanför särskilt anvisade platser (13 a §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Boden Municipality bans camping in public areas outside designated sites (§ 13 a). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej på offentliga platser utanför anvisade platser (13 a §)",
+          "en": "No in public areas outside designated sites (§ 13 a)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Bodens kommuns allmänna lokala ordningsföreskrifter (13 a §): \"Camping inom område som utgör eller jämställs med offentlig plats får endast ske på för ändamålet särskilt anvisade platser samt under de tider som särskilt föreskrivits.\"",
+      "en": "Boden Municipality local public-order ordinances (§ 13 a): \"Camping within areas constituting or treated as public spaces may only take place at sites specifically designated for this purpose and during the times prescribed.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 13 a förbjuder bara camping på offentliga platser, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du står korrekt i en laglig P-ruta eller på en statlig rastplats och inte ställer ut stolar, bord, markis, grill eller stödben gäller 24-timmarsregeln på vardagar (längre över helger) och lokala vägmärken.",
+      "en": "Section 13 a only prohibits camping in public spaces, not simply sleeping inside a legally parked motorhome. As long as you park properly in a legal bay or highway rest area without setting out chairs, tables, awnings, grills, or leveling legs, the 24-hour weekday rule (longer on weekends) and local road signs apply."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på gator, torg, parker och andra offentliga platser utanför anvisade ställplatser och campingplatser enligt 13 a §. Terrängkörningslagen förbjuder dessutom alltid husbilar på naturmark, stränder och gräsmattor.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited on streets, squares, in parks, and in other public spaces outside designated motorhome sites and campsites under § 13 a. National off-road laws also always forbid motorhomes on natural ground, beaches, or lawns."
+    },
+    "zones": [
+      {
+        "id": "boden-offentlig-plats",
+        "name": {
+          "sv": "Offentliga platser i Bodens kommun",
+          "en": "Public areas in Boden Municipality"
+        },
+        "description": {
+          "sv": "Camping får endast ske på särskilt anvisade platser och tider enligt 13 a § i de lokala ordningsföreskrifterna.",
+          "en": "Camping is only permitted at specifically designated sites and times under § 13 a of the local ordinances."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.boden.se",
+    "sourceLabel": {
+      "sv": "Bodens kommun: Allmänna lokala ordningsföreskrifter (13 a §)",
+      "en": "Boden Municipality: Local public-order ordinances (§ 13 a)"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2583": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Haparanda stad förbjuder camping (tält, husvagn, husbil eller liknande) på kommunal mark längs Torne älv mellan Purratullen och Sundholmen utan tillstånd. På övriga lagliga P-platser gäller 24-timmarsregeln och skyltning för att bara sova inne i husbilen utan saker utanför.",
+      "en": "Haparanda bans camping (tents, caravans, motorhomes, or similar) on municipal land along the Torne River from Purratullen to Sundholmen without permission. Elsewhere, legal parking and sleeping inside with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "conditional",
+        "label": {
+          "sv": "Undvik längs Torne älv (Purratullen till Sundholmen); annars laglig P-plats",
+          "en": "Avoid along Torne River (Purratullen to Sundholmen); legal bays elsewhere"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej längs Torne älv (Purratullen till Sundholmen) utan tillstånd",
+          "en": "No along Torne River (Purratullen to Sundholmen) without permit"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Haparanda stads allmänna lokala ordningsföreskrifter: \"Camping (tält, husvagn, husbil eller liknande) får inte ske på kommunal mark efter Torne-älven, från gränsövergången vid Purratullen norr om Stadsviken, ner till Sundholmen utan speciellt tillstånd från kommunen. Undantag från förbudet gäller för camping avsedda platser.\"",
+      "en": "Haparanda Municipality local public-order ordinances: \"Camping (tents, caravans, motorhomes, or similar) is not permitted on municipal land along the Torne River, from the Purratullen border crossing north of Stadsviken down to Sundholmen, without special permission from the municipality. Designated camping sites are exempt.\""
+    },
+    "parkingOvernight": {
+      "sv": "Eftersom föreskrifterna uttryckligen nämner husbil i förbudszonen längs Torne älv (mellan Purratullen och Sundholmen) bör du inte övernatta med husbilen på kommunal mark längs den sträckan utan att stå på en anvisad camping- eller ställplats. På andra lagliga P-platser och statliga rastplatser i kommunen får du som huvudregel parkera och bara sova inne i husbilen utan stolar, bord, markis, grill eller stödben i upp till 24 timmar på vardagar (längre över helger), om lokala skyltar tillåter det.",
+      "en": "Because the ordinance explicitly names motorhomes in the riverfront ban zone (Purratullen to Sundholmen), you should avoid overnight stays on municipal land along that stretch unless using a designated campsite or motorhome stop. In other legal parking lots and highway rest areas in the municipality, you may generally park and simply sleep inside with no chairs, tables, awnings, grills, or leveling legs for up to 24 hours on weekdays (longer on weekends), provided local signs allow it."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är uttryckligen förbjuden på kommunal mark längs Torne älv från Purratullen norr om Stadsviken ner till Sundholmen, med undantag för platser avsedda för camping. I hela kommunen gäller även terrängkörningslagen som förbjuder husbilar på naturmark, stränder och gräsmattor.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is explicitly prohibited on municipal land along the Torne River from Purratullen north of Stadsviken down to Sundholmen, except at designated camping sites. Across the municipality, national off-road laws also ban motorhomes on natural ground, beaches, or lawns."
+    },
+    "zones": [
+      {
+        "id": "haparanda-tornealven-purratullen-sundholmen",
+        "name": {
+          "sv": "Kommunal mark längs Torne älv (Purratullen till Sundholmen)",
+          "en": "Municipal land along Torne River (Purratullen to Sundholmen)"
+        },
+        "description": {
+          "sv": "Camping med tält, husvagn, husbil eller liknande är förbjuden utan särskilt tillstånd från kommunen, utom på platser avsedda för camping.",
+          "en": "Camping with tents, caravans, motorhomes, or similar is prohibited without a municipal permit, except at designated camping areas."
+        },
+        "status": "restricted_zones",
+        "lat": 65.833,
+        "lng": 24.145
+      }
+    ],
+    "sourceUrl": "https://www.haparanda.se",
+    "sourceLabel": {
+      "sv": "Haparanda stad: Allmänna lokala ordningsföreskrifter",
+      "en": "Haparanda Municipality: Local public-order ordinances"
+    },
+    "lastVerified": "2026-12-29"
+  },
+  "2584": {
+    "status": "restricted_zones",
+    "summary": {
+      "sv": "Kiruna kommun förbjuder camping på kyrkogårdar, begravningsplatser samt i Järnvägsparken, Ferrumparken och Gruvstadsparken (14 §). Att bara parkera lagligt och sova inne i husbilen utan saker utanför följer 24-timmarsregeln och skyltning på plats.",
+      "en": "Kiruna Municipality prohibits camping at cemeteries and in Järnvägsparken, Ferrumparken, and Gruvstadsparken (§ 14). Simply parking legally and sleeping inside your motorhome with nothing outside follows the 24-hour rule and posted signs."
+    },
+    "verdicts": {
+      "dayParking": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, på vanlig P-plats enligt skyltar och 24-timmarsregeln",
+          "en": "Yes, regular parking per road signs and the 24-hour rule"
+        }
+      },
+      "overnightInVehicle": {
+        "level": "allowed",
+        "label": {
+          "sv": "Ja, bara sova i husbilen utan saker utanför på laglig P-plats",
+          "en": "Yes, sleeping inside only with nothing outside in legal bays"
+        }
+      },
+      "campingPublic": {
+        "level": "forbidden",
+        "label": {
+          "sv": "Nej i utpekade stadsparker och på kyrkogårdar (14 §)",
+          "en": "No in listed city parks or at cemeteries (§ 14)"
+        }
+      }
+    },
+    "ordinanceQuote": {
+      "sv": "Kiruna kommuns allmänna lokala ordningsföreskrifter (14 §): \"Camping får inte ske på följande platser: kyrkogårdar, begravningsplatser, Järnvägsparken, Ferrumparken och Gruvstadsparken.\"",
+      "en": "Kiruna Municipality local public-order ordinances (§ 14): \"Camping is not permitted in the following places: cemeteries, burial grounds, Järnvägsparken, Ferrumparken, and Gruvstadsparken.\""
+    },
+    "parkingOvernight": {
+      "sv": "Paragraf 14 förbjuder bara camping på de fem utpekade platserna, inte att enbart sova inne i en lagligt parkerad husbil. Så länge du inte ställer ut stolar, bord, markis, grill eller stödben får du som huvudregel stå på vanliga P-platser och statliga rastplatser i upp till 24 timmar på vardagar (längre över helger), om lokala vägmärken inte anger kortare tid eller avgift. Sommartid har Kiruna ibland även skyltat tillfälliga husbilsparkeringar nära centrum.",
+      "en": "Section 14 only prohibits camping in the five listed places, not simply sleeping inside a legally parked motorhome. As long as you do not set out chairs, tables, awnings, grills, or leveling legs, you may generally stay in regular parking lots and highway rest areas for up to 24 hours on weekdays (longer on weekends), unless local signs state shorter limits or fees. In summer, Kiruna occasionally signs temporary motorhome parking areas near the town center."
+    },
+    "campingPublicSpace": {
+      "sv": "Camping (tält samt uppställning med stolar, bord, markis, grill eller stödben) är förbjuden på kyrkogårdar, begravningsplatser samt i Järnvägsparken, Ferrumparken och Gruvstadsparken enligt 14 §. Utanför vägar och P-platser gäller terrängkörningslagen som strikt förbjuder husbilar i fjäll- och naturmark, på stränder och gräsmattor.",
+      "en": "Camping (tents as well as setting out chairs, tables, awnings, grills, or leveling legs) is prohibited at cemeteries, burial grounds, and in Järnvägsparken, Ferrumparken, and Gruvstadsparken under § 14. Off roads and parking lots, national off-road laws strictly forbid motorhomes on mountain terrain, natural ground, beaches, or lawns."
+    },
+    "zones": [
+      {
+        "id": "kiruna-parker-kyrkogardar",
+        "name": {
+          "sv": "Järnvägsparken, Ferrumparken, Gruvstadsparken och kyrkogårdar",
+          "en": "Järnvägsparken, Ferrumparken, Gruvstadsparken & cemeteries"
+        },
+        "description": {
+          "sv": "Camping är uttryckligen förbjuden på dessa platser enligt 14 § i Kiruna kommuns allmänna lokala ordningsföreskrifter.",
+          "en": "Camping is explicitly prohibited in these places under § 14 of Kiruna Municipality's local public-order ordinances."
+        },
+        "status": "restricted_zones"
+      }
+    ],
+    "sourceUrl": "https://www.kiruna.se",
+    "sourceLabel": {
+      "sv": "Kiruna kommun: Allmänna lokala ordningsföreskrifter (14 §)",
+      "en": "Kiruna Municipality: Local public-order ordinances (§ 14)"
+    },
+    "lastVerified": "2026-12-29"
+  }
+}

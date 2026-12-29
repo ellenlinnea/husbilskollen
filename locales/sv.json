@@ -1,0 +1,174 @@
+{
+  "app": {
+    "name": "Husbilskollen",
+    "tagline": "Kommunala regler för husbil i Sverige"
+  },
+  "tabs": {
+    "map": "Karta",
+    "municipalities": "Kommuner",
+    "rules": "Grundregler"
+  },
+  "language": {
+    "switchLabel": "Byt språk",
+    "sv": "SV",
+    "en": "EN"
+  },
+  "status": {
+    "standard": "Grundregler",
+    "restricted_zones": "Särskilda zoner",
+    "strict_ban": "Strängare förbud",
+    "unverified": "Ej granskad"
+  },
+  "map": {
+    "title": "Sverigekarta",
+    "subtitle": "Tryck på en kommun på kartan eller använd GPS.",
+    "locateButton": "Var är jag nu?",
+    "locating": "Söker position...",
+    "resetView": "Hela Sverige",
+    "legendButton": "Färger",
+    "offlineReady": "Offline redo",
+    "cloudSynced": "Molnsynkad",
+    "layerStellplatser": "Ställplatser ({{count}})",
+    "layerRestAreas": "Rastplatser ({{count}})",
+    "dataReadyPill": "{{total}} kommuner • {{verified}} granskade",
+    "tapHint": "Tryck på valfri kommun, zon eller tänd ställ- och rastplatser ovan.",
+    "openDetailsButton": "Visa fullständiga regler",
+    "openUnverifiedButton": "Öppna kommun",
+    "zoneSelectedPrefix": "Vald zon:",
+    "gpsPermissionDenied": "Platsbehörighet nekades. Tillåt plats i webbläsaren eller mobilen för att använda GPS.",
+    "gpsUnavailable": "Kunde inte hämta din position just nu. Prova igen eller sök i fliken Kommuner.",
+    "gpsOutsideSweden": "Din position verkar ligga utanför Sverige – tryck på en kommun på kartan i stället.",
+    "gpsFound": "Du befinner dig i {{name}} ({{county}}).",
+    "legendTitle": "Färgkodning på kartan",
+    "legend": {
+      "standard": "Inga särskilda lokala förbud utöver grundreglerna",
+      "zones": "Särskilda zoner eller undantag inom kommunen",
+      "strict": "Strängare lokalt campingförbud på offentlig plats",
+      "unverified": "Ej granskad ännu (grundregler visas)",
+      "stellplats": "Ställplats (från OpenStreetMap – ren info)",
+      "rest_area": "Rastplats längs vägen (max 24h vardagar om inget annat skyltas)"
+    },
+    "place": {
+      "stellplats": "Ställplats",
+      "rest_area": "Rastplats",
+      "inMunicipality": "Ligger i {{name}}",
+      "directionsButton": "Hitta hit",
+      "websiteButton": "Webbplats",
+      "municipalityRulesButton": "Regler i {{name}}",
+      "feeYes": "Avgift",
+      "feeNo": "Gratis",
+      "capacity": "{{count}} platser",
+      "noExtraInfo": "Ren kartinformation från OpenStreetMap – kontrollera alltid skyltning på plats.",
+      "facilities": {
+        "electricity": "El",
+        "water": "Vatten",
+        "toilets": "Toalett",
+        "dump": "Tömning",
+        "waste": "Sopor"
+      }
+    }
+  },
+  "municipalities": {
+    "title": "Sveriges 290 kommuner",
+    "subtitle": "Sök på kommun eller län för att se lokala regler, zoner och officiella källor.",
+    "searchPlaceholder": "Sök kommun eller län (t.ex. Gotland, Jämtland)...",
+    "stats": "Visar {{shown}} av {{total}} kommuner ({{verified}} granskade)",
+    "filters": {
+      "all": "Alla ({{count}})",
+      "verified": "Granskade ({{count}})",
+      "strict_ban": "Strängare ({{count}})",
+      "restricted_zones": "Zoner ({{count}})",
+      "standard": "Grundregler ({{count}})"
+    },
+    "unverifiedPreview": "Ej granskad ännu – tryck för grundregler och sökning hos kommunen.",
+    "zonesCount_one": "{{count}} utpekad zon",
+    "zonesCount_other": "{{count}} utpekade zoner",
+    "noResultsTitle": "Ingen kommun hittades",
+    "noResultsBody": "Prova att söka på ett annat kommunnamn eller län, eller nollställ filtret."
+  },
+  "detail": {
+    "back": "Tillbaka",
+    "notFoundTitle": "Kommunen hittades inte",
+    "notFoundBody": "Kunde inte hitta någon kommun med den koden.",
+    "countyAndCode": "{{county}} • Kommunkod {{code}}",
+    "quickCheckTitle": "Snabbsvar i {{name}}",
+    "verdictDayParking": "Parkera dagtid",
+    "verdictOvernight": "Sova i husbilen",
+    "verdictCamping": "Campa (stolar, markis, grill)",
+    "ordinanceTitle": "Vad kommunens föreskrifter säger",
+    "parkingTitle": "Parkering & sova i husbilen",
+    "campingTitle": "Camping på offentlig plats",
+    "zonesTitle": "Särskilda zoner & undantag",
+    "noZonesNote": "Inga särskilda lokala förbudszoner utpekade utöver Sveriges grundregler och fysisk skyltning på plats.",
+    "sourceTitle": "Källa & senaste kontroll",
+    "lastVerified": "Senast kontrollerad: {{date}}",
+    "openSourceButton": "Öppna kommunens webbplats",
+    "disclaimer": "Kom ihåg: Fysisk skyltning på plats (lokala trafikföreskrifter) gäller alltid i första hand.",
+    "unverifiedTitle": "Inte granskad ännu",
+    "unverifiedBody": "Vi har ännu inte gått igenom {{name}}s lokala ordningsföreskrifter manuellt. Fram tills dess gäller alltid Sveriges grundregler och skyltning på plats – kontrollera gärna kommunens egen sida om du planerar att stå centralt eller vid badplatser.",
+    "searchOrdinancesButton": "Sök {{name}} lokala ordningsföreskrifter",
+    "openBasicRulesButton": "Se Sveriges grundregler",
+    "reportCardTitle": "Har reglerna ändrats?",
+    "reportCardBody": "Har du sett nya skyltar eller uppdaterade lokala föreskrifter? Skicka ett snabbt tips så kollar vi upp det.",
+    "reportButton": "Rapportera ändring eller tipsa"
+  },
+  "report": {
+    "title": "Rapportera ändring",
+    "municipalityLabel": "Kommun",
+    "unknownMunicipality": "Okänd kommun",
+    "categoryLabel": "Vad handlar tipset om?",
+    "categories": {
+      "new_ban": "Nytt förbud / nya skyltar",
+      "lifted_ban": "Regler har lättats upp",
+      "new_zone": "Ny zon, badplats eller naturreservat",
+      "wrong_info": "Något stämmer inte i appen",
+      "other": "Annat tips"
+    },
+    "descriptionLabel": "Berätta kort vad som gäller",
+    "descriptionPlaceholder": "T.ex. Nya skyltar vid gästhamnen – förbjudet att parkera husbil kl. 00–06...",
+    "sourceUrlLabel": "Länk till kommunens sida (valfritt)",
+    "validationTooShort": "Skriv minst några ord så vi vet vad vi ska kolla upp.",
+    "submitButton": "Skicka tips",
+    "thanksTitle": "Tack för ditt tips!",
+    "sentCloudBody": "Tipset har skickats in och kommer granskas innan reglerna uppdateras i appen.",
+    "queuedOfflineBody": "Tipset har sparats lokalt på enheten och skickas automatiskt så fort molndatabasen och nätverk är anslutna.",
+    "doneButton": "Tillbaka till kommunen"
+  },
+  "rules": {
+    "title": "Grundregler i Sverige",
+    "subtitle": "Dessa nationella regler gäller överallt i Sverige om inte skyltar eller lokala föreskrifter säger något annat.",
+    "disclaimer": "Kom ihåg: Fysisk skyltning på plats gäller alltid i första hand.",
+    "cards": {
+      "parkingVsCamping": {
+        "title": "Parkering eller camping?",
+        "badge": "Viktig skillnad",
+        "body": "Att parkera lagligt och sova i husbilen räknas normalt som parkering och är i grunden tillåtet. Tar du fram stolar, bord, grill, markis eller stödben räknas det som camping och tillåts oftast bara på campingplatser eller ställplatser."
+      },
+      "twentyFourHours": {
+        "title": "24-timmarsregeln",
+        "badge": "Vardagar",
+        "body": "På allmän väg och allmän parkering inom tätort får du stå i högst 24 timmar i följd på vardagar. Lördag, söndag och helgdag räknas normalt inte in, så länge inga lokala skyltar anger kortare tid."
+      },
+      "vehicleClass": {
+        "title": "Personbil klass II & vikt",
+        "badge": "P-rutor",
+        "body": "De flesta husbilar är registrerade som personbil klass II. De får stå i vanliga P-rutor om hela fordonet ryms inom rutan och inte överskrider skyltade vikt-, längd- eller höjdgränser. Husbilar över 3,5 ton kan omfattas av lokala nattförbud."
+      },
+      "nature": {
+        "title": "Allemansrätten gäller inte husbil",
+        "badge": "Terrängkörningslagen",
+        "body": "Allemansrätten omfattar inte motordrivna fordon. Det är förbjudet att köra eller parkera på stränder, i skog, på ängar eller andra naturytor – även om markägaren säger ja."
+      },
+      "localRules": {
+        "title": "Kommunens egna regler",
+        "badge": "Skiljer sig åt",
+        "body": "Kommuner kan via lokala ordningsföreskrifter förbjuda camping på offentlig plats (i hela kommunen eller i vissa zoner), och via lokala trafikföreskrifter sätta tids- eller nattförbud på enskilda parkeringar."
+      },
+      "restAreas": {
+        "title": "Rastplatser & enskilda vägar",
+        "badge": "Längs vägen",
+        "body": "På Trafikverkets rastplatser får du normalt vila upp till 24 timmar på vardagar om inte skyltar säger annat. På enskilda (privata) vägar bestämmer väghållaren – stå aldrig så du hindrar trafik och fråga om lov nära hus."
+      }
+    }
+  }
+}
